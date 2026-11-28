@@ -4,7 +4,7 @@ import { Colors } from '@/constants/theme';
 import { useColorScheme, Text } from 'react-native';
 import * as Notifications from 'expo-notifications';
 import { AnimatedSplash } from '@/components/AnimatedSplash';
-import { RateAppModal } from '@/components/RateAppModal';
+import { recordLaunchAndShouldPrompt, requestInAppReview } from '@/lib/reviewPrompt';
 import '@/lib/i18n';
 
 // Sistem yazı boyutu büyütülse dahi premium tasarımımızın kaymasını ve bozulmasını engeller
@@ -26,8 +26,22 @@ export default function RootLayout() {
     return () => clearTimeout(t);
   }, [showSplash]);
 
+  // Ask for a Play rating a few seconds after the splash, from the 3rd launch on.
   useEffect(() => {
-    const openFromNotification = (response: Notifications.NotificationResponse | null) => {
+    if (showSplash) return;
+    let cancelled = false;
+    let timer: ReturnType<typeof setTimeout> | null = null;
+    recordLaunchAndShouldPrompt().then((shouldAsk) => {
+      if (!cancelled && shouldAsk) timer = setTimeout(requestInAppReview, 6000);
+    });
+    return () => {
+      cancelled = true;
+      if (timer) clearTimeout(timer);
+    };
+  }, [showSplash]);
+
+  useEffect(() => {
+    const openFromNotification= (response: Notifications.NotificationResponse | null) => {
       if (!response) return;
       try {
         const data = response.notification.request.content.data;
@@ -73,9 +87,7 @@ export default function RootLayout() {
       >
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
       </Stack>
-      {showSplash && <AnimatedSplash onFinish={() => setShowSplash(false)} />}
-      <RateAppModal ready={!showSplash} />
-    </>
+      {showSplash && <AnimatedSplash onFinish={() => setShowSplash(false)} />}    </>
   );
 }
 

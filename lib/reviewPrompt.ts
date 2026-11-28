@@ -1,15 +1,17 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { Linking } from 'react-native';
+import * as StoreReview from 'expo-store-review';
+import { AppState, Linking } from 'react-native';
 
 const STORAGE_KEY = 'app_review_prompt_state_v1';
 const PACKAGE_ID = 'com.cynnora.ezanvakti';
 const PLAY_STORE_WEB_URL = `https://play.google.com/store/apps/details?id=${PACKAGE_ID}`;
-const MIN_LAUNCHES = 2;
-const MAX_PROMPTS = 2;
+const MIN_LAUNCHES = 3;
+const MAX_PROMPTS = 3;
 const COOLDOWN_MS = 21 * 24 * 60 * 60 * 1000; // 21 days
 
 interface ReviewState {
   launchCount: number;
+  // Set by the old custom prompt (up to v1.0.17); still respected so those users are not asked again.
   hasRated: boolean;
   neverAsk: boolean;
   promptCount: number;
@@ -57,29 +59,26 @@ export async function recordLaunchAndShouldPrompt(): Promise<boolean> {
   return true;
 }
 
-export async function markAppRated(): Promise<void> {
-  const state = await loadState();
-  state.hasRated = true;
-  state.lastPromptAt = Date.now();
-  await saveState(state);
+/**
+ * Shows Google Play's in-app rating sheet. Play decides whether it actually appears
+ * (quota) and never reports whether the user rated, so we only count the attempt.
+ */
+export async function requestInAppReview(): Promise<void> {
+  try {
+    if (AppState.currentState !== 'active') return;
+    if (!(await StoreReview.isAvailableAsync())) return;
+    await StoreReview.requestReview();
+    const state = await loadState();
+    state.promptCount += 1;
+    state.lastPromptAt = Date.now();
+    await saveState(state);
+  } catch {
+    // A failed review request must never disturb the user
+  }
 }
 
-export async function markReviewDismissed(): Promise<void> {
-  const state = await loadState();
-  state.promptCount += 1;
-  state.lastPromptAt = Date.now();
-  await saveState(state);
-}
-
-export async function markReviewNeverAsk(): Promise<void> {
-  const state = await loadState();
-  state.neverAsk = true;
-  state.lastPromptAt = Date.now();
-  await saveState(state);
-}
-
+// For the explicit "Rate" button in Settings: Play advises against using the in-app sheet from a button.
 export async function openPlayStoreReview(): Promise<void> {
-  await markAppRated();
   Linking.openURL(`market://details?id=${PACKAGE_ID}`).catch(() => {
     Linking.openURL(PLAY_STORE_WEB_URL).catch(() => {});
   });
