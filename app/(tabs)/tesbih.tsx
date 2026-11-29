@@ -24,6 +24,7 @@ import { SEOHead } from '@/components/SEOHead';
 import { logTesbihStarted, logEvent } from '@/lib/analytics';
 import { useTranslation } from 'react-i18next';
 import { showInterstitialIfDue } from '@/lib/ads';
+import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
 import { InlineBanner } from '@/components/InlineBanner';
 
 interface Dhikr {
@@ -132,7 +133,9 @@ export default function TesbihScreen() {
       safeHaptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
       logEvent('tesbih_target_reached', { dhikr_name: dhikr.name, target: dhikr.target });
       triggerMilestoneAnimation();
-      showInterstitialIfDue('tesbih_target');
+      showInterstitialIfDue('tesbih_target').then((adShown) => {
+        if (!adShown) triggerReviewAfterActivity('tesbih_target');
+      });
 
       // Otomatik bir sonraki zikre gecis
       setTimeout(() => {

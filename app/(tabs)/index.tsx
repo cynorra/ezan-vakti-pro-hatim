@@ -55,6 +55,7 @@ import {
   cancelAllNotifications,
 } from '@/lib/notifications';
 import { promptPrayerAlertReliability } from '@/lib/reliability';
+import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
 import { getHijriDate } from '@/lib/hijri';
 import { SettingsModal } from '@/components/SettingsModal';
 import { DailyChecklist } from '@/components/DailyChecklist';
@@ -269,9 +270,12 @@ export default function HomeScreen() {
     safeHaptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
     logEvent('friday_greeting_shared');
     try {
-      await Share.share({
+      const res = await Share.share({
         message: t('hatim.fridayShareMessage'),
       });
+      if (res.action !== Share.dismissedAction) {
+        triggerReviewAfterActivity('friday_shared');
+      }
     } catch (error) {
       console.log('Friday share error:', error);
     }
@@ -283,11 +287,14 @@ export default function HomeScreen() {
     logEvent('religious_day_shared', { key: todayReligiousDay.key, type: todayReligiousDay.type });
     const dayName = t(`religiousDays.names.${todayReligiousDay.key}`, { day: todayReligiousDay.day });
     try {
-      await Share.share({
+      const res = await Share.share({
         message: todayReligiousDay.type === 'eid'
           ? formatEidShareMessage(dayName, t)
           : formatKandilShareMessage(dayName, t),
       });
+      if (res.action !== Share.dismissedAction) {
+        triggerReviewAfterActivity('religious_day_shared');
+      }
     } catch (error) {
       console.log('Religious day share error:', error);
     }
@@ -297,7 +304,7 @@ export default function HomeScreen() {
     safeHaptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
     logEvent('daily_dua_shared');
     try {
-      await Share.share({
+      const res = await Share.share({
         message: formatDailyDuaShareMessage(
           dailyDua,
           formatGregorianDate(),
@@ -305,6 +312,9 @@ export default function HomeScreen() {
           t
         ),
       });
+      if (res.action !== Share.dismissedAction) {
+        triggerReviewAfterActivity('daily_dua_shared');
+      }
     } catch (error) {
       console.log('Daily dua share error:', error);
     }
@@ -315,9 +325,12 @@ export default function HomeScreen() {
     safeHaptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
     logEvent('prayer_times_shared', { city: selectedCity.name });
     try {
-      await Share.share({
+      const res = await Share.share({
         message: formatPrayerTimesShareMessage(selectedCity.name, selectedDistrict, prayerTimes, formatGregorianDate(), t),
       });
+      if (res.action !== Share.dismissedAction) {
+        triggerReviewAfterActivity('prayer_times_shared');
+      }
     } catch (error) {
       console.log('Prayer times share error:', error);
     }

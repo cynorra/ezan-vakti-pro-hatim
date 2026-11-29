@@ -18,6 +18,7 @@ import {
 } from '@/lib/quran';
 import { InlineBanner } from '@/components/InlineBanner';
 import { showInterstitialIfDue } from '@/lib/ads';
+import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
 
 const MIN_FONT = 20;
 const MAX_FONT = 44;
@@ -62,7 +63,9 @@ export default function QuranReaderScreen() {
   const goTo = useCallback(
     (n: number) => {
       if (n < 1 || n > 114) return;
-      showInterstitialIfDue('quran_surah_change');
+      showInterstitialIfDue('quran_surah_change').then((adShown) => {
+        if (!adShown) triggerReviewAfterActivity('quran_surah');
+      });
       router.replace({ pathname: '/quran/[id]', params: { id: String(n), ayah: '1' } });
     },
     [router]
@@ -71,7 +74,10 @@ export default function QuranReaderScreen() {
   const shareAyah = async (index: number) => {
     const a = surah.v[index];
     try {
-      await Share.share({ message: `${a[0]}\n\n${a[1]}\n\n— ${surah.tr} ${index + 1}` });
+      const res = await Share.share({ message: `${a[0]}\n\n${a[1]}\n\n— ${surah.tr} ${index + 1}` });
+      if (res.action !== Share.dismissedAction) {
+        triggerReviewAfterActivity('quran_ayah_shared');
+      }
     } catch {
       /* user cancelled */
     }

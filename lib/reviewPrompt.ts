@@ -1,13 +1,19 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as StoreReview from 'expo-store-review';
 import { AppState, Linking } from 'react-native';
+import { logEvent } from '@/lib/analytics';
 
 const STORAGE_KEY = 'app_review_prompt_state_v1';
 const PACKAGE_ID = 'com.cynnora.ezanvakti';
 const PLAY_STORE_WEB_URL = `https://play.google.com/store/apps/details?id=${PACKAGE_ID}`;
-const MIN_LAUNCHES = 3;
+const MIN_LAUNCHES = 2;
 const MAX_PROMPTS = 3;
-const COOLDOWN_MS = 21 * 24 * 60 * 60 * 1000; // 21 days
+const COOLDOWN_MS = 14 * 24 * 60 * 60 * 1000; // 14 days
+const ACTIVITY_DELAY_MS = 1200;
+
+let sessionPrompted = false;
+let requestInFlight = false;
+let pendingActivityTimer: ReturnType<typeof setTimeout> | null = null;
 
 interface ReviewState {
   launchCount: number;
@@ -45,13 +51,8 @@ async function saveState(state: ReviewState): Promise<void> {
   }
 }
 
-export async function recordLaunchAndShouldPrompt(): Promise<boolean> {
-  const state = await loadState();
-  state.launchCount += 1;
-  await saveState(state);
-
+function isStateEligible(state: ReviewState): boolean {
   if (state.hasRated || state.neverAsk) return false;
-  if (state.launchCount < MIN_LAUNCHES) return false;
   if (state.promptCount >= MAX_PROMPTS) return false;
   if (state.lastPromptAt > 0 && Date.now() - state.lastPromptAt < COOLDOWN_MS) {
     return false;
@@ -59,26 +60,63 @@ export async function recordLaunchAndShouldPrompt(): Promise<boolean> {
   return true;
 }
 
+export async function recordLaunchAndShouldPrompt(): Promise<boolean> {
+  const state = await loadState();
+  state.launchCount += 1;
+  await saveState(state);
+
+  if (sessionPrompted || requestInFlight) return false;
+  if (state.launchCount < MIN_LAUNCHES) return false;
+  return isStateEligible(state);
+}
+
 /**
  * Shows Google Play's in-app rating sheet. Play decides whether it actually appears
  * (quota) and never reports whether the user rated, so we only count the attempt.
  */
-export async function requestInAppReview(): Promise<void> {
+export async function requestInAppReview(source: string = 'launch'): Promise<void> {
+  if (sessionPrompted || requestInFlight) return;
+  requestInFlight = true;
   try {
     if (AppState.currentState !== 'active') return;
-    if (!(await StoreReview.isAvailableAsync())) return;
-    await StoreReview.requestReview();
     const state = await loadState();
+    if (!isStateEligible(state)) return;
+    if (!(await StoreReview.isAvailableAsync())) return;
+
+    sessionPrompted = true;
+    await StoreReview.requestReview();
     state.promptCount += 1;
     state.lastPromptAt = Date.now();
     await saveState(state);
+    logEvent('review_prompt_requested', { source, launch_count: state.launchCount, prompt_count: state.promptCount });
   } catch {
     // A failed review request must never disturb the user
+  } finally {
+    requestInFlight = false;
   }
+}
+
+/**
+ * Triggers the Play in-app review sheet shortly after a positive user activity
+ * (e.g., completing a tesbih target, marking a juz/hatim, sharing a dua, logging kaza),
+ * even on the 1st launch. Safe to call repeatedly: guarded by session flag, cooldown, and max attempts.
+ */
+export function triggerReviewAfterActivity(source: string, delayMs: number = ACTIVITY_DELAY_MS): void {
+  if (sessionPrompted || requestInFlight || pendingActivityTimer) return;
+  pendingActivityTimer = setTimeout(() => {
+    pendingActivityTimer = null;
+    requestInAppReview(source);
+  }, delayMs);
 }
 
 // For the explicit "Rate" button in Settings: Play advises against using the in-app sheet from a button.
 export async function openPlayStoreReview(): Promise<void> {
+  sessionPrompted = true;
+  const state = await loadState();
+  state.hasRated = true;
+  state.lastPromptAt = Date.now();
+  await saveState(state);
+
   Linking.openURL(`market://details?id=${PACKAGE_ID}`).catch(() => {
     Linking.openURL(PLAY_STORE_WEB_URL).catch(() => {});
   });

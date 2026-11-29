@@ -31,6 +31,7 @@ import { PLAY_STORE_URL } from '@/lib/share';
 import { localWeekStartKey } from '@/lib/date-keys';
 import { InlineBanner } from '@/components/InlineBanner';
 import { showInterstitialIfDue } from '@/lib/ads';
+import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
 
 const HATIM_USER_NAME_KEY = 'hatim_user_name';
 
@@ -152,6 +153,7 @@ export default function HatimScreen() {
       AsyncStorage.setItem(HATIM_USER_NAME_KEY, userName.trim()).catch(() => {});
       safeHaptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
       logJuzSelected(juzNumber, selectedSharedHatim.id);
+      triggerReviewAfterActivity('shared_hatim_juz_joined');
     } catch (error) {
       alert(error instanceof JuzTakenError ? t('hatim.juzTaken') : t('common.errorGeneric'));
     }
@@ -243,7 +245,11 @@ export default function HatimScreen() {
     setProgress(newProgress);
     saveProgress(newProgress);
     logEvent('individual_juz_toggle', { juz_number: juzNumber, completed: newProgress[juzNumber] });
-    if (newProgress[juzNumber]) showInterstitialIfDue('juz_completed');
+    if (newProgress[juzNumber]) {
+      showInterstitialIfDue('juz_completed').then((adShown) => {
+        if (!adShown) triggerReviewAfterActivity('juz_completed');
+      });
+    }
     safeHaptics.impactAsync(
       newProgress[juzNumber]
         ? Haptics.ImpactFeedbackStyle.Medium
@@ -282,6 +288,7 @@ export default function HatimScreen() {
     } catch (error) {
       console.log('Completion share error:', error);
     }
+    triggerReviewAfterActivity('hatim_completed');
   };
 
   const handleShareProgress = async () => {

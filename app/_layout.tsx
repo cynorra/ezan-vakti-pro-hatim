@@ -26,13 +26,13 @@ export default function RootLayout() {
     return () => clearTimeout(t);
   }, [showSplash]);
 
-  // Ask for a Play rating a few seconds after the splash, from the 3rd launch on.
+  // Ask for a Play rating a few seconds after the splash, from the 2nd launch on.
   useEffect(() => {
     if (showSplash) return;
     let cancelled = false;
     let timer: ReturnType<typeof setTimeout> | null = null;
     recordLaunchAndShouldPrompt().then((shouldAsk) => {
-      if (!cancelled && shouldAsk) timer = setTimeout(requestInAppReview, 6000);
+      if (!cancelled && shouldAsk) timer = setTimeout(() => requestInAppReview('launch'), 6000);
     });
     return () => {
       cancelled = true;

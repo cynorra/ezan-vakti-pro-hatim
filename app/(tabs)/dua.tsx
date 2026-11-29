@@ -24,6 +24,7 @@ import { dailyDuas, duaCategories, getDailyDua, localizeDua, Dua } from '@/lib/d
 import { formatDuaShareMessage } from '@/lib/share';
 import { getHijriDate } from '@/lib/hijri';
 import { InlineBanner } from '@/components/InlineBanner';
+import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
 
 const CATEGORY_ICONS: Record<string, string> = {
   all: 'apps-outline',
@@ -72,10 +73,13 @@ export default function DuaScreen() {
     safeHaptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
     try {
       const message = formatDuaShareMessage(dua, t);
-      await Share.share({
+      const res = await Share.share({
         message,
         title: dua.title,
       });
+      if (res.action !== Share.dismissedAction) {
+        triggerReviewAfterActivity('dua_shared');
+      }
     } catch (error) {
       console.log('Share text error:', error);
     }
@@ -101,6 +105,7 @@ export default function DuaScreen() {
             dialogTitle: dua.title,
             UTI: 'public.png',
           });
+          triggerReviewAfterActivity('dua_image_shared');
         } else {
           await handleShareText(dua);
         }

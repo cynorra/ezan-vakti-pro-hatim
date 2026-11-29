@@ -20,6 +20,7 @@ import { useTranslation } from 'react-i18next';
 import { logEvent } from '@/lib/analytics';
 import { PLAY_STORE_URL } from '@/lib/share';
 import { InlineBanner } from '@/components/InlineBanner';
+import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
 
 interface KazaData {
   sabah: number;
@@ -108,6 +109,9 @@ export default function KazaScreen() {
         safeHaptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
       } else {
         safeHaptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
+        if (totalKaza(prev) > 0) {
+          triggerReviewAfterActivity('kaza_logged');
+        }
       }
       if (totalKaza(prev) > 0 && totalKaza(newData) === 0) {
         celebrateKazaCompleted();
@@ -127,6 +131,7 @@ export default function KazaScreen() {
         safeHaptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
       } else {
         safeHaptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
+        triggerReviewAfterActivity('kaza_logged');
       }
 
       if (totalKaza(prev) > 0 && totalKaza(newData) === 0) {
