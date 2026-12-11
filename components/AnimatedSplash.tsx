@@ -26,14 +26,15 @@ export function AnimatedSplash({ onFinish }: AnimatedSplashProps) {
   const containerOpacity = useRef(new Animated.Value(1)).current;
 
   useEffect(() => {
-    Animated.loop(
+    const crescentLoop = Animated.loop(
       Animated.timing(crescentRotate, {
         toValue: 1,
         duration: 12000,
         easing: Easing.linear,
         useNativeDriver: true,
       })
-    ).start();
+    );
+    crescentLoop.start();
 
     const twinkleLoop = (value: Animated.Value, delay: number) =>
       Animated.loop(
@@ -42,9 +43,8 @@ export function AnimatedSplash({ onFinish }: AnimatedSplashProps) {
           Animated.timing(value, { toValue: 0.2, duration: 900, easing: Easing.inOut(Easing.ease), useNativeDriver: true }),
         ])
       );
-    twinkleLoop(twinkle1, 0).start();
-    twinkleLoop(twinkle2, 300).start();
-    twinkleLoop(twinkle3, 600).start();
+    const twinkles = [twinkleLoop(twinkle1, 0), twinkleLoop(twinkle2, 300), twinkleLoop(twinkle3, 600)];
+    twinkles.forEach((loop) => loop.start());
 
     const sequence = Animated.sequence([
       Animated.parallel([
@@ -63,14 +63,28 @@ export function AnimatedSplash({ onFinish }: AnimatedSplashProps) {
       Animated.delay(650),
     ]);
 
-    sequence.start(() => {
-      Animated.timing(containerOpacity, {
-        toValue: 0,
-        duration: 380,
-        easing: Easing.in(Easing.cubic),
-        useNativeDriver: true,
-      }).start(() => onFinish());
+    const fadeOut = Animated.timing(containerOpacity, {
+      toValue: 0,
+      duration: 380,
+      easing: Easing.in(Easing.cubic),
+      useNativeDriver: true,
     });
+
+    sequence.start(({ finished }) => {
+      if (!finished) return;
+      fadeOut.start((result) => {
+        if (result.finished) onFinish();
+      });
+    });
+
+    // The overlay can be removed mid-animation (RootLayout's fallback timer); leaving
+    // native-driver animations running on removed views crashes Android.
+    return () => {
+      sequence.stop();
+      fadeOut.stop();
+      crescentLoop.stop();
+      twinkles.forEach((loop) => loop.stop());
+    };
   }, []);
 
   const rotateInterpolate = crescentRotate.interpolate({

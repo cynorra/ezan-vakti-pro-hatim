@@ -20,12 +20,32 @@ interface NextPrayerCountdownProps {
   prayerTimes: PrayerTimes;
 }
 
+function getCountdown(time: string) {
+  const now = new Date();
+  const [hours, minutes] = time.split(':').map(Number);
+
+  const targetTime = new Date();
+  targetTime.setHours(hours, minutes, 0, 0);
+
+  if (targetTime <= now) {
+    targetTime.setDate(targetTime.getDate() + 1);
+  }
+
+  const diff = targetTime.getTime() - now.getTime();
+  return {
+    hours: Math.floor(diff / (1000 * 60 * 60)),
+    minutes: Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60)),
+    seconds: Math.floor((diff % (1000 * 60)) / 1000),
+  };
+}
+
 export function NextPrayerCountdown({ prayerTimes }: NextPrayerCountdownProps) {
   const { t } = useTranslation();
   const colorScheme = useColorScheme() ?? 'light';
   const colors = Colors[colorScheme];
-  const [countdown, setCountdown] = useState({ hours: 0, minutes: 0, seconds: 0 });
   const nextPrayer = useMemo(() => getNextPrayer(prayerTimes), [prayerTimes]);
+  // Computed on the first render: starting from 0:00 flashed the "prayer soon" state and its animation.
+  const [countdown, setCountdown] = useState(() => getCountdown(nextPrayer.time));
   const pulseAnim = useRef(new Animated.Value(1)).current;
 
   const isSoon = countdown.hours === 0 && countdown.minutes < 30;
@@ -59,24 +79,7 @@ export function NextPrayerCountdown({ prayerTimes }: NextPrayerCountdownProps) {
   useEffect(() => {
     updateWidget(t(`prayerTimes.${PRAYER_I18N_KEY[nextPrayer.name] ?? 'imsak'}`), nextPrayer.time);
     
-    const calculateCountdown = () => {
-      const now = new Date();
-      const [hours, minutes] = nextPrayer.time.split(':').map(Number);
-      
-      let targetTime = new Date();
-      targetTime.setHours(hours, minutes, 0, 0);
-      
-      if (targetTime <= now) {
-        targetTime.setDate(targetTime.getDate() + 1);
-      }
-      
-      const diff = targetTime.getTime() - now.getTime();
-      const h = Math.floor(diff / (1000 * 60 * 60));
-      const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-      const s = Math.floor((diff % (1000 * 60)) / 1000);
-      
-      setCountdown({ hours: h, minutes: m, seconds: s });
-    };
+    const calculateCountdown = () => setCountdown(getCountdown(nextPrayer.time));
 
     calculateCountdown();
     const interval = setInterval(calculateCountdown, 1000);
