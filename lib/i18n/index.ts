@@ -66,24 +66,23 @@ const resources = {
   bs: { translation: bs },
 };
 
-const initI18n = async () => {
-  let savedLanguage = await AsyncStorage.getItem('appLanguage');
+const deviceLanguage = getLocales()[0]?.languageCode ?? '';
 
-  if (!savedLanguage) {
-    const deviceLanguage = getLocales()[0]?.languageCode;
-    savedLanguage = Object.keys(resources).includes(deviceLanguage || '') ? deviceLanguage : 'en';
-  }
+// Must be synchronous: screens read i18n.language on their very first render.
+// Waiting for AsyncStorage before init() left it undefined and crashed HomeScreen.
+i18n.use(initReactI18next).init({
+  resources,
+  lng: Object.keys(resources).includes(deviceLanguage) ? deviceLanguage : 'en',
+  fallbackLng: 'en',
+  initAsync: false,
+  interpolation: {
+    escapeValue: false,
+  },
+});
 
-  await i18n.use(initReactI18next).init({
-    resources,
-    lng: savedLanguage || 'en',
-    fallbackLng: 'en',
-    interpolation: {
-      escapeValue: false,
-    },
-  });
-};
-
-initI18n();
+// The language picked in Settings is applied as soon as it is read; screens re-render.
+AsyncStorage.getItem('appLanguage')
+  .then((saved) => (saved && saved !== i18n.language ? i18n.changeLanguage(saved) : undefined))
+  .catch(() => {});
 
 export default i18n;
