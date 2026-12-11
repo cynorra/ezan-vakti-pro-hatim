@@ -103,7 +103,8 @@
       "mecca": "Mekki ezan",
       "medina": "Medini ezan",
       "egypt": "Egipatski ezan"
-    }
+    },
+    "fasting": "Post ponedjeljkom i četvrtkom"
   },
   "qibla": {
     "title": "KIBLA KOMPAS",
@@ -172,7 +173,12 @@
     "kazaDebtReminder": "Imate {{count}} propuštenih namaza na čekanju, mogli biste nadoknaditi nekoliko večeras 🕌",
     "streakReminder": "Vaš niz od {{streak}} dana traje, nastavite tako i danas! 🔥",
     "prayerTitle": "{{prayer}} vakat",
-    "prayerBody": "Nastupio je {{prayer}} vakat za grad {{city}}."
+    "prayerBody": "Nastupio je {{prayer}} vakat za grad {{city}}.",
+    "religiousKandil": "Mubarek noć. Provedite je u dovi i ibadetu 🤲",
+    "religiousEid": "Bajram šerif mubarek olsun! Ne zaboravite se javiti najmilijima ✨",
+    "religiousOther": "Danas je mubarek dan. Sjetite ga se dovom 🤲",
+    "fastingTitle": "🌙 Sutra je dobrovoljni post",
+    "fastingBody": "Donesite nijet i ne propustite sehur za post ponedjeljkom i četvrtkom."
   },
   "ramadan": {
     "badge": "RAMAZAN",
@@ -294,5 +300,11 @@
       "dhikr": "Zikr",
       "charity": "Dobro djelo / Sadaaka"
     }
+  },
+  "threeMonths": {
+    "title": "Tri mubarek mjeseca",
+    "ramadanIn": "Do Ramazana {{days}} dana",
+    "dua": "Allahu, blagoslovi nam redžeb i ša'ban i dozvoli nam da dočekamo ramazan.",
+    "zikr": "Zikr"
   }
 }

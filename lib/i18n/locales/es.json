@@ -103,7 +103,8 @@
       "mecca": "Adhan de La Meca",
       "medina": "Adhan de Medina",
       "egypt": "Adhan egipcio"
-    }
+    },
+    "fasting": "Ayuno de lunes y jueves"
   },
   "common": {
     "cancel": "Cancelar",
@@ -172,7 +173,12 @@
     "kazaDebtReminder": "Tienes {{count}} oraciones pendientes, podrías hacer algunas esta noche 🕌",
     "streakReminder": "¡Llevas una racha de {{streak}} días! Mantenla hoy también 🔥",
     "prayerTitle": "Hora de {{prayer}}",
-    "prayerBody": "Es hora de {{prayer}} en {{city}}."
+    "prayerBody": "Es hora de {{prayer}} en {{city}}.",
+    "religiousKandil": "Una noche bendita. Dedícala a la oración y al recuerdo 🤲",
+    "religiousEid": "¡Eid Mubarak! No olvides saludar a tus seres queridos ✨",
+    "religiousOther": "Hoy es un día bendito. Recuérdalo con una súplica 🤲",
+    "fastingTitle": "🌙 Mañana, ayuno voluntario",
+    "fastingBody": "Haz tu intención y no pierdas el suhur para el ayuno de lunes y jueves."
   },
   "ramadan": {
     "badge": "RAMADÁN",
@@ -294,5 +300,11 @@
       "dhikr": "Dhikr",
       "charity": "Buena acción / Sadaqa"
     }
+  },
+  "threeMonths": {
+    "title": "Los tres meses sagrados",
+    "ramadanIn": "Faltan {{days}} días para Ramadán",
+    "dua": "Oh Allah, bendícenos en Rayab y Shaabán y permítenos llegar a Ramadán.",
+    "zikr": "Hacer dhikr"
   }
 }

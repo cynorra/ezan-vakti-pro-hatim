@@ -6,7 +6,9 @@ import { getDailyHealingVerse, localizeVerse } from './data/quran-verses';
 import { getCurrentStreak } from './streak';
 import i18n from './i18n';
 import type { PrayerTimes } from './prayer-times';
-import { localDateKey, localWeekStartKey } from './date-keys';
+import { localWeekStartKey } from './date-keys';
+import { religiousDays, TURKEY_ONLY_DAYS, ReligiousDay } from './data/religious-days';
+import { getHijriDate } from './hijri';
 
 // SettingsModal, her namaz için ayrı aç/kapa tercihini bu anahtar altında saklıyor
 // (fajr/sunrise/dhuhr/asr/maghrib/isha). Türkçe vakit adları burada dahili anahtar
@@ -85,11 +87,7 @@ export async function getPrayerNotificationSound(): Promise<string | true> {
 }
 
 const PRAYER_PREFIX = 'prayer-';
-const DAILY_DUA_PREFIX = 'daily-dua-';
-const ENGAGEMENT_ID = 'engagement-evening';
-const DAILY_DUA_WINDOW_DAYS = 7;
-const DAILY_DUA_HOUR = 9;
-const DAILY_DUA_MINUTE = 0;
+const ENGAGEMENT_PREFIX = 'engagement-evening';
 
 const EVENING_MESSAGE_KEYS = [
   'notifications.eveningMsg1',
@@ -342,73 +340,66 @@ async function cancelPrayerNotifications() {
   );
 }
 
-// Günün duasını her gün önceden hesaplanabildiğinden (getDailyDua tarihe göre
-// deterministik döner), ileriye dönük N günü ayrı ayrı zamanlıyoruz; bu sayede
-// bildirim içeriği "Namaz Vakti" gibi statik kalmayıp her gün gerçekten değişiyor.
-export async function scheduleDailyDuaReminders() {
-  if (Platform.OS === 'web') return;
-
+// Dua, verse and evening reminders repeat weekly with a different text per weekday, so
+// they keep arriving even if the app is never opened again. Every app open (and the
+// background refresh) replaces them with the next seven days' content.
+async function cancelByPrefix(prefix: string) {
   const scheduled = await Notifications.getAllScheduledNotificationsAsync();
   await Promise.all(
     scheduled
-      .filter((n) => n.identifier.startsWith(DAILY_DUA_PREFIX))
+      .filter((n) => n.identifier.startsWith(prefix))
       .map((n) => Notifications.cancelScheduledNotificationAsync(n.identifier))
   );
+}
+
+async function scheduleWeekly(
+  prefix: string,
+  hour: number,
+  minute: number,
+  contentFor: (date: Date, isNext: boolean) => Notifications.NotificationContentInput
+) {
+  if (Platform.OS === 'web') return;
+  await cancelByPrefix(prefix);
 
   const now = new Date();
-  for (let i = 0; i < DAILY_DUA_WINDOW_DAYS; i++) {
-    const targetDate = new Date(now);
-    targetDate.setDate(now.getDate() + i);
-    targetDate.setHours(DAILY_DUA_HOUR, DAILY_DUA_MINUTE, 0, 0);
-    if (targetDate.getTime() <= now.getTime()) continue;
-
-    const dua = localizeDua(getDailyDua(targetDate), i18n.language);
+  let scheduled = 0;
+  // Eight days, because today's time may already have passed.
+  for (let i = 0; i < 8 && scheduled < 7; i++) {
+    const date = new Date(now.getFullYear(), now.getMonth(), now.getDate() + i, hour, minute);
+    if (date.getTime() <= now.getTime()) continue;
+    const weekday = date.getDay() + 1; // 1 = Sunday
     await safeSchedule({
-      identifier: `${DAILY_DUA_PREFIX}${localDateKey(targetDate)}`,
-      content: {
-        title: i18n.t('notifications.dailyDuaTitle'),
-        body: i18n.t('notifications.dailyDuaBody', { title: dua.title }),
-        sound: true,
-        data: { screen: 'dua', duaId: dua.id },
-      },
-      trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date: targetDate } as any,
+      identifier: `${prefix}-w${weekday}`,
+      content: contentFor(date, scheduled === 0),
+      trigger: { type: Notifications.SchedulableTriggerInputTypes.WEEKLY, weekday, hour, minute },
     });
+    scheduled++;
   }
 }
 
-const DAILY_VERSE_PREFIX = 'daily-verse-';
-const DAILY_VERSE_HOUR = 16;
-const DAILY_VERSE_MINUTE = 30;
+const DAILY_DUA_HOUR = 9;
+
+export async function scheduleDailyDuaReminders() {
+  await scheduleWeekly('daily-dua', DAILY_DUA_HOUR, 0, (date) => {
+    const dua = localizeDua(getDailyDua(date), i18n.language);
+    return {
+      title: i18n.t('notifications.dailyDuaTitle'),
+      body: i18n.t('notifications.dailyDuaBody', { title: dua.title }),
+      data: { screen: 'dua', duaId: dua.id },
+    };
+  });
+}
 
 export async function scheduleDailyVerseReminders() {
-  if (Platform.OS === 'web') return;
-
-  const scheduled = await Notifications.getAllScheduledNotificationsAsync();
-  await Promise.all(
-    scheduled
-      .filter((n) => n.identifier.startsWith(DAILY_VERSE_PREFIX))
-      .map((n) => Notifications.cancelScheduledNotificationAsync(n.identifier))
-  );
-
-  const now = new Date();
-  for (let i = 0; i < DAILY_DUA_WINDOW_DAYS; i++) {
-    const targetDate = new Date(now);
-    targetDate.setDate(now.getDate() + i);
-    targetDate.setHours(DAILY_VERSE_HOUR, DAILY_VERSE_MINUTE, 0, 0);
-    if (targetDate.getTime() <= now.getTime()) continue;
-
-    const verse = getDailyHealingVerse(targetDate);
-    await safeSchedule({
-      identifier: `${DAILY_VERSE_PREFIX}${localDateKey(targetDate)}`,
-      content: {
-        title: i18n.t('notifications.verseTitle') || '📖 Şifa & Huzur Ayeti',
-        body: (({ text, surah }) => `"${text}" — ${surah}, ${verse.verseNumber} ✨`)(localizeVerse(verse, i18n.language)),
-        sound: true,
-        data: { screen: 'home', verseId: verse.id },
-      },
-      trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date: targetDate } as any,
-    });
-  }
+  await scheduleWeekly('daily-verse', 16, 30, (date) => {
+    const verse = getDailyHealingVerse(date);
+    const { text, surah } = localizeVerse(verse, i18n.language);
+    return {
+      title: i18n.t('notifications.verseTitle'),
+      body: `"${text}" — ${surah}, ${verse.verseNumber} ✨`,
+      data: { screen: 'home', verseId: verse.id },
+    };
+  });
 }
 
 function getWeekStartISO(date = new Date()) {
@@ -454,21 +445,13 @@ async function getPersonalizedEveningMessage(): Promise<string> {
 }
 
 export async function scheduleEveningEngagementReminder() {
-  if (Platform.OS === 'web') return;
+  const personal = await getPersonalizedEveningMessage();
 
-  await Notifications.cancelScheduledNotificationAsync(ENGAGEMENT_ID).catch(() => {});
-
-  const message = await getPersonalizedEveningMessage();
-
-  await safeSchedule({
-    identifier: ENGAGEMENT_ID,
-    content: {
-      title: i18n.t('notifications.eveningTitle'),
-      body: message,
-      sound: true,
-    },
-    trigger: { type: Notifications.SchedulableTriggerInputTypes.DAILY, hour: 20, minute: 30 },
-  });
+  await scheduleWeekly(ENGAGEMENT_PREFIX, 20, 30, (date, isNext) => ({
+    title: i18n.t('notifications.eveningTitle'),
+    // Only the next one is based on today's progress; later ones rotate.
+    body: isNext ? personal : i18n.t(EVENING_MESSAGE_KEYS[date.getDay() % EVENING_MESSAGE_KEYS.length]),
+  }));
 }
 
 const FRIDAY_REMINDER_ID = 'friday-morning-reminder';
@@ -495,32 +478,68 @@ export async function scheduleFridayReminder() {
   });
 }
 
-const MIDDAY_REMINDER_ID = 'midday-inspiration-reminder';
+const RELIGIOUS_PREFIX = 'religious-';
 
-export async function scheduleMiddayInspirationReminder() {
+// Local time of day for each kind of notice. A kandil is the evening of its listed date.
+function religiousHour(day: ReligiousDay): number {
+  if (day.type === 'kandil') return 17;
+  return day.type === 'eid' ? 8 : 10;
+}
+
+/** All upcoming kandils, Ramadan and eids, scheduled months ahead. */
+export async function scheduleReligiousDayReminders() {
   if (Platform.OS === 'web') return;
+  await cancelByPrefix(RELIGIOUS_PREFIX);
 
-  await Notifications.cancelScheduledNotificationAsync(MIDDAY_REMINDER_ID).catch(() => {});
+  const turkish = i18n.language.startsWith('tr');
+  const now = Date.now();
+  for (const day of religiousDays) {
+    if (!turkish && TURKEY_ONLY_DAYS.has(day.key)) continue;
+    if (day.type === 'eid' && day.day !== 1) continue;
+    const [year, month, dayOfMonth] = day.date.split('-').map(Number);
+    const at = new Date(year, month - 1, dayOfMonth, religiousHour(day), 0);
+    if (at.getTime() <= now) continue;
 
-  await safeSchedule({
-    identifier: MIDDAY_REMINDER_ID,
-    content: {
-      title: i18n.t('notifications.middayTitle'),
-      body: i18n.t('notifications.middayBody'),
-      sound: true,
-      data: { screen: 'tesbih' },
-    },
-    trigger: {
-      type: Notifications.SchedulableTriggerInputTypes.DAILY,
-      hour: 14,
-      minute: 15,
-    },
-  });
+    const bodyKey = day.type === 'kandil' ? 'religiousKandil' : day.type === 'eid' ? 'religiousEid' : 'religiousOther';
+    await safeSchedule({
+      identifier: `${RELIGIOUS_PREFIX}${day.date}-${day.key}`,
+      content: {
+        title: `🌙 ${i18n.t(`religiousDays.names.${day.key}`, { day: day.day })}`,
+        body: i18n.t(`notifications.${bodyKey}`),
+        data: { screen: 'home' },
+      },
+      trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date: at },
+    });
+  }
+}
+
+export const FASTING_REMINDER_KEY = 'fasting_reminder';
+const FASTING_PREFIX = 'fasting-';
+
+/** Opt-in: Sunday and Wednesday evening, before the Monday and Thursday fasts. */
+export async function scheduleFastingReminders() {
+  if (Platform.OS === 'web') return;
+  await cancelByPrefix(FASTING_PREFIX);
+  if ((await AsyncStorage.getItem(FASTING_REMINDER_KEY)) !== '1') return;
+  if (getHijriDate().month === 9) return; // Ramadan is already fasted
+
+  for (const weekday of [1, 4]) {
+    await safeSchedule({
+      identifier: `${FASTING_PREFIX}w${weekday}`,
+      content: {
+        title: i18n.t('notifications.fastingTitle'),
+        body: i18n.t('notifications.fastingBody'),
+        data: { screen: 'home' },
+      },
+      trigger: { type: Notifications.SchedulableTriggerInputTypes.WEEKLY, weekday, hour: 20, minute: 0 },
+    });
+  }
 }
 
 // Prayer times shift every day, so one repeating "daily at HH:MM" notification drifts
 // (by ~30 min over a month). Each of the next days gets its own dated notification;
-// opening the app reschedules the window. iOS allows only 64 pending notifications.
+// opening the app (or the
+// background refresh) reschedules the window. iOS allows only 64 pending notifications.
 // Android keeps up to ~500 alarms per app: 21 days x 6 prayers x (alert + pre-reminder) = 252.
 const PRAYER_DAYS_AHEAD = Platform.OS === 'ios' ? 3 : 21;
 
@@ -532,6 +551,8 @@ export async function scheduleAllPrayers(
   if (Platform.OS === 'web') return;
 
   await cancelPrayerNotifications();
+  // Reminders only older versions scheduled.
+  await Notifications.cancelScheduledNotificationAsync('midday-inspiration-reminder').catch(() => {});
 
   const enabledPrayers = await getEnabledPrayerNames();
   const reminderMins = await getReminderMinutes();
@@ -565,9 +586,10 @@ export async function scheduleAllPrayers(
   for (const schedule of [
     scheduleDailyDuaReminders,
     scheduleDailyVerseReminders,
-    scheduleMiddayInspirationReminder,
     scheduleEveningEngagementReminder,
     scheduleFridayReminder,
+    scheduleReligiousDayReminders,
+    scheduleFastingReminders,
   ]) {
     try {
       await schedule();

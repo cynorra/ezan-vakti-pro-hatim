@@ -122,7 +122,8 @@
       "egypt": "Egyptian Adhan",
       "soft": "Gentle notification (recommended)",
       "silent": "Silent"
-    }
+    },
+    "fasting": "Monday & Thursday fasting"
   },
   "qibla": {
     "title": "QIBLA COMPASS",
@@ -179,7 +180,12 @@
     "streakReminder": "Your {{streak}}-day streak is going, keep it up today too 🔥",
     "prayerTitle": "{{prayer}} Time",
     "prayerBody": "It's {{prayer}} time for {{city}}.",
-    "prayerBodyNext": "{{city}} • Next: {{next}} {{time}}"
+    "prayerBodyNext": "{{city}} • Next: {{next}} {{time}}",
+    "religiousKandil": "A blessed night. Spend it in prayer and remembrance 🤲",
+    "religiousEid": "Eid Mubarak! Remember to reach out to your loved ones ✨",
+    "religiousOther": "Today is a blessed day. Remember it with a prayer 🤲",
+    "fastingTitle": "🌙 Voluntary fast tomorrow",
+    "fastingBody": "Make your intention and don't miss suhoor for the Monday and Thursday fast."
   },
   "ramadan": {
     "badge": "RAMADAN",
@@ -331,5 +337,11 @@
     "share": "Share",
     "bookmark": "Bookmark",
     "credit": "Arabic text: Tanzil Project (tanzil.net), Uthmani. Turkish meaning: Elmalili Muhammed Hamdi Yazir."
+  },
+  "threeMonths": {
+    "title": "The Three Sacred Months",
+    "ramadanIn": "{{days}} days until Ramadan",
+    "dua": "O Allah, bless us in Rajab and Sha'ban and let us reach Ramadan.",
+    "zikr": "Do dhikr"
   }
 }

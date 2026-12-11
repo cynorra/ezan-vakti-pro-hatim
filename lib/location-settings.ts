@@ -8,7 +8,9 @@ import {
   CALCULATION_METHODS,
   getAsrFactorForCountry,
   getDefaultMethodForCountry,
+  calculatePrayerTimes,
 } from './prayer-times';
+import { getHijriDate } from './hijri';
 
 const LOCATION_KEY = 'selected_location';
 const METHOD_KEY = 'calc_method';
@@ -83,6 +85,21 @@ export function resolveMethod(setting: MethodSetting, countryCode: string) {
   const method = setting === 'auto' ? getDefaultMethodForCountry(countryCode) : setting;
   const asrFactor = setting === 'auto' ? getAsrFactorForCountry(countryCode, method) : CALCULATION_METHODS[method].asrFactor;
   return { method, asrFactor };
+}
+
+/** Prayer times for a saved location; shared by the home screen and the background refresh. */
+export function prayerTimesFor(location: SavedLocation, setting: MethodSetting, date: Date) {
+  const { method, asrFactor } = resolveMethod(setting, location.countryCode);
+  return calculatePrayerTimes(location.city.latitude, location.city.longitude, date, {
+    method,
+    asrFactor,
+    timezone: location.timezone,
+    ramadan: getHijriDate(date).month === 9,
+  });
+}
+
+export function locationLabel(location: SavedLocation): string {
+  return `${location.city.name} / ${location.district}`;
 }
 
 export function getDeviceRegion(): string | null {

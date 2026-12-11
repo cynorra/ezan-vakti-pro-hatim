@@ -103,7 +103,8 @@
       "mecca": "Adhan della Mecca",
       "medina": "Adhan di Medina",
       "egypt": "Adhan egiziano"
-    }
+    },
+    "fasting": "Digiuno del lunedì e giovedì"
   },
   "common": {
     "cancel": "Annulla",
@@ -172,7 +173,12 @@
     "kazaDebtReminder": "Hai {{count}} preghiere omesse in sospeso, potresti recuperarne qualcuna stasera 🕌",
     "streakReminder": "La tua serie di {{streak}} giorni continua, mantienila anche oggi 🔥",
     "prayerTitle": "Ora di {{prayer}}",
-    "prayerBody": "È l'ora di {{prayer}} a {{city}}."
+    "prayerBody": "È l'ora di {{prayer}} a {{city}}.",
+    "religiousKandil": "Una notte benedetta. Trascorrila in preghiera e ricordo 🤲",
+    "religiousEid": "Eid Mubarak! Ricordati di sentire i tuoi cari ✨",
+    "religiousOther": "Oggi è un giorno benedetto. Ricordalo con una supplica 🤲",
+    "fastingTitle": "🌙 Domani digiuno volontario",
+    "fastingBody": "Formula l'intenzione e non saltare il suhur per il digiuno del lunedì e giovedì."
   },
   "ramadan": {
     "badge": "RAMADAN",
@@ -294,5 +300,11 @@
       "dhikr": "Dhikr",
       "charity": "Buona azione / Sadaqa"
     }
+  },
+  "threeMonths": {
+    "title": "I tre mesi sacri",
+    "ramadanIn": "{{days}} giorni al Ramadan",
+    "dua": "O Allah, benedicici in Rajab e Sha'ban e facci arrivare al Ramadan.",
+    "zikr": "Fai dhikr"
   }
 }

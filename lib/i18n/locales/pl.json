@@ -103,7 +103,8 @@
       "mecca": "Adhan z Mekki",
       "medina": "Adhan z Medyny",
       "egypt": "Egipski Adhan"
-    }
+    },
+    "fasting": "Post w poniedziałki i czwartki"
   },
   "common": {
     "cancel": "Anuluj",
@@ -172,7 +173,12 @@
     "kazaDebtReminder": "Czeka na Ciebie {{count}} zaległych modlitw, możesz odrobić kilka dziś wieczorem 🕌",
     "streakReminder": "Twoja seria {{streak}} dni trwa, utrzymaj ją również dzisiaj 🔥",
     "prayerTitle": "Czas na {{prayer}}",
-    "prayerBody": "Nadszedł czas na modlitwę {{prayer}} w mieście {{city}}."
+    "prayerBody": "Nadszedł czas na modlitwę {{prayer}} w mieście {{city}}.",
+    "religiousKandil": "Błogosławiona noc. Spędź ją na modlitwie i wspominaniu 🤲",
+    "religiousEid": "Eid Mubarak! Pamiętaj o swoich bliskich ✨",
+    "religiousOther": "Dziś błogosławiony dzień. Wspomnij go modlitwą 🤲",
+    "fastingTitle": "🌙 Jutro dobrowolny post",
+    "fastingBody": "Złóż intencję i nie przegap suhuru przed postem w poniedziałek i czwartek."
   },
   "ramadan": {
     "badge": "RAMADAN",
@@ -294,5 +300,11 @@
       "dhikr": "Dhikr",
       "charity": "Dobry uczynki / Sadaqa"
     }
+  },
+  "threeMonths": {
+    "title": "Trzy święte miesiące",
+    "ramadanIn": "Do ramadanu dni: {{days}}",
+    "dua": "O Allahu, pobłogosław nas w radżab i szaban i pozwól nam doczekać ramadanu.",
+    "zikr": "Odmów zikr"
   }
 }

@@ -103,7 +103,8 @@
       "mecca": "Adhan de La Mecque",
       "medina": "Adhan de Médine",
       "egypt": "Adhan égyptien"
-    }
+    },
+    "fasting": "Jeûne du lundi et du jeudi"
   },
   "common": {
     "cancel": "Annuler",
@@ -172,7 +173,12 @@
     "kazaDebtReminder": "Vous avez {{count}} prières manquées en attente, vous pourriez en rattraper ce soir 🕌",
     "streakReminder": "Votre série de {{streak}} jours continue, maintenez-la aujourd'hui aussi 🔥",
     "prayerTitle": "Heure de {{prayer}}",
-    "prayerBody": "C'est l'heure de {{prayer}} à {{city}}."
+    "prayerBody": "C'est l'heure de {{prayer}} à {{city}}.",
+    "religiousKandil": "Une nuit bénie. Passez-la en prière et en invocation 🤲",
+    "religiousEid": "Aïd Moubarak ! Pensez à contacter vos proches ✨",
+    "religiousOther": "Aujourd'hui est un jour béni. Pensez à faire une invocation 🤲",
+    "fastingTitle": "🌙 Jeûne surérogatoire demain",
+    "fastingBody": "Formulez l'intention et n'oubliez pas le sahour pour le jeûne du lundi et du jeudi."
   },
   "ramadan": {
     "badge": "RAMADAN",
@@ -294,5 +300,11 @@
       "dhikr": "Dhikr",
       "charity": "Bonne action / Sadaqa"
     }
+  },
+  "threeMonths": {
+    "title": "Les trois mois bénis",
+    "ramadanIn": "{{days}} jours avant le Ramadan",
+    "dua": "Ô Allah, bénis-nous en Rajab et Chaabane et fais-nous atteindre le Ramadan.",
+    "zikr": "Faire le dhikr"
   }
 }

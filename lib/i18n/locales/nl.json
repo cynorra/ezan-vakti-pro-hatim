@@ -103,7 +103,8 @@
       "mecca": "Mekka Adhan",
       "medina": "Medina Adhan",
       "egypt": "Egyptische Adhan"
-    }
+    },
+    "fasting": "Vasten op maandag en donderdag"
   },
   "common": {
     "cancel": "Annuleren",
@@ -172,7 +173,12 @@
     "kazaDebtReminder": "Er wachten {{count}} inhaalgebeden op je, je zou er vanavond een paar kunnen inhalen 🕌",
     "streakReminder": "Je reeks van {{streak}} dagen is bezig, zet hem vandaag ook voort 🔥",
     "prayerTitle": "Tijd voor {{prayer}}",
-    "prayerBody": "Het is tijd voor {{prayer}} in {{city}}."
+    "prayerBody": "Het is tijd voor {{prayer}} in {{city}}.",
+    "religiousKandil": "Een gezegende nacht. Breng die door in gebed en gedenken 🤲",
+    "religiousEid": "Eid Mubarak! Vergeet niet je dierbaren te groeten ✨",
+    "religiousOther": "Vandaag is een gezegende dag. Denk eraan met een smeekbede 🤲",
+    "fastingTitle": "🌙 Morgen vrijwillig vasten",
+    "fastingBody": "Maak je intentie en mis de suhoor niet voor het vasten op maandag en donderdag."
   },
   "ramadan": {
     "badge": "RAMADAN",
@@ -294,5 +300,11 @@
       "dhikr": "Dhikr",
       "charity": "Goede daad / Sadaqah"
     }
+  },
+  "threeMonths": {
+    "title": "De drie gezegende maanden",
+    "ramadanIn": "Nog {{days}} dagen tot Ramadan",
+    "dua": "O Allah, zegen ons in Radjab en Sha'ban en laat ons de Ramadan bereiken.",
+    "zikr": "Dhikr doen"
   }
 }

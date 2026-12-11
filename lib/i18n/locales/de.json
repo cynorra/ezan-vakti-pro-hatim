@@ -103,7 +103,8 @@
       "mecca": "Mekka-Adhan",
       "medina": "Medina-Adhan",
       "egypt": "Ägyptischer Adhan"
-    }
+    },
+    "fasting": "Fasten montags und donnerstags"
   },
   "common": {
     "cancel": "Abbrechen",
@@ -172,7 +173,12 @@
     "kazaDebtReminder": "Du hast noch {{count}} verpasste Gebete offen. Wie wäre es mit ein paar heute Abend? 🕌",
     "streakReminder": "Deine Serie von {{streak}} Tagen läuft, halte sie auch heute aufrecht 🔥",
     "prayerTitle": "Zeit für {{prayer}}",
-    "prayerBody": "Es ist Zeit für das {{prayer}}-Gebet in {{city}}."
+    "prayerBody": "Es ist Zeit für das {{prayer}}-Gebet in {{city}}.",
+    "religiousKandil": "Eine gesegnete Nacht. Verbringe sie im Gebet und Gedenken 🤲",
+    "religiousEid": "Eid Mubarak! Denk daran, dich bei deinen Lieben zu melden ✨",
+    "religiousOther": "Heute ist ein gesegneter Tag. Gedenke seiner im Bittgebet 🤲",
+    "fastingTitle": "🌙 Morgen freiwilliges Fasten",
+    "fastingBody": "Fasse die Absicht und verpasse den Sahur für das Montags- und Donnerstagsfasten nicht."
   },
   "ramadan": {
     "badge": "RAMADAN",
@@ -294,5 +300,11 @@
       "dhikr": "Dhikr",
       "charity": "Gute Tat / Sadaqah"
     }
+  },
+  "threeMonths": {
+    "title": "Die drei gesegneten Monate",
+    "ramadanIn": "Noch {{days}} Tage bis Ramadan",
+    "dua": "O Allah, segne uns im Radschab und Schaban und lass uns den Ramadan erreichen.",
+    "zikr": "Dhikr machen"
   }
 }

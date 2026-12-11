@@ -103,7 +103,8 @@
       "mecca": "メッカのアザーン",
       "medina": "マディーナのアザーン",
       "egypt": "エジプトのアザーン"
-    }
+    },
+    "fasting": "月・木の断食"
   },
   "common": {
     "cancel": "キャンセル",
@@ -172,7 +173,12 @@
     "kazaDebtReminder": "未実施の礼拝が{{count}}回残っています。今夜いくつか行ってみませんか？ 🕌",
     "streakReminder": "{{streak}}日連続記録が続いています！今日も頑張りましょう 🔥",
     "prayerTitle": "{{prayer}}の時間",
-    "prayerBody": "{{city}}の{{prayer}}の時間になりました。"
+    "prayerBody": "{{city}}の{{prayer}}の時間になりました。",
+    "religiousKandil": "祝福された夜です。祈りと念唱で過ごしましょう 🤲",
+    "religiousEid": "イード・ムバラク！大切な人に挨拶を忘れずに ✨",
+    "religiousOther": "今日は祝福された日です。ドゥアーで心に留めましょう 🤲",
+    "fastingTitle": "🌙 明日は任意の断食日",
+    "fastingBody": "月曜・木曜の断食のために意図を立て、スフールを忘れずに。"
   },
   "ramadan": {
     "badge": "ラマダーン",
@@ -294,5 +300,11 @@
       "dhikr": "ズィクル",
       "charity": "善行 / 施し"
     }
+  },
+  "threeMonths": {
+    "title": "聖なる三ヶ月",
+    "ramadanIn": "ラマダンまであと{{days}}日",
+    "dua": "アッラーよ、ラジャブ月とシャアバーン月に祝福を与え、ラマダンを迎えさせてください。",
+    "zikr": "ズィクルする"
   }
 }

@@ -103,7 +103,8 @@
       "mecca": "Məkkə azanı",
       "medina": "Mədinə azanı",
       "egypt": "Misir azanı"
-    }
+    },
+    "fasting": "Bazar ertəsi və cümə axşamı orucu"
   },
   "qibla": {
     "title": "QİBLƏ KOMPASı",
@@ -172,7 +173,12 @@
     "kazaDebtReminder": "{{count}} qəza namazınız qalıb, bu axşam bir neçəsini qıla bilərsiniz 🕌",
     "streakReminder": "{{streak}} günlük seriyanız davam edir, bu gün də davam etdirin! 🔥",
     "prayerTitle": "{{prayer}} Vaxtı",
-    "prayerBody": "{{city}} üçün {{prayer}} vaxtı girdi."
+    "prayerBody": "{{city}} üçün {{prayer}} vaxtı girdi.",
+    "religiousKandil": "Mübarək gecədir. Onu dua və ibadətlə keçirin 🤲",
+    "religiousEid": "Bayramınız mübarək! Yaxınlarınızı yad etməyi unutmayın ✨",
+    "religiousOther": "Bu gün mübarək gündür. Onu dua ilə yad edin 🤲",
+    "fastingTitle": "🌙 Sabah nafilə oruc günüdür",
+    "fastingBody": "Bazar ertəsi və cümə axşamı orucu üçün niyyət edin, sahuru unutmayın."
   },
   "ramadan": {
     "badge": "RAMAZAN",
@@ -294,5 +300,11 @@
       "dhikr": "Zikr",
       "charity": "Yaxşı əməl / Sədəqə"
     }
+  },
+  "threeMonths": {
+    "title": "Üç mübarək ay",
+    "ramadanIn": "Ramazana {{days}} gün qalıb",
+    "dua": "Allahım, Rəcəb və Şəbanı bizə mübarək et və bizi Ramazana çatdır.",
+    "zikr": "Zikr et"
   }
 }

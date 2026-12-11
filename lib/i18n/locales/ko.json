@@ -103,7 +103,8 @@
       "mecca": "메카 아잔",
       "medina": "메디나 아잔",
       "egypt": "이집트 아잔"
-    }
+    },
+    "fasting": "월·목 단식"
   },
   "common": {
     "cancel": "취소",
@@ -172,7 +173,12 @@
     "kazaDebtReminder": "미뤄진 기도가 {{count}}개 남아있습니다. 오늘 밤 몇 개를 이행해보세요 🕌",
     "streakReminder": "{{streak}}일 연속 기록이 진행 중입니다. 오늘도 계속 이어가보세요 🔥",
     "prayerTitle": "{{prayer}} 시간",
-    "prayerBody": "{{city}}의 {{prayer}} 시간입니다."
+    "prayerBody": "{{city}}의 {{prayer}} 시간입니다.",
+    "religiousKandil": "축복받은 밤입니다. 기도와 기억으로 보내세요 🤲",
+    "religiousEid": "이드 무바라크! 사랑하는 사람들에게 안부를 전하세요 ✨",
+    "religiousOther": "오늘은 축복받은 날입니다. 두아로 기념하세요 🤲",
+    "fastingTitle": "🌙 내일은 자발적 단식일",
+    "fastingBody": "월요일·목요일 단식을 위해 의도를 세우고 수후르를 놓치지 마세요."
   },
   "ramadan": {
     "badge": "라마단",
@@ -294,5 +300,11 @@
       "dhikr": "디크르",
       "charity": "선행 / 자선"
     }
+  },
+  "threeMonths": {
+    "title": "세 개의 신성한 달",
+    "ramadanIn": "라마단까지 {{days}}일",
+    "dua": "알라시여, 라자브와 샤반에 저희를 축복하시고 라마단에 이르게 하소서.",
+    "zikr": "지크르 하기"
   }
 }

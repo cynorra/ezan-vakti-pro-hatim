@@ -103,7 +103,8 @@
       "mecca": "Mekka Adhan",
       "medina": "Medina Adhan",
       "egypt": "Egyptisk Adhan"
-    }
+    },
+    "fasting": "Fasta måndag och torsdag"
   },
   "common": {
     "cancel": "Avbryt",
@@ -172,7 +173,12 @@
     "kazaDebtReminder": "Du har {{count}} missade böner kvar, du kan ta igen några ikväll 🕌",
     "streakReminder": "Din svit på {{streak}} dagar pågår, fortsätt så idag med 🔥",
     "prayerTitle": "Tid för {{prayer}}",
-    "prayerBody": "Det är dags för {{prayer}} i {{city}}."
+    "prayerBody": "Det är dags för {{prayer}} i {{city}}.",
+    "religiousKandil": "En välsignad natt. Tillbringa den i bön och åminnelse 🤲",
+    "religiousEid": "Eid Mubarak! Glöm inte att höra av dig till dina nära ✨",
+    "religiousOther": "I dag är en välsignad dag. Minns den med en bön 🤲",
+    "fastingTitle": "🌙 Frivillig fasta i morgon",
+    "fastingBody": "Gör din avsikt och missa inte suhur inför måndags- och torsdagsfastan."
   },
   "ramadan": {
     "badge": "RAMADAN",
@@ -294,5 +300,11 @@
       "dhikr": "Dhikr",
       "charity": "God gärning / Sadaqa"
     }
+  },
+  "threeMonths": {
+    "title": "De tre välsignade månaderna",
+    "ramadanIn": "{{days}} dagar till ramadan",
+    "dua": "O Allah, välsigna oss i Rajab och Sha'ban och låt oss nå ramadan.",
+    "zikr": "Gör dhikr"
   }
 }

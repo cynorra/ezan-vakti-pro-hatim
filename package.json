@@ -1,7 +1,7 @@
 {
   "name": "ezan-vakti-pro",
-  "version": "1.0.20",
-  "main": "expo-router/entry",
+  "version": "1.0.21",
+  "main": "index.js",
   "scripts": {
     "start": "expo start",
     "android": "expo run:android",
@@ -21,6 +21,7 @@
     "babel-preset-expo": "^56.0.14",
     "date-fns": "^4.1.0",
     "expo": "~55.0.26",
+    "expo-background-task": "~55.0.22",
     "expo-constants": "~55.0.16",
     "expo-file-system": "~55.0.26",
     "expo-font": "~55.0.8",
@@ -37,6 +38,7 @@
     "expo-sharing": "~55.0.24",
     "expo-status-bar": "~55.0.6",
     "expo-store-review": "~55.0.18",
+    "expo-task-manager": "~55.0.20",
     "i18next": "^26.2.0",
     "react": "19.2.0",
     "react-dom": "19.2.0",

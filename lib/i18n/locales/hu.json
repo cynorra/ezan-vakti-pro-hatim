@@ -103,7 +103,8 @@
       "mecca": "Mekkai Adhan",
       "medina": "Medinai Adhan",
       "egypt": "Egyiptomi Adhan"
-    }
+    },
+    "fasting": "Hétfői és csütörtöki böjt"
   },
   "qibla": {
     "title": "KIBLA IRÁNYTŰ",
@@ -172,7 +173,12 @@
     "kazaDebtReminder": "{{count}} pótolandó imája van, ma este bepótolhatna belőlük 🕌",
     "streakReminder": "Már {{streak}} napos a sorozata, folytassa ma is! 🔥",
     "prayerTitle": "{{prayer}} ideje",
-    "prayerBody": "Eljött a(z) {{prayer}} ideje itt: {{city}}."
+    "prayerBody": "Eljött a(z) {{prayer}} ideje itt: {{city}}.",
+    "religiousKandil": "Áldott éjszaka. Töltsd imával és megemlékezéssel 🤲",
+    "religiousEid": "Eid Mubarak! Ne feledd köszönteni a szeretteidet ✨",
+    "religiousOther": "Ma áldott nap van. Emlékezz rá egy fohásszal 🤲",
+    "fastingTitle": "🌙 Holnap önkéntes böjt",
+    "fastingBody": "Fogalmazd meg a szándékod, és ne hagyd ki a szuhúrt a hétfői és csütörtöki böjthöz."
   },
   "ramadan": {
     "badge": "RAMADÁN",
@@ -294,5 +300,11 @@
       "dhikr": "Dhikr",
       "charity": "Jó cselekedet / Sadaqa"
     }
+  },
+  "threeMonths": {
+    "title": "A három szent hónap",
+    "ramadanIn": "{{days}} nap a ramadánig",
+    "dua": "Ó Allah, áldj meg minket Radzsab és Saabán havában, és engedd, hogy elérjük a ramadánt.",
+    "zikr": "Zikr végzése"
   }
 }

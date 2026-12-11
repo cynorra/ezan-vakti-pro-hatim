@@ -125,7 +125,8 @@
       "egypt": "Mısır Ezanı",
       "soft": "Hafif bildirim (önerilen)",
       "silent": "Sessiz"
-    }
+    },
+    "fasting": "Pazartesi-Perşembe orucu"
   },
   "qibla": {
     "title": "KIBLE PUSULASI",
@@ -187,7 +188,12 @@
     "prayerBody": "{{city}} için {{prayer}} vakti girdi. Haydi namaza, huzur ve dua vaktini kaçırma 🤲",
     "prayerPreReminderTitle": "⏳ {{prayer}} Vaktine {{minutes}} Dk Kaldı",
     "prayerPreReminderBody": "{{city}} için {{prayer}} vakti yaklaşıyor. Abdest ve namaz hazırlığı için güzel bir an 🕌",
-    "prayerBodyNext": "{{city}} • Sonraki: {{next}} {{time}}"
+    "prayerBodyNext": "{{city}} • Sonraki: {{next}} {{time}}",
+    "religiousKandil": "Kandiliniz mübarek olsun. Bu geceyi dua ve ibadetle değerlendirin 🤲",
+    "religiousEid": "Bayramınız mübarek olsun. Sevdiklerinizi aramayı unutmayın ✨",
+    "religiousOther": "Bugün mübarek bir gün. Dua ile hatırlayın 🤲",
+    "fastingTitle": "🌙 Yarın nafile oruç günü",
+    "fastingBody": "Pazartesi-Perşembe orucu için niyet ve sahuru unutmayın."
   },
   "ramadan": {
     "badge": "RAMAZAN",
@@ -339,5 +345,11 @@
     "share": "Paylaş",
     "bookmark": "Yer imi",
     "credit": "Arapça metin: Tanzil Projesi (tanzil.net), Osmani. Meal: Elmalılı Muhammed Hamdi Yazır."
+  },
+  "threeMonths": {
+    "title": "Üç Aylar",
+    "ramadanIn": "Ramazan'a {{days}} gün kaldı",
+    "dua": "Allah'ım! Recep ve Şaban'ı bize mübarek kıl ve bizi Ramazan'a ulaştır.",
+    "zikr": "Zikir çek"
   }
 }

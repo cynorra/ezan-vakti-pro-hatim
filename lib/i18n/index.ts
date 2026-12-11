@@ -81,7 +81,7 @@ i18n.use(initReactI18next).init({
 });
 
 // The language picked in Settings is applied as soon as it is read; screens re-render.
-AsyncStorage.getItem('appLanguage')
+export const languageReady: Promise<unknown> = AsyncStorage.getItem('appLanguage')
   .then((saved) => (saved && saved !== i18n.language ? i18n.changeLanguage(saved) : undefined))
   .catch(() => {});
 
