@@ -103,7 +103,8 @@
       "mecca": "麦加宣礼",
       "medina": "麦地那宣礼",
       "egypt": "埃及宣礼"
-    }
+    },
+    "fasting": "周一和周四斋戒"
   },
   "common": {
     "cancel": "取消",
@@ -172,7 +173,12 @@
     "kazaDebtReminder": "您还有 {{count}} 次欠拜，今晚可以补上几拜 🕌",
     "streakReminder": "您已连续坚持 {{streak}} 天，今天也请继续加油 🔥",
     "prayerTitle": "{{prayer}} 时间",
-    "prayerBody": "{{city}} 已到 {{prayer}} 时间。"
+    "prayerBody": "{{city}} 已到 {{prayer}} 时间。",
+    "religiousKandil": "吉庆之夜，请以祈祷与记主度过 🤲",
+    "religiousEid": "开斋/宰牲节快乐！别忘了问候亲友 ✨",
+    "religiousOther": "今天是吉庆之日，请以祈祷铭记 🤲",
+    "fastingTitle": "🌙 明天是自愿斋戒日",
+    "fastingBody": "为周一和周四的斋戒立意，别错过封斋饭。"
   },
   "ramadan": {
     "badge": "斋月",
@@ -294,5 +300,11 @@
       "dhikr": "赞念 (Dhikr)",
       "charity": "善行 / 施舍"
     }
+  },
+  "threeMonths": {
+    "title": "三个尊贵月份",
+    "ramadanIn": "距斋月还有 {{days}} 天",
+    "dua": "主啊，求你在赖哲卜月和舍尔邦月赐福我们，让我们迎来斋月。",
+    "zikr": "念赞词"
   }
 }

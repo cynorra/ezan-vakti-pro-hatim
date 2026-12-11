@@ -18,7 +18,7 @@ import { useRouter } from 'expo-router';
 import * as Haptics from 'expo-haptics';
 import { safeHaptics } from '@/lib/haptics';
 import { Colors, Spacing, FontSize, BorderRadius, Shadows, Gradients } from '@/constants/theme';
-import { calculatePrayerTimes, PrayerTimes } from '@/lib/prayer-times';
+import { PrayerTimes } from '@/lib/prayer-times';
 import { logEvent } from '@/lib/analytics';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import {
@@ -43,7 +43,11 @@ import {
   saveLocation,
   saveMethodSetting,
   turkishCityLocation,
+  prayerTimesFor,
+  locationLabel,
 } from '@/lib/location-settings';
+import { registerBackgroundRefresh } from '@/lib/background';
+import { ThreeMonthsCard } from '@/components/ThreeMonthsCard';
 import { getDailyWisdom, localizeWisdom } from '@/lib/data/daily-content';
 import { getDailyDua, localizeDua } from '@/lib/data/duas';
 import { recordAppOpenAndGetStreak } from '@/lib/streak';
@@ -218,15 +222,7 @@ export default function HomeScreen() {
   const resolvedMethod = resolveMethod(methodSetting, location.countryCode);
 
   const getTimesForDate = useCallback(
-    (date: Date) => {
-      const { method, asrFactor } = resolveMethod(methodSetting, location.countryCode);
-      return calculatePrayerTimes(location.city.latitude, location.city.longitude, date, {
-        method,
-        asrFactor,
-        timezone: location.timezone,
-        ramadan: getHijriDate(date).month === 9,
-      });
-    },
+    (date: Date) => prayerTimesFor(location, methodSetting, date),
     [location, methodSetting]
   );
 
@@ -240,13 +236,15 @@ export default function HomeScreen() {
 
   // Bumped when Settings closes, since per-prayer toggles / reminder time may have changed.
   const [notificationSettingsVersion, setNotificationSettingsVersion] = useState(0);
-  const cityLabel = `${selectedCity.name} / ${selectedDistrict}`;
+  const cityLabel = locationLabel(location);
 
   useEffect(() => {
     if (!notificationsEnabled) return;
     scheduleAllPrayers(getTimesForDate, cityLabel, location.timezone).catch((error) =>
       console.log('Notification scheduling error:', error)
     );
+    // Keeps the alerts coming even if the app is not opened again.
+    registerBackgroundRefresh();
   }, [notificationsEnabled, getTimesForDate, cityLabel, location.timezone, notificationSettingsVersion]);
 
   useEffect(() => {
@@ -518,6 +516,8 @@ export default function HomeScreen() {
         {prayerTimes && getHijriDate().month === 9 && (
           <RamadanCountdown prayerTimes={prayerTimes} />
         )}
+
+        <ThreeMonthsCard />
 
         {/* Next Prayer Countdown */}
         {prayerTimes && <NextPrayerCountdown prayerTimes={prayerTimes} />}

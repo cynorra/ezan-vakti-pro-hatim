@@ -103,7 +103,8 @@
       "mecca": "Makka azon",
       "medina": "Madina azon",
       "egypt": "Misr azon"
-    }
+    },
+    "fasting": "Dushanba-payshanba ro‘zasi"
   },
   "qibla": {
     "title": "QIBLA KOMPASI",
@@ -172,7 +173,12 @@
     "kazaDebtReminder": "Sizda {{count}} ta o'qilmagan qazo namozi bor, bugun oqshom bir nechtasini o'qib olishingiz mumkin 🕌",
     "streakReminder": "{{streak}} kunlik davomiyligingiz davom etmoqda, bugun ham davom ettiring! 🔥",
     "prayerTitle": "{{prayer}} vaqti",
-    "prayerBody": "{{city}} uchun {{prayer}} namozi vaqti kirdi."
+    "prayerBody": "{{city}} uchun {{prayer}} namozi vaqti kirdi.",
+    "religiousKandil": "Muborak kecha. Uni duo va ibodat bilan o‘tkazing 🤲",
+    "religiousEid": "Hayit muborak! Yaqinlaringizni yo‘qlashni unutmang ✨",
+    "religiousOther": "Bugun muborak kun. Uni duo bilan yod eting 🤲",
+    "fastingTitle": "🌙 Ertaga nafl ro‘za",
+    "fastingBody": "Dushanba va payshanba ro‘zasi uchun niyat qiling, saharlikni qoldirmang."
   },
   "ramadan": {
     "badge": "RAMAZON",
@@ -294,5 +300,11 @@
       "dhikr": "Zikr",
       "charity": "Yaxshi amal / Sadaqa"
     }
+  },
+  "threeMonths": {
+    "title": "Uch muborak oy",
+    "ramadanIn": "Ramazonga {{days}} kun qoldi",
+    "dua": "Allohim, Rajab va Sha’bonni bizga muborak qil va bizni Ramazonga yetkaz.",
+    "zikr": "Zikr qilish"
   }
 }

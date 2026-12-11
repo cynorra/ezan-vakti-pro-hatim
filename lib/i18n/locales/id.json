@@ -103,7 +103,8 @@
       "mecca": "Adzan Makkah",
       "medina": "Adzan Madinah",
       "egypt": "Adzan Mesir"
-    }
+    },
+    "fasting": "Puasa Senin-Kamis"
   },
   "common": {
     "cancel": "Batal",
@@ -172,7 +173,12 @@
     "kazaDebtReminder": "Anda memiliki {{count}} shalat qadha yang tersisa, Anda bisa mengqadhanya malam ini 🕌",
     "streakReminder": "Streak {{streak}} hari Anda sedang berjalan, pertahankan hari ini juga! 🔥",
     "prayerTitle": "Waktu Shalat {{prayer}}",
-    "prayerBody": "Waktu shalat {{prayer}} telah tiba untuk {{city}}."
+    "prayerBody": "Waktu shalat {{prayer}} telah tiba untuk {{city}}.",
+    "religiousKandil": "Malam yang penuh berkah. Isi dengan doa dan zikir 🤲",
+    "religiousEid": "Selamat Hari Raya! Jangan lupa menyapa orang tersayang ✨",
+    "religiousOther": "Hari ini hari yang diberkahi. Kenang dengan doa 🤲",
+    "fastingTitle": "🌙 Besok puasa sunah",
+    "fastingBody": "Pasang niat dan jangan lewatkan sahur untuk puasa Senin-Kamis."
   },
   "ramadan": {
     "badge": "RAMADAN",
@@ -294,5 +300,11 @@
       "dhikr": "Dzikir",
       "charity": "Amal Baik / Sedekah"
     }
+  },
+  "threeMonths": {
+    "title": "Tiga Bulan Mulia",
+    "ramadanIn": "{{days}} hari lagi menuju Ramadan",
+    "dua": "Ya Allah, berkahilah kami di bulan Rajab dan Syaban, dan sampaikanlah kami ke Ramadan.",
+    "zikr": "Berzikir"
   }
 }

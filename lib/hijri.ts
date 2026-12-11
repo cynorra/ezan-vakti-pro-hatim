@@ -14,50 +14,42 @@ const hijriMonths = [
   'Ramazan', 'Şevval', 'Zilkade', 'Zilhicce'
 ];
 
+// Month starts of the Diyanet calendar around the dates in religious-days.ts, where the
+// arithmetic calendar can be a day or two off. [gregorian first day, hijri month, hijri year]
+const DIYANET_MONTH_STARTS: [string, number, number][] = [
+  ['2026-02-19', 9, 1447],
+  ['2026-03-20', 10, 1447],
+  ['2026-12-10', 7, 1448],
+  ['2027-01-09', 8, 1448],
+  ['2027-02-08', 9, 1448],
+  ['2027-03-09', 10, 1448],
+];
+
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+/** Standard tabular (arithmetic) Islamic calendar from a Julian day number. */
+function tabularHijri(jdn: number) {
+  let l = jdn - 1948440 + 10632;
+  const n = Math.floor((l - 1) / 10631);
+  l = l - 10631 * n + 354;
+  const j =
+    Math.floor((10985 - l) / 5316) * Math.floor((50 * l) / 17719) +
+    Math.floor(l / 5670) * Math.floor((43 * l) / 15238);
+  l = l - Math.floor((30 - j) / 15) * Math.floor((17719 * j) / 50) - Math.floor(j / 16) * Math.floor((15238 * j) / 43) + 29;
+  const month = Math.floor((24 * l) / 709);
+  return { day: l - Math.floor((709 * month) / 24), month, year: 30 * n + j - 30 };
+}
+
 export function getHijriDate(date: Date = new Date()): HijriDate {
-  let day = date.getDate();
-  let month = date.getMonth() + 1;
-  let year = date.getFullYear();
+  const dayNumber = Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / DAY_MS;
+  let result = tabularHijri(dayNumber + 2440588); // 2440588 = Julian day of 1970-01-01
 
-  if (month < 3) {
-    year -= 1;
-    month += 12;
+  for (const [start, month, year] of DIYANET_MONTH_STARTS) {
+    const [y, m, d] = start.split('-').map(Number);
+    const offset = dayNumber - Date.UTC(y, m - 1, d) / DAY_MS;
+    // Later rows win; a month has at most 30 days.
+    if (offset >= 0 && offset < 30) result = { day: offset + 1, month, year };
   }
 
-  let a = Math.floor(year / 100);
-  let b = 2 - a + Math.floor(a / 4);
-
-  let jd = Math.floor(365.25 * (year + 4716)) + Math.floor(30.6001 * (month + 1)) + day + b - 1524;
-
-  // Kuwaiti Algorithm adjustments
-  let epoch = 1948439.5;
-  let step = (jd - epoch);
-  let cyc = Math.floor(step / 10631);
-  step = step - cyc * 10631;
-  
-  let jyear = Math.floor((step - 0.5) / 354.36667);
-  let step2 = step - Math.round(jyear * 354.36667);
-  let jmonth = Math.floor((step2 - 28.5) / 29.5);
-  let jday = Math.floor(step2 - 29.5001 * jmonth - 29);
-  
-  let hYear = cyc * 30 + jyear;
-  let hMonth = jmonth + 1;
-  let hDay = jday;
-
-  // Final range corrections
-  if (hDay <= 0) {
-     hMonth -= 1;
-     hDay += 30; // Approximation
-  }
-  if (hMonth <= 0) {
-     hYear -= 1;
-     hMonth += 12;
-  }
-
-  return {
-    day: hDay,
-    month: hMonth,
-    monthName: hijriMonths[hMonth - 1] || 'Ramazan',
-    year: hYear
-  };
+  return { ...result, monthName: hijriMonths[result.month - 1] };
 }

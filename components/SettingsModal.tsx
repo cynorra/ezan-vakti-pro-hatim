@@ -9,7 +9,7 @@ import Constants from 'expo-constants';
 import { PLAY_STORE_URL } from '@/lib/share';
 import { openPlayStoreReview } from '@/lib/reviewPrompt';
 import { CALCULATION_METHODS, CALCULATION_METHOD_IDS, CalculationMethodId } from '@/lib/prayer-times';
-import { playTestEzanSound } from '@/lib/notifications';
+import { playTestEzanSound, FASTING_REMINDER_KEY } from '@/lib/notifications';
 import {
   getLocationPermissionState,
   openAppSettings,
@@ -99,6 +99,8 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
     isha: true,
   });
 
+  const [fasting, setFasting] = useState(false);
+
   useEffect(() => {
     loadSettings();
   }, []);
@@ -109,6 +111,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
       const reminder = await AsyncStorage.getItem('reminder_time');
       const prayers = await AsyncStorage.getItem('prayer_notifications');
       if (sound) setEzanSound(sound);
+      setFasting((await AsyncStorage.getItem(FASTING_REMINDER_KEY)) === '1');
       if (reminder) setReminderTime(reminder);
       if (prayers) setPrayerNotifications(JSON.parse(prayers));
     } catch (e) {
@@ -284,6 +287,15 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                     const nextIndex = (times.indexOf(reminderTime) + 1) % times.length;
                     setReminderTime(times[nextIndex]);
                     saveSetting('reminder_time', times[nextIndex]);
+                  }}
+                />
+                <SettingRow
+                  icon="moon-outline"
+                  label={t('settings.fasting')}
+                  value={fasting ? t('settings.permissionOn') : t('settings.permissionOff')}
+                  onPress={() => {
+                    setFasting(!fasting);
+                    saveSetting(FASTING_REMINDER_KEY, fasting ? '0' : '1');
                   }}
                 />
                 <SettingRow

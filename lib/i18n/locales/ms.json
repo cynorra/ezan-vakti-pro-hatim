@@ -103,7 +103,8 @@
       "mecca": "Azan Makkah",
       "medina": "Azan Madinah",
       "egypt": "Azan Mesir"
-    }
+    },
+    "fasting": "Puasa Isnin dan Khamis"
   },
   "qibla": {
     "title": "KOMPAS KIBLAT",
@@ -172,7 +173,12 @@
     "kazaDebtReminder": "Anda mempunyai {{count}} solat qada yang tertunggak, anda boleh ganti beberapa solat malam ini 🕌",
     "streakReminder": "Rentetan {{streak}} hari anda sedang berjalan, teruskan hari ini juga! 🔥",
     "prayerTitle": "Waktu {{prayer}}",
-    "prayerBody": "Telah masuk waktu {{prayer}} bagi kawasan {{city}}."
+    "prayerBody": "Telah masuk waktu {{prayer}} bagi kawasan {{city}}.",
+    "religiousKandil": "Malam yang penuh berkat. Hidupkannya dengan doa dan zikir 🤲",
+    "religiousEid": "Selamat Hari Raya! Jangan lupa hubungi insan tersayang ✨",
+    "religiousOther": "Hari ini hari yang diberkati. Ingatilah dengan doa 🤲",
+    "fastingTitle": "🌙 Esok puasa sunat",
+    "fastingBody": "Pasang niat dan jangan tinggalkan sahur untuk puasa Isnin dan Khamis."
   },
   "ramadan": {
     "badge": "RAMADAN",
@@ -294,5 +300,11 @@
       "dhikr": "Zikir",
       "charity": "Amal Baik / Sedekah"
     }
+  },
+  "threeMonths": {
+    "title": "Tiga Bulan Mulia",
+    "ramadanIn": "{{days}} hari lagi ke Ramadan",
+    "dua": "Ya Allah, berkatilah kami pada bulan Rejab dan Syaaban, dan sampaikanlah kami ke bulan Ramadan.",
+    "zikr": "Berzikir"
   }
 }

@@ -103,7 +103,8 @@
       "mecca": "Adhan din Meca",
       "medina": "Adhan din Medina",
       "egypt": "Adhan egiptean"
-    }
+    },
+    "fasting": "Post lunea și joia"
   },
   "qibla": {
     "title": "BUSOLA QIBLA",
@@ -172,7 +173,12 @@
     "kazaDebtReminder": "Ai {{count}} rugăciuni de recuperat în așteptare, poți recupera câteva în această seară 🕌",
     "streakReminder": "Seria ta de {{streak}} zile continuă, menține-o și astăzi! 🔥",
     "prayerTitle": "Timpul pentru {{prayer}}",
-    "prayerBody": "A sosit timpul pentru rugăciunea {{prayer}} în {{city}}."
+    "prayerBody": "A sosit timpul pentru rugăciunea {{prayer}} în {{city}}.",
+    "religiousKandil": "O noapte binecuvântată. Petreceți-o în rugăciune și pomenire 🤲",
+    "religiousEid": "Eid Mubarak! Nu uitați de cei dragi ✨",
+    "religiousOther": "Astăzi este o zi binecuvântată. Amintiți-vă de ea printr-o rugă 🤲",
+    "fastingTitle": "🌙 Mâine post voluntar",
+    "fastingBody": "Faceți intenția și nu pierdeți suhurul pentru postul de luni și joi."
   },
   "ramadan": {
     "badge": "RAMADAN",
@@ -294,5 +300,11 @@
       "dhikr": "Dhikr",
       "charity": "Faptă bună / Sadaqa"
     }
+  },
+  "threeMonths": {
+    "title": "Cele trei luni sfinte",
+    "ramadanIn": "{{days}} zile până la Ramadan",
+    "dua": "O, Allah, binecuvântează-ne în Rajab și Sha'ban și ajută-ne să ajungem la Ramadan.",
+    "zikr": "Fă dhikr"
   }
 }
