@@ -14,9 +14,7 @@ const LIVE_INTERSTITIAL_AD_UNIT_ID = Platform.select({
   android:
     process.env.EXPO_PUBLIC_ADMOB_INTERSTITIAL_ID_ANDROID ||
     'ca-app-pub-4674211063760769/1648946280',
-  ios:
-    process.env.EXPO_PUBLIC_ADMOB_INTERSTITIAL_ID_IOS ||
-    'ca-app-pub-4674211063760769/1648946280',
+  ios: 'ca-app-pub-4674211063760769/7133702095',
   default:
     process.env.EXPO_PUBLIC_ADMOB_INTERSTITIAL_ID_ANDROID ||
     'ca-app-pub-4674211063760769/1648946280',
