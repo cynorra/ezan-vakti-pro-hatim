@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "रिपोर्ट करें",
     "hide": "छिपाएँ",
-    "reportTitle": "इस ख़त्म की रिपोर्ट करें?"
+    "reportTitle": "इस ख़त्म की रिपोर्ट करें?",
+    "inviteFriendsBtn": "दोस्तों को आमंत्रित करें",
+    "shareProgressBtn": "प्रगति साझा करें"
   },
   "settings": {
     "title": "सेटिंग्स",
@@ -108,14 +110,16 @@
       "egypt": "मिस्र अज़ान"
     },
     "fasting": "सोमवार-गुरुवार का रोज़ा",
-    "privacy": "गोपनीयता नीति"
+    "privacy": "गोपनीयता नीति",
+    "testSound": "चुनी हुई अज़ान सुनकर देखें"
   },
   "common": {
     "cancel": "रद्द करें",
     "save": "सेव करें",
     "close": "बंद करें",
     "search": "खोजें...",
-    "errorGeneric": "कुछ गलत हो गया।"
+    "errorGeneric": "कुछ गलत हो गया।",
+    "retry": "फिर कोशिश करें"
   },
   "esma": {
     "title": "अल्लाह के नाम",
@@ -183,7 +187,10 @@
     "religiousEid": "ईद मुबारक! अपने प्रियजनों को याद करना न भूलें ✨",
     "religiousOther": "आज बरकत वाला दिन है। दुआ के साथ याद करें 🤲",
     "fastingTitle": "🌙 कल नफ़्ल रोज़ा",
-    "fastingBody": "सोमवार और गुरुवार के रोज़े की नीयत करें और सहरी न छोड़ें।"
+    "fastingBody": "सोमवार और गुरुवार के रोज़े की नीयत करें और सहरी न छोड़ें।",
+    "prayerPreReminderTitle": "{{minutes}} मिनट में {{prayer}}",
+    "prayerPreReminderBody": "{{city}} में {{prayer}} में {{minutes}} मिनट बाकी हैं।",
+    "verseTitle": "आज की आयत"
   },
   "ramadan": {
     "badge": "रमज़ान",

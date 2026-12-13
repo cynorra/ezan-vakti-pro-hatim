@@ -74,7 +74,9 @@
     "kandilShareBtn": "Segenswünsche teilen",
     "report": "Melden",
     "hide": "Ausblenden",
-    "reportTitle": "Diesen Hatim melden?"
+    "reportTitle": "Diesen Hatim melden?",
+    "inviteFriendsBtn": "Freunde einladen",
+    "shareProgressBtn": "Fortschritt teilen"
   },
   "settings": {
     "title": "Einstellungen",
@@ -108,14 +110,16 @@
       "egypt": "Ägyptischer Adhan"
     },
     "fasting": "Fasten montags und donnerstags",
-    "privacy": "Datenschutzerklärung"
+    "privacy": "Datenschutzerklärung",
+    "testSound": "Gewählten Gebetsruf testen"
   },
   "common": {
     "cancel": "Abbrechen",
     "save": "Speichern",
     "close": "Schließen",
     "search": "Suchen...",
-    "errorGeneric": "Etwas ist schiefgelaufen."
+    "errorGeneric": "Etwas ist schiefgelaufen.",
+    "retry": "Erneut versuchen"
   },
   "esma": {
     "title": "Namen Allahs",
@@ -183,7 +187,10 @@
     "religiousEid": "Eid Mubarak! Denk daran, dich bei deinen Lieben zu melden ✨",
     "religiousOther": "Heute ist ein gesegneter Tag. Gedenke seiner im Bittgebet 🤲",
     "fastingTitle": "🌙 Morgen freiwilliges Fasten",
-    "fastingBody": "Fasse die Absicht und verpasse den Sahur für das Montags- und Donnerstagsfasten nicht."
+    "fastingBody": "Fasse die Absicht und verpasse den Sahur für das Montags- und Donnerstagsfasten nicht.",
+    "prayerPreReminderTitle": "{{prayer}} in {{minutes}} Min.",
+    "prayerPreReminderBody": "Noch {{minutes}} Minuten bis {{prayer}} in {{city}}.",
+    "verseTitle": "Vers des Tages"
   },
   "ramadan": {
     "badge": "RAMADAN",

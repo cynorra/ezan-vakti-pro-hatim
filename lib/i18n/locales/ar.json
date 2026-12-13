@@ -91,7 +91,9 @@
     "kandilShareBtn": "مشاركة التهنئة",
     "report": "إبلاغ",
     "hide": "إخفاء",
-    "reportTitle": "الإبلاغ عن هذه الختمة؟"
+    "reportTitle": "الإبلاغ عن هذه الختمة؟",
+    "inviteFriendsBtn": "ادعُ أصدقاءك",
+    "shareProgressBtn": "مشاركة التقدم"
   },
   "settings": {
     "title": "الإعدادات",
@@ -125,7 +127,8 @@
       "egypt": "الأذان المصري"
     },
     "fasting": "صيام الاثنين والخميس",
-    "privacy": "سياسة الخصوصية"
+    "privacy": "سياسة الخصوصية",
+    "testSound": "تجربة صوت الأذان المحدد"
   },
   "qibla": {
     "title": "بوصلة القبلة",
@@ -142,7 +145,8 @@
     "save": "حفظ",
     "close": "إغلاق",
     "search": "بحث...",
-    "errorGeneric": "حدث خطأ ما."
+    "errorGeneric": "حدث خطأ ما.",
+    "retry": "إعادة المحاولة"
   },
   "dua": {
     "headerTitle": "مكتبة الأدعية",
@@ -183,7 +187,10 @@
     "religiousEid": "عيدكم مبارك! لا تنسوا صلة أحبتكم ✨",
     "religiousOther": "اليوم يوم مبارك، اذكروه بالدعاء 🤲",
     "fastingTitle": "🌙 غدًا صيام التطوع",
-    "fastingBody": "اعقد النية ولا تنسَ السحور لصيام الاثنين والخميس."
+    "fastingBody": "اعقد النية ولا تنسَ السحور لصيام الاثنين والخميس.",
+    "prayerPreReminderTitle": "{{prayer}} بعد {{minutes}} دقيقة",
+    "prayerPreReminderBody": "بقي {{minutes}} دقيقة على {{prayer}} في {{city}}.",
+    "verseTitle": "آية اليوم"
   },
   "ramadan": {
     "badge": "رمضان",

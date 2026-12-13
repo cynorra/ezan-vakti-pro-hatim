@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "Zgłoś",
     "hide": "Ukryj",
-    "reportTitle": "Zgłosić ten hatim?"
+    "reportTitle": "Zgłosić ten hatim?",
+    "inviteFriendsBtn": "Zaproś znajomych",
+    "shareProgressBtn": "Udostępnij postęp"
   },
   "settings": {
     "title": "Ustawienia",
@@ -108,14 +110,16 @@
       "egypt": "Egipski Adhan"
     },
     "fasting": "Post w poniedziałki i czwartki",
-    "privacy": "Polityka prywatności"
+    "privacy": "Polityka prywatności",
+    "testSound": "Przetestuj wybrany adhan"
   },
   "common": {
     "cancel": "Anuluj",
     "save": "Zapisz",
     "close": "Zamknij",
     "search": "Szukaj...",
-    "errorGeneric": "Coś poszło nie tak."
+    "errorGeneric": "Coś poszło nie tak.",
+    "retry": "Spróbuj ponownie"
   },
   "esma": {
     "title": "Imiona Allaha",
@@ -183,7 +187,10 @@
     "religiousEid": "Eid Mubarak! Pamiętaj o swoich bliskich ✨",
     "religiousOther": "Dziś błogosławiony dzień. Wspomnij go modlitwą 🤲",
     "fastingTitle": "🌙 Jutro dobrowolny post",
-    "fastingBody": "Złóż intencję i nie przegap suhuru przed postem w poniedziałek i czwartek."
+    "fastingBody": "Złóż intencję i nie przegap suhuru przed postem w poniedziałek i czwartek.",
+    "prayerPreReminderTitle": "{{prayer}} za {{minutes}} min",
+    "prayerPreReminderBody": "Do {{prayer}} w {{city}} zostało {{minutes}} minut.",
+    "verseTitle": "Werset dnia"
   },
   "ramadan": {
     "badge": "RAMADAN",

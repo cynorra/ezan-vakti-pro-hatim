@@ -23,7 +23,8 @@
       },
       "infoPlist": {
         "NSLocationWhenInUseUsageDescription": "Namaz vakitlerini hesaplamak ve kıble yönünü göstermek için konumunuz kullanılır.",
-        "NSMotionUsageDescription": "Kıble pusulası için hareket sensörü kullanılır."
+        "NSMotionUsageDescription": "Kıble pusulası için hareket sensörü kullanılır.",
+        "UIDesignRequiresCompatibility": true
       }
     },
     "android": {

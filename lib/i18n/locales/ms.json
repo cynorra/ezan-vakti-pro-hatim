@@ -74,7 +74,9 @@
     "kandilShareBtn": "Kongsi Kebaikan",
     "report": "Lapor",
     "hide": "Sembunyikan",
-    "reportTitle": "Laporkan khatam ini?"
+    "reportTitle": "Laporkan khatam ini?",
+    "inviteFriendsBtn": "Jemput rakan",
+    "shareProgressBtn": "Kongsi kemajuan"
   },
   "settings": {
     "title": "Tetapan",
@@ -108,7 +110,8 @@
       "egypt": "Azan Mesir"
     },
     "fasting": "Puasa Isnin dan Khamis",
-    "privacy": "Dasar privasi"
+    "privacy": "Dasar privasi",
+    "testSound": "Uji bunyi azan dipilih"
   },
   "qibla": {
     "title": "KOMPAS KIBLAT",
@@ -125,7 +128,8 @@
     "save": "Simpan",
     "close": "Tutup",
     "search": "Cari...",
-    "errorGeneric": "Sesuatu telah berlaku."
+    "errorGeneric": "Sesuatu telah berlaku.",
+    "retry": "Cuba lagi"
   },
   "esma": {
     "title": "Asmaul Husna",
@@ -183,7 +187,10 @@
     "religiousEid": "Selamat Hari Raya! Jangan lupa hubungi insan tersayang ✨",
     "religiousOther": "Hari ini hari yang diberkati. Ingatilah dengan doa 🤲",
     "fastingTitle": "🌙 Esok puasa sunat",
-    "fastingBody": "Pasang niat dan jangan tinggalkan sahur untuk puasa Isnin dan Khamis."
+    "fastingBody": "Pasang niat dan jangan tinggalkan sahur untuk puasa Isnin dan Khamis.",
+    "prayerPreReminderTitle": "{{prayer}} dalam {{minutes}} minit",
+    "prayerPreReminderBody": "{{minutes}} minit lagi sebelum {{prayer}} di {{city}}.",
+    "verseTitle": "Ayat hari ini"
   },
   "ramadan": {
     "badge": "RAMADAN",

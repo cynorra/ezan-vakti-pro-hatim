@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "신고",
     "hide": "숨기기",
-    "reportTitle": "이 카트므를 신고할까요?"
+    "reportTitle": "이 카트므를 신고할까요?",
+    "inviteFriendsBtn": "친구 초대",
+    "shareProgressBtn": "진행 상황 공유"
   },
   "settings": {
     "title": "설정",
@@ -108,14 +110,16 @@
       "egypt": "이집트 아잔"
     },
     "fasting": "월·목 단식",
-    "privacy": "개인정보 처리방침"
+    "privacy": "개인정보 처리방침",
+    "testSound": "선택한 아잔 소리 들어보기"
   },
   "common": {
     "cancel": "취소",
     "save": "저장",
     "close": "닫기",
     "search": "검색...",
-    "errorGeneric": "문제가 발생했습니다."
+    "errorGeneric": "문제가 발생했습니다.",
+    "retry": "다시 시도"
   },
   "esma": {
     "title": "알라의 아름다운 이름들",
@@ -183,7 +187,10 @@
     "religiousEid": "이드 무바라크! 사랑하는 사람들에게 안부를 전하세요 ✨",
     "religiousOther": "오늘은 축복받은 날입니다. 두아로 기념하세요 🤲",
     "fastingTitle": "🌙 내일은 자발적 단식일",
-    "fastingBody": "월요일·목요일 단식을 위해 의도를 세우고 수후르를 놓치지 마세요."
+    "fastingBody": "월요일·목요일 단식을 위해 의도를 세우고 수후르를 놓치지 마세요.",
+    "prayerPreReminderTitle": "{{minutes}}분 후 {{prayer}}",
+    "prayerPreReminderBody": "{{city}}의 {{prayer}}까지 {{minutes}}분 남았습니다.",
+    "verseTitle": "오늘의 구절"
   },
   "ramadan": {
     "badge": "라마단",

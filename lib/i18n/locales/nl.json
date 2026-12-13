@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "Melden",
     "hide": "Verbergen",
-    "reportTitle": "Deze khatm melden?"
+    "reportTitle": "Deze khatm melden?",
+    "inviteFriendsBtn": "Vrienden uitnodigen",
+    "shareProgressBtn": "Voortgang delen"
   },
   "settings": {
     "title": "Instellingen",
@@ -108,14 +110,16 @@
       "egypt": "Egyptische Adhan"
     },
     "fasting": "Vasten op maandag en donderdag",
-    "privacy": "Privacybeleid"
+    "privacy": "Privacybeleid",
+    "testSound": "Gekozen adhan testen"
   },
   "common": {
     "cancel": "Annuleren",
     "save": "Opslaan",
     "close": "Sluiten",
     "search": "Zoeken...",
-    "errorGeneric": "Er is iets misgegaan."
+    "errorGeneric": "Er is iets misgegaan.",
+    "retry": "Opnieuw proberen"
   },
   "esma": {
     "title": "Namen van Allah",
@@ -183,7 +187,10 @@
     "religiousEid": "Eid Mubarak! Vergeet niet je dierbaren te groeten ✨",
     "religiousOther": "Vandaag is een gezegende dag. Denk eraan met een smeekbede 🤲",
     "fastingTitle": "🌙 Morgen vrijwillig vasten",
-    "fastingBody": "Maak je intentie en mis de suhoor niet voor het vasten op maandag en donderdag."
+    "fastingBody": "Maak je intentie en mis de suhoor niet voor het vasten op maandag en donderdag.",
+    "prayerPreReminderTitle": "{{prayer}} over {{minutes}} min",
+    "prayerPreReminderBody": "Nog {{minutes}} minuten tot {{prayer}} in {{city}}.",
+    "verseTitle": "Vers van de dag"
   },
   "ramadan": {
     "badge": "RAMADAN",

@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "Prijavi",
     "hide": "Sakrij",
-    "reportTitle": "Prijaviti ovu hatmu?"
+    "reportTitle": "Prijaviti ovu hatmu?",
+    "inviteFriendsBtn": "Pozovi prijatelje",
+    "shareProgressBtn": "Podijeli napredak"
   },
   "settings": {
     "title": "Postavke",
@@ -108,7 +110,8 @@
       "egypt": "Egipatski ezan"
     },
     "fasting": "Post ponedjeljkom i četvrtkom",
-    "privacy": "Politika privatnosti"
+    "privacy": "Politika privatnosti",
+    "testSound": "Isprobaj odabrani ezan"
   },
   "qibla": {
     "title": "KIBLA KOMPAS",
@@ -125,7 +128,8 @@
     "save": "Sačuvaj",
     "close": "Zatvori",
     "search": "Pretraži...",
-    "errorGeneric": "Došlo je do greške."
+    "errorGeneric": "Došlo je do greške.",
+    "retry": "Pokušaj ponovo"
   },
   "esma": {
     "title": "Allahova lijepa imena",
@@ -183,7 +187,10 @@
     "religiousEid": "Bajram šerif mubarek olsun! Ne zaboravite se javiti najmilijima ✨",
     "religiousOther": "Danas je mubarek dan. Sjetite ga se dovom 🤲",
     "fastingTitle": "🌙 Sutra je dobrovoljni post",
-    "fastingBody": "Donesite nijet i ne propustite sehur za post ponedjeljkom i četvrtkom."
+    "fastingBody": "Donesite nijet i ne propustite sehur za post ponedjeljkom i četvrtkom.",
+    "prayerPreReminderTitle": "{{prayer}} za {{minutes}} min",
+    "prayerPreReminderBody": "Još {{minutes}} minuta do {{prayer}} u mjestu {{city}}.",
+    "verseTitle": "Ajet dana"
   },
   "ramadan": {
     "badge": "RAMAZAN",

@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "Şikayət et",
     "hide": "Gizlət",
-    "reportTitle": "Bu xətmdən şikayət edilsin?"
+    "reportTitle": "Bu xətmdən şikayət edilsin?",
+    "inviteFriendsBtn": "Dostlarını dəvət et",
+    "shareProgressBtn": "İrəliləyişi paylaş"
   },
   "settings": {
     "title": "Parametrlər",
@@ -108,7 +110,8 @@
       "egypt": "Misir azanı"
     },
     "fasting": "Bazar ertəsi və cümə axşamı orucu",
-    "privacy": "Məxfilik siyasəti"
+    "privacy": "Məxfilik siyasəti",
+    "testSound": "Seçilmiş azan səsini yoxla"
   },
   "qibla": {
     "title": "QİBLƏ KOMPASı",
@@ -125,7 +128,8 @@
     "save": "Saxla",
     "close": "Bağla",
     "search": "Axtar...",
-    "errorGeneric": "Xəta baş verdi."
+    "errorGeneric": "Xəta baş verdi.",
+    "retry": "Yenidən cəhd et"
   },
   "esma": {
     "title": "Əsmaül-Hüsna",
@@ -183,7 +187,10 @@
     "religiousEid": "Bayramınız mübarək! Yaxınlarınızı yad etməyi unutmayın ✨",
     "religiousOther": "Bu gün mübarək gündür. Onu dua ilə yad edin 🤲",
     "fastingTitle": "🌙 Sabah nafilə oruc günüdür",
-    "fastingBody": "Bazar ertəsi və cümə axşamı orucu üçün niyyət edin, sahuru unutmayın."
+    "fastingBody": "Bazar ertəsi və cümə axşamı orucu üçün niyyət edin, sahuru unutmayın.",
+    "prayerPreReminderTitle": "{{prayer}}: {{minutes}} dəqiqə qaldı",
+    "prayerPreReminderBody": "{{city}}: {{prayer}} vaxtına {{minutes}} dəqiqə qaldı.",
+    "verseTitle": "Günün ayəsi"
   },
   "ramadan": {
     "badge": "RAMAZAN",

@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "Denunciar",
     "hide": "Ocultar",
-    "reportTitle": "Denunciar este khatm?"
+    "reportTitle": "Denunciar este khatm?",
+    "inviteFriendsBtn": "Convidar amigos",
+    "shareProgressBtn": "Partilhar progresso"
   },
   "settings": {
     "title": "Configurações",
@@ -108,14 +110,16 @@
       "egypt": "Adhan egípcio"
     },
     "fasting": "Jejum de segunda e quinta",
-    "privacy": "Política de privacidade"
+    "privacy": "Política de privacidade",
+    "testSound": "Testar o adhan escolhido"
   },
   "common": {
     "cancel": "Cancelar",
     "save": "Salvar",
     "close": "Fechar",
     "search": "Buscar...",
-    "errorGeneric": "Algo deu errado."
+    "errorGeneric": "Algo deu errado.",
+    "retry": "Tentar novamente"
   },
   "esma": {
     "title": "Nomes de Allah",
@@ -183,7 +187,10 @@
     "religiousEid": "Eid Mubarak! Não se esqueça de falar com quem você ama ✨",
     "religiousOther": "Hoje é um dia abençoado. Lembre-se dele com uma súplica 🤲",
     "fastingTitle": "🌙 Amanhã é dia de jejum voluntário",
-    "fastingBody": "Faça a sua intenção e não perca o suhur para o jejum de segunda e quinta."
+    "fastingBody": "Faça a sua intenção e não perca o suhur para o jejum de segunda e quinta.",
+    "prayerPreReminderTitle": "{{prayer}} em {{minutes}} min",
+    "prayerPreReminderBody": "Faltam {{minutes}} minutos para {{prayer}} em {{city}}.",
+    "verseTitle": "Versículo do dia"
   },
   "ramadan": {
     "badge": "RAMADÃ",

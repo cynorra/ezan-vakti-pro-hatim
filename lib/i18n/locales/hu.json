@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "Jelentés",
     "hide": "Elrejtés",
-    "reportTitle": "Jelented ezt a hatmot?"
+    "reportTitle": "Jelented ezt a hatmot?",
+    "inviteFriendsBtn": "Barátok meghívása",
+    "shareProgressBtn": "Haladás megosztása"
   },
   "settings": {
     "title": "Beállítások",
@@ -108,7 +110,8 @@
       "egypt": "Egyiptomi Adhan"
     },
     "fasting": "Hétfői és csütörtöki böjt",
-    "privacy": "Adatvédelmi irányelvek"
+    "privacy": "Adatvédelmi irányelvek",
+    "testSound": "A kiválasztott ezán kipróbálása"
   },
   "qibla": {
     "title": "KIBLA IRÁNYTŰ",
@@ -125,7 +128,8 @@
     "save": "Mentés",
     "close": "Bezárás",
     "search": "Keresés...",
-    "errorGeneric": "Valami hiba történt."
+    "errorGeneric": "Valami hiba történt.",
+    "retry": "Újra"
   },
   "esma": {
     "title": "Allah nevei",
@@ -183,7 +187,10 @@
     "religiousEid": "Eid Mubarak! Ne feledd köszönteni a szeretteidet ✨",
     "religiousOther": "Ma áldott nap van. Emlékezz rá egy fohásszal 🤲",
     "fastingTitle": "🌙 Holnap önkéntes böjt",
-    "fastingBody": "Fogalmazd meg a szándékod, és ne hagyd ki a szuhúrt a hétfői és csütörtöki böjthöz."
+    "fastingBody": "Fogalmazd meg a szándékod, és ne hagyd ki a szuhúrt a hétfői és csütörtöki böjthöz.",
+    "prayerPreReminderTitle": "{{prayer}} {{minutes}} perc múlva",
+    "prayerPreReminderBody": "Még {{minutes}} perc van hátra: {{prayer}} ({{city}}).",
+    "verseTitle": "A nap verse"
   },
   "ramadan": {
     "badge": "RAMADÁN",

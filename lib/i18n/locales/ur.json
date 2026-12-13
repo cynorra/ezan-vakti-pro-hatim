@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "رپورٹ کریں",
     "hide": "چھپائیں",
-    "reportTitle": "اس ختم کی رپورٹ کریں؟"
+    "reportTitle": "اس ختم کی رپورٹ کریں؟",
+    "inviteFriendsBtn": "دوستوں کو دعوت دیں",
+    "shareProgressBtn": "پیش رفت شیئر کریں"
   },
   "settings": {
     "title": "ترتیبات",
@@ -108,14 +110,16 @@
       "egypt": "مصری اذان"
     },
     "fasting": "پیر اور جمعرات کا روزہ",
-    "privacy": "رازداری کی پالیسی"
+    "privacy": "رازداری کی پالیسی",
+    "testSound": "منتخب اذان کی آواز آزمائیں"
   },
   "common": {
     "cancel": "منسوخ کریں",
     "save": "محفوظ کریں",
     "close": "بند کریں",
     "search": "تلاش کریں...",
-    "errorGeneric": "کوئی خرابی پیش آ گئی ہے۔"
+    "errorGeneric": "کوئی خرابی پیش آ گئی ہے۔",
+    "retry": "دوبارہ کوشش کریں"
   },
   "esma": {
     "title": "اسمائے حسنیٰ",
@@ -183,7 +187,10 @@
     "religiousEid": "عید مبارک! اپنے پیاروں کو یاد کرنا نہ بھولیں ✨",
     "religiousOther": "آج بابرکت دن ہے، دعا کے ساتھ یاد رکھیں 🤲",
     "fastingTitle": "🌙 کل نفلی روزہ",
-    "fastingBody": "پیر اور جمعرات کے روزے کی نیت کریں اور سحری نہ چھوڑیں۔"
+    "fastingBody": "پیر اور جمعرات کے روزے کی نیت کریں اور سحری نہ چھوڑیں۔",
+    "prayerPreReminderTitle": "{{minutes}} منٹ بعد {{prayer}}",
+    "prayerPreReminderBody": "{{city}} میں {{prayer}} میں {{minutes}} منٹ باقی ہیں۔",
+    "verseTitle": "آج کی آیت"
   },
   "ramadan": {
     "badge": "رمضان",

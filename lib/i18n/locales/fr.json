@@ -74,7 +74,9 @@
     "kandilShareBtn": "Partager les bénédictions",
     "report": "Signaler",
     "hide": "Masquer",
-    "reportTitle": "Signaler ce khatm ?"
+    "reportTitle": "Signaler ce khatm ?",
+    "inviteFriendsBtn": "Inviter des amis",
+    "shareProgressBtn": "Partager la progression"
   },
   "settings": {
     "title": "Paramètres",
@@ -108,14 +110,16 @@
       "egypt": "Adhan égyptien"
     },
     "fasting": "Jeûne du lundi et du jeudi",
-    "privacy": "Politique de confidentialité"
+    "privacy": "Politique de confidentialité",
+    "testSound": "Tester l’adhan choisi"
   },
   "common": {
     "cancel": "Annuler",
     "save": "Enregistrer",
     "close": "Fermer",
     "search": "Rechercher...",
-    "errorGeneric": "Une erreur est survenue."
+    "errorGeneric": "Une erreur est survenue.",
+    "retry": "Réessayer"
   },
   "esma": {
     "title": "Les Noms d'Allah",
@@ -183,7 +187,10 @@
     "religiousEid": "Aïd Moubarak ! Pensez à contacter vos proches ✨",
     "religiousOther": "Aujourd'hui est un jour béni. Pensez à faire une invocation 🤲",
     "fastingTitle": "🌙 Jeûne surérogatoire demain",
-    "fastingBody": "Formulez l'intention et n'oubliez pas le sahour pour le jeûne du lundi et du jeudi."
+    "fastingBody": "Formulez l'intention et n'oubliez pas le sahour pour le jeûne du lundi et du jeudi.",
+    "prayerPreReminderTitle": "{{prayer}} dans {{minutes}} min",
+    "prayerPreReminderBody": "Plus que {{minutes}} minutes avant {{prayer}} à {{city}}.",
+    "verseTitle": "Verset du jour"
   },
   "ramadan": {
     "badge": "RAMADAN",

@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "Segnala",
     "hide": "Nascondi",
-    "reportTitle": "Segnalare questo khatm?"
+    "reportTitle": "Segnalare questo khatm?",
+    "inviteFriendsBtn": "Invita amici",
+    "shareProgressBtn": "Condividi i progressi"
   },
   "settings": {
     "title": "Impostazioni",
@@ -108,14 +110,16 @@
       "egypt": "Adhan egiziano"
     },
     "fasting": "Digiuno del lunedì e giovedì",
-    "privacy": "Informativa sulla privacy"
+    "privacy": "Informativa sulla privacy",
+    "testSound": "Prova l’adhan selezionato"
   },
   "common": {
     "cancel": "Annulla",
     "save": "Salva",
     "close": "Chiudi",
     "search": "Cerca...",
-    "errorGeneric": "Qualcosa è andato storto."
+    "errorGeneric": "Qualcosa è andato storto.",
+    "retry": "Riprova"
   },
   "esma": {
     "title": "Nomi di Allah",
@@ -183,7 +187,10 @@
     "religiousEid": "Eid Mubarak! Ricordati di sentire i tuoi cari ✨",
     "religiousOther": "Oggi è un giorno benedetto. Ricordalo con una supplica 🤲",
     "fastingTitle": "🌙 Domani digiuno volontario",
-    "fastingBody": "Formula l'intenzione e non saltare il suhur per il digiuno del lunedì e giovedì."
+    "fastingBody": "Formula l'intenzione e non saltare il suhur per il digiuno del lunedì e giovedì.",
+    "prayerPreReminderTitle": "{{prayer}} tra {{minutes}} min",
+    "prayerPreReminderBody": "Mancano {{minutes}} minuti a {{prayer}} a {{city}}.",
+    "verseTitle": "Versetto del giorno"
   },
   "ramadan": {
     "badge": "RAMADAN",

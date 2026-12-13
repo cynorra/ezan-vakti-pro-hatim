@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "Shikoyat qilish",
     "hide": "Yashirish",
-    "reportTitle": "Ushbu xatm ustidan shikoyat qilinsinmi?"
+    "reportTitle": "Ushbu xatm ustidan shikoyat qilinsinmi?",
+    "inviteFriendsBtn": "Do'stlarni taklif qilish",
+    "shareProgressBtn": "Natijani ulashish"
   },
   "settings": {
     "title": "Sozlamalar",
@@ -108,7 +110,8 @@
       "egypt": "Misr azon"
     },
     "fasting": "Dushanba-payshanba ro‘zasi",
-    "privacy": "Maxfiylik siyosati"
+    "privacy": "Maxfiylik siyosati",
+    "testSound": "Tanlangan azonni tekshirish"
   },
   "qibla": {
     "title": "QIBLA KOMPASI",
@@ -125,7 +128,8 @@
     "save": "Saqlash",
     "close": "Yopish",
     "search": "Qidirish...",
-    "errorGeneric": "Nimadir xato ketdi."
+    "errorGeneric": "Nimadir xato ketdi.",
+    "retry": "Qayta urinish"
   },
   "esma": {
     "title": "Allohning ismlari",
@@ -183,7 +187,10 @@
     "religiousEid": "Hayit muborak! Yaqinlaringizni yo‘qlashni unutmang ✨",
     "religiousOther": "Bugun muborak kun. Uni duo bilan yod eting 🤲",
     "fastingTitle": "🌙 Ertaga nafl ro‘za",
-    "fastingBody": "Dushanba va payshanba ro‘zasi uchun niyat qiling, saharlikni qoldirmang."
+    "fastingBody": "Dushanba va payshanba ro‘zasi uchun niyat qiling, saharlikni qoldirmang.",
+    "prayerPreReminderTitle": "{{prayer}}: {{minutes}} daqiqa qoldi",
+    "prayerPreReminderBody": "{{city}}: {{prayer}} vaqtiga {{minutes}} daqiqa qoldi.",
+    "verseTitle": "Kun oyati"
   },
   "ramadan": {
     "badge": "RAMAZON",

@@ -49,6 +49,10 @@ jobs:
             xcrun simctl uninstall "$UDID" com.cynnora.ezanvakti || true
             xcrun simctl install "$UDID" "$APP"
             xcrun simctl privacy "$UDID" grant location com.cynnora.ezanvakti
+            # The first launch after install is slow and would shift the timetable.
+            xcrun simctl launch "$UDID" com.cynnora.ezanvakti -AppleLanguages "($code)" -AppleLocale ${lang#*:}
+            sleep 45
+            xcrun simctl terminate "$UDID" com.cynnora.ezanvakti
             xcrun simctl launch "$UDID" com.cynnora.ezanvakti -AppleLanguages "($code)" -AppleLocale ${lang#*:}
             sleep 12
             for i in 0 1 2 3 4 5; do

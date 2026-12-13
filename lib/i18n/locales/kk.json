@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "Шағымдану",
     "hide": "Жасыру",
-    "reportTitle": "Бұл хатымға шағымданасыз ба?"
+    "reportTitle": "Бұл хатымға шағымданасыз ба?",
+    "inviteFriendsBtn": "Достарды шақыру",
+    "shareProgressBtn": "Барысын бөлісу"
   },
   "settings": {
     "title": "Параметрлер",
@@ -108,7 +110,8 @@
       "egypt": "Мысыр азаны"
     },
     "fasting": "Дүйсенбі-бейсенбі оразасы",
-    "privacy": "Құпиялылық саясаты"
+    "privacy": "Құпиялылық саясаты",
+    "testSound": "Таңдалған азанды тыңдау"
   },
   "qibla": {
     "title": "ҚИБЛА КОМПАСЫ",
@@ -125,7 +128,8 @@
     "save": "Сақтау",
     "close": "Жабу",
     "search": "Іздеу...",
-    "errorGeneric": "Бір кінәрат орын алды."
+    "errorGeneric": "Бір кінәрат орын алды.",
+    "retry": "Қайталау"
   },
   "esma": {
     "title": "Алланың есімдері",
@@ -183,7 +187,10 @@
     "religiousEid": "Айт мүбәрак! Жақындарыңызды ұмытпаңыз ✨",
     "religiousOther": "Бүгін берекелі күн. Оны дұғамен еске алыңыз 🤲",
     "fastingTitle": "🌙 Ертең нәпіл ораза",
-    "fastingBody": "Дүйсенбі мен бейсенбі оразасына ниет етіп, сәресіні қалдырмаңыз."
+    "fastingBody": "Дүйсенбі мен бейсенбі оразасына ниет етіп, сәресіні қалдырмаңыз.",
+    "prayerPreReminderTitle": "{{prayer}}: {{minutes}} минут қалды",
+    "prayerPreReminderBody": "{{city}}: {{prayer}} уақытына {{minutes}} минут қалды.",
+    "verseTitle": "Күннің аяты"
   },
   "ramadan": {
     "badge": "РАМАЗАН",

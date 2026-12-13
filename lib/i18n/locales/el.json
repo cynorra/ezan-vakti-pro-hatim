@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "Αναφορά",
     "hide": "Απόκρυψη",
-    "reportTitle": "Να γίνει αναφορά αυτού του χατίμ;"
+    "reportTitle": "Να γίνει αναφορά αυτού του χατίμ;",
+    "inviteFriendsBtn": "Πρόσκληση φίλων",
+    "shareProgressBtn": "Κοινοποίηση προόδου"
   },
   "settings": {
     "title": "Ρυθμίσεις",
@@ -108,14 +110,16 @@
       "egypt": "Αιγυπτιακός Adhan"
     },
     "fasting": "Νηστεία Δευτέρας και Πέμπτης",
-    "privacy": "Πολιτική απορρήτου"
+    "privacy": "Πολιτική απορρήτου",
+    "testSound": "Δοκιμή του επιλεγμένου αζάν"
   },
   "common": {
     "cancel": "Ακύρωση",
     "save": "Αποθήκευση",
     "close": "Κλείσιμο",
     "search": "Αναζήτηση...",
-    "errorGeneric": "Κάτι πήγε στραβά."
+    "errorGeneric": "Κάτι πήγε στραβά.",
+    "retry": "Δοκιμή ξανά"
   },
   "esma": {
     "title": "Τα Ονόματα του Αλλάχ",
@@ -183,7 +187,10 @@
     "religiousEid": "Eid Mubarak! Μην ξεχάσετε τους αγαπημένους σας ✨",
     "religiousOther": "Σήμερα είναι ευλογημένη ημέρα. Θυμηθείτε τη με μια δέηση 🤲",
     "fastingTitle": "🌙 Αύριο προαιρετική νηστεία",
-    "fastingBody": "Κάντε την πρόθεσή σας και μη χάσετε το σουχούρ για τη νηστεία Δευτέρας και Πέμπτης."
+    "fastingBody": "Κάντε την πρόθεσή σας και μη χάσετε το σουχούρ για τη νηστεία Δευτέρας και Πέμπτης.",
+    "prayerPreReminderTitle": "{{prayer}} σε {{minutes}} λεπτά",
+    "prayerPreReminderBody": "Απομένουν {{minutes}} λεπτά για {{prayer}} ({{city}}).",
+    "verseTitle": "Εδάφιο της ημέρας"
   },
   "ramadan": {
     "badge": "ΡΑΜΑΖΑΝΙ",

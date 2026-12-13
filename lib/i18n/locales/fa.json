@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "گزارش",
     "hide": "پنهان کردن",
-    "reportTitle": "این ختم گزارش شود؟"
+    "reportTitle": "این ختم گزارش شود؟",
+    "inviteFriendsBtn": "دعوت از دوستان",
+    "shareProgressBtn": "اشتراک‌گذاری پیشرفت"
   },
   "settings": {
     "title": "تنظیمات",
@@ -108,7 +110,8 @@
       "egypt": "اذان مصری"
     },
     "fasting": "روزه دوشنبه و پنج‌شنبه",
-    "privacy": "سیاست حفظ حریم خصوصی"
+    "privacy": "سیاست حفظ حریم خصوصی",
+    "testSound": "آزمایش صدای اذان انتخابی"
   },
   "qibla": {
     "title": "قبله‌نما",
@@ -125,7 +128,8 @@
     "save": "ذخیره",
     "close": "بستن",
     "search": "جستجو...",
-    "errorGeneric": "مشکلی پیش آمد."
+    "errorGeneric": "مشکلی پیش آمد.",
+    "retry": "تلاش دوباره"
   },
   "esma": {
     "title": "اسماء الحسنی",
@@ -183,7 +187,10 @@
     "religiousEid": "عید مبارک! احوال‌پرسی از عزیزان را فراموش نکنید ✨",
     "religiousOther": "امروز روز مبارکی است، با دعا آن را گرامی بدارید 🤲",
     "fastingTitle": "🌙 فردا روزه مستحبی",
-    "fastingBody": "برای روزه دوشنبه و پنج‌شنبه نیت کنید و سحری را از دست ندهید."
+    "fastingBody": "برای روزه دوشنبه و پنج‌شنبه نیت کنید و سحری را از دست ندهید.",
+    "prayerPreReminderTitle": "{{prayer}} تا {{minutes}} دقیقه دیگر",
+    "prayerPreReminderBody": "{{minutes}} دقیقه تا {{prayer}} در {{city}} مانده است.",
+    "verseTitle": "آیه روز"
   },
   "ramadan": {
     "badge": "رمضان",

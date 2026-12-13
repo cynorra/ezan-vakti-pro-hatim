@@ -91,7 +91,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "Report",
     "hide": "Hide",
-    "reportTitle": "Report this khatm?"
+    "reportTitle": "Report this khatm?",
+    "inviteFriendsBtn": "Invite friends",
+    "shareProgressBtn": "Share progress"
   },
   "settings": {
     "title": "Settings",
@@ -127,7 +129,8 @@
       "silent": "Silent"
     },
     "fasting": "Monday & Thursday fasting",
-    "privacy": "Privacy policy"
+    "privacy": "Privacy policy",
+    "testSound": "Test the selected adhan sound"
   },
   "qibla": {
     "title": "QIBLA COMPASS",
@@ -144,7 +147,8 @@
     "save": "Save",
     "close": "Close",
     "search": "Search...",
-    "errorGeneric": "Something went wrong."
+    "errorGeneric": "Something went wrong.",
+    "retry": "Try again"
   },
   "dua": {
     "headerTitle": "DUA LIBRARY",
@@ -190,7 +194,10 @@
     "religiousEid": "Eid Mubarak! Remember to reach out to your loved ones ✨",
     "religiousOther": "Today is a blessed day. Remember it with a prayer 🤲",
     "fastingTitle": "🌙 Voluntary fast tomorrow",
-    "fastingBody": "Make your intention and don't miss suhoor for the Monday and Thursday fast."
+    "fastingBody": "Make your intention and don't miss suhoor for the Monday and Thursday fast.",
+    "prayerPreReminderTitle": "{{prayer}} in {{minutes}} min",
+    "prayerPreReminderBody": "{{minutes}} minutes left until {{prayer}} in {{city}}.",
+    "verseTitle": "Verse of the day"
   },
   "ramadan": {
     "badge": "RAMADAN",

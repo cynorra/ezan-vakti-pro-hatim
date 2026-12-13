@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "報告",
     "hide": "非表示",
-    "reportTitle": "このハトムを報告しますか？"
+    "reportTitle": "このハトムを報告しますか？",
+    "inviteFriendsBtn": "友達を招待",
+    "shareProgressBtn": "進み具合を共有"
   },
   "settings": {
     "title": "設定",
@@ -108,14 +110,16 @@
       "egypt": "エジプトのアザーン"
     },
     "fasting": "月・木の断食",
-    "privacy": "プライバシーポリシー"
+    "privacy": "プライバシーポリシー",
+    "testSound": "選択したアザーンを試聴"
   },
   "common": {
     "cancel": "キャンセル",
     "save": "保存",
     "close": "閉じる",
     "search": "検索...",
-    "errorGeneric": "エラーが発生しました。"
+    "errorGeneric": "エラーが発生しました。",
+    "retry": "再試行"
   },
   "esma": {
     "title": "アッラーの美名",
@@ -183,7 +187,10 @@
     "religiousEid": "イード・ムバラク！大切な人に挨拶を忘れずに ✨",
     "religiousOther": "今日は祝福された日です。ドゥアーで心に留めましょう 🤲",
     "fastingTitle": "🌙 明日は任意の断食日",
-    "fastingBody": "月曜・木曜の断食のために意図を立て、スフールを忘れずに。"
+    "fastingBody": "月曜・木曜の断食のために意図を立て、スフールを忘れずに。",
+    "prayerPreReminderTitle": "{{prayer}}まであと{{minutes}}分",
+    "prayerPreReminderBody": "{{city}}の{{prayer}}まであと{{minutes}}分です。",
+    "verseTitle": "今日の節"
   },
   "ramadan": {
     "badge": "ラマダーン",

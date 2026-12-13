@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "Rapportera",
     "hide": "Dölj",
-    "reportTitle": "Rapportera denna khatm?"
+    "reportTitle": "Rapportera denna khatm?",
+    "inviteFriendsBtn": "Bjud in vänner",
+    "shareProgressBtn": "Dela framsteg"
   },
   "settings": {
     "title": "Inställningar",
@@ -108,14 +110,16 @@
       "egypt": "Egyptisk Adhan"
     },
     "fasting": "Fasta måndag och torsdag",
-    "privacy": "Integritetspolicy"
+    "privacy": "Integritetspolicy",
+    "testSound": "Testa valt böneutrop"
   },
   "common": {
     "cancel": "Avbryt",
     "save": "Spara",
     "close": "Stäng",
     "search": "Sök...",
-    "errorGeneric": "Något gick fel."
+    "errorGeneric": "Något gick fel.",
+    "retry": "Försök igen"
   },
   "esma": {
     "title": "Allahs namn",
@@ -183,7 +187,10 @@
     "religiousEid": "Eid Mubarak! Glöm inte att höra av dig till dina nära ✨",
     "religiousOther": "I dag är en välsignad dag. Minns den med en bön 🤲",
     "fastingTitle": "🌙 Frivillig fasta i morgon",
-    "fastingBody": "Gör din avsikt och missa inte suhur inför måndags- och torsdagsfastan."
+    "fastingBody": "Gör din avsikt och missa inte suhur inför måndags- och torsdagsfastan.",
+    "prayerPreReminderTitle": "{{prayer}} om {{minutes}} min",
+    "prayerPreReminderBody": "{{minutes}} minuter kvar till {{prayer}} i {{city}}.",
+    "verseTitle": "Dagens vers"
   },
   "ramadan": {
     "badge": "RAMADAN",

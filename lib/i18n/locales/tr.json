@@ -130,7 +130,8 @@
       "silent": "Sessiz"
     },
     "fasting": "Pazartesi-Perşembe orucu",
-    "privacy": "Gizlilik politikası"
+    "privacy": "Gizlilik politikası",
+    "testSound": "Seçili ezan sesini test et"
   },
   "qibla": {
     "title": "KIBLE PUSULASI",
@@ -147,7 +148,8 @@
     "save": "Kaydet",
     "close": "Kapat",
     "search": "Ara...",
-    "errorGeneric": "Bir hata oluştu."
+    "errorGeneric": "Bir hata oluştu.",
+    "retry": "Tekrar dene"
   },
   "dua": {
     "headerTitle": "DUA KİTAPLIĞI",

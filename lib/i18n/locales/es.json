@@ -74,7 +74,9 @@
     "kandilShareBtn": "Compartir bendiciones",
     "report": "Denunciar",
     "hide": "Ocultar",
-    "reportTitle": "¿Denunciar este jatm?"
+    "reportTitle": "¿Denunciar este jatm?",
+    "inviteFriendsBtn": "Invitar amigos",
+    "shareProgressBtn": "Compartir avance"
   },
   "settings": {
     "title": "Ajustes",
@@ -108,14 +110,16 @@
       "egypt": "Adhan egipcio"
     },
     "fasting": "Ayuno de lunes y jueves",
-    "privacy": "Política de privacidad"
+    "privacy": "Política de privacidad",
+    "testSound": "Probar el adhan elegido"
   },
   "common": {
     "cancel": "Cancelar",
     "save": "Guardar",
     "close": "Cerrar",
     "search": "Buscar...",
-    "errorGeneric": "Ocurrió un error."
+    "errorGeneric": "Ocurrió un error.",
+    "retry": "Reintentar"
   },
   "esma": {
     "title": "Nombres de Alá",
@@ -183,7 +187,10 @@
     "religiousEid": "¡Eid Mubarak! No olvides saludar a tus seres queridos ✨",
     "religiousOther": "Hoy es un día bendito. Recuérdalo con una súplica 🤲",
     "fastingTitle": "🌙 Mañana, ayuno voluntario",
-    "fastingBody": "Haz tu intención y no pierdas el suhur para el ayuno de lunes y jueves."
+    "fastingBody": "Haz tu intención y no pierdas el suhur para el ayuno de lunes y jueves.",
+    "prayerPreReminderTitle": "{{prayer}} en {{minutes}} min",
+    "prayerPreReminderBody": "Faltan {{minutes}} minutos para {{prayer}} en {{city}}.",
+    "verseTitle": "Aleya del día"
   },
   "ramadan": {
     "badge": "RAMADÁN",

@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "রিপোর্ট করুন",
     "hide": "লুকান",
-    "reportTitle": "এই খতম রিপোর্ট করবেন?"
+    "reportTitle": "এই খতম রিপোর্ট করবেন?",
+    "inviteFriendsBtn": "বন্ধুদের আমন্ত্রণ জানান",
+    "shareProgressBtn": "অগ্রগতি শেয়ার করুন"
   },
   "settings": {
     "title": "সেটিংস",
@@ -108,14 +110,16 @@
       "egypt": "মিশরের আজান"
     },
     "fasting": "সোম-বৃহস্পতিবারের রোজা",
-    "privacy": "গোপনীয়তা নীতি"
+    "privacy": "গোপনীয়তা নীতি",
+    "testSound": "নির্বাচিত আযান শুনে দেখুন"
   },
   "common": {
     "cancel": "বাতিল",
     "save": "সেভ",
     "close": "বন্ধ",
     "search": "অনুসন্ধান...",
-    "errorGeneric": "একটি ত্রুটি ঘটেছে।"
+    "errorGeneric": "একটি ত্রুটি ঘটেছে।",
+    "retry": "আবার চেষ্টা করুন"
   },
   "esma": {
     "title": "আল্লাহর নামসমূহ",
@@ -183,7 +187,10 @@
     "religiousEid": "ঈদ মোবারক! প্রিয়জনদের খোঁজ নিতে ভুলবেন না ✨",
     "religiousOther": "আজ বরকতময় দিন। দোয়ার মাধ্যমে স্মরণ করুন 🤲",
     "fastingTitle": "🌙 আগামীকাল নফল রোজা",
-    "fastingBody": "সোম ও বৃহস্পতিবারের রোজার নিয়ত করুন, সাহরি বাদ দেবেন না।"
+    "fastingBody": "সোম ও বৃহস্পতিবারের রোজার নিয়ত করুন, সাহরি বাদ দেবেন না।",
+    "prayerPreReminderTitle": "{{minutes}} মিনিট পর {{prayer}}",
+    "prayerPreReminderBody": "{{city}}-এ {{prayer}} ওয়াক্তের {{minutes}} মিনিট বাকি।",
+    "verseTitle": "আজকের আয়াত"
   },
   "ramadan": {
     "badge": "রমজান",

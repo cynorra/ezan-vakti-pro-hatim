@@ -74,7 +74,9 @@
     "kandilShareBtn": "Share Blessings",
     "report": "Raportează",
     "hide": "Ascunde",
-    "reportTitle": "Raportezi acest hatm?"
+    "reportTitle": "Raportezi acest hatm?",
+    "inviteFriendsBtn": "Invită prieteni",
+    "shareProgressBtn": "Distribuie progresul"
   },
   "settings": {
     "title": "Setări",
@@ -108,7 +110,8 @@
       "egypt": "Adhan egiptean"
     },
     "fasting": "Post lunea și joia",
-    "privacy": "Politica de confidențialitate"
+    "privacy": "Politica de confidențialitate",
+    "testSound": "Testează adhanul ales"
   },
   "qibla": {
     "title": "BUSOLA QIBLA",
@@ -125,7 +128,8 @@
     "save": "Salvare",
     "close": "Închide",
     "search": "Căutare...",
-    "errorGeneric": "A apărut o eroare."
+    "errorGeneric": "A apărut o eroare.",
+    "retry": "Reîncearcă"
   },
   "esma": {
     "title": "Numele lui Allah",
@@ -183,7 +187,10 @@
     "religiousEid": "Eid Mubarak! Nu uitați de cei dragi ✨",
     "religiousOther": "Astăzi este o zi binecuvântată. Amintiți-vă de ea printr-o rugă 🤲",
     "fastingTitle": "🌙 Mâine post voluntar",
-    "fastingBody": "Faceți intenția și nu pierdeți suhurul pentru postul de luni și joi."
+    "fastingBody": "Faceți intenția și nu pierdeți suhurul pentru postul de luni și joi.",
+    "prayerPreReminderTitle": "{{prayer}} în {{minutes}} min",
+    "prayerPreReminderBody": "Mai sunt {{minutes}} minute până la {{prayer}} în {{city}}.",
+    "verseTitle": "Versetul zilei"
   },
   "ramadan": {
     "badge": "RAMADAN",
