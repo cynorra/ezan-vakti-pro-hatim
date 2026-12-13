@@ -106,7 +106,7 @@ jobs:
           '
           mkdir -p build
           xcodebuild archive -workspace "$WS" -scheme "$SCHEME" -configuration Release \
-            -destination 'generic/platform=iOS' -archivePath build/app.xcarchive > build/xcodebuild.log 2>&1 \
+            -destination 'generic/platform=iOS' -archivePath build/app.xcarchive CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES=YES > build/xcodebuild.log 2>&1 \
             || { grep -nE "error:|warning: .*sign" build/xcodebuild.log | head -40; tail -n 60 build/xcodebuild.log; exit 1; }
           cat > build/ExportOptions.plist <<EOF
           <?xml version="1.0" encoding="UTF-8"?>

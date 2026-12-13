@@ -3,7 +3,7 @@ import type { TFunction } from 'i18next';
 import type { PrayerTimes } from './prayer-times';
 
 // Numeric Apple ID of the App Store Connect record.
-export const APP_STORE_ID = '__APP_STORE_ID__';
+export const APP_STORE_ID = '6846699314';
 export const STORE_URL = Platform.OS === 'ios'
   ? `https://apps.apple.com/app/id${APP_STORE_ID}`
   : 'https://play.google.com/store/apps/details?id=com.cynnora.ezanvakti';
