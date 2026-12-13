@@ -14,6 +14,8 @@ import {
   ActivityIndicator,
   Platform,
   Share,
+  Alert,
+  Linking,
 } from 'react-native';
 import { useLocalSearchParams } from 'expo-router';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -27,13 +29,15 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Colors, Spacing, FontSize, BorderRadius, Shadows, Gradients } from '@/constants/theme';
 import { quranJuzData, Juz } from '@/lib/data/quran-juz';
 import { hatimService, JuzTakenError, SharedHatim, SharedHatimJuz } from '@/lib/services/hatim-service';
-import { PLAY_STORE_URL } from '@/lib/share';
+import { STORE_URL } from '@/lib/share';
 import { localWeekStartKey } from '@/lib/date-keys';
 import { InlineBanner } from '@/components/InlineBanner';
 import { showInterstitialIfDue } from '@/lib/ads';
 import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
 
 const HATIM_USER_NAME_KEY = 'hatim_user_name';
+const HIDDEN_HATIMS_KEY = 'hidden_hatims';
+const REPORT_EMAIL = 'eren.gp54@gmail.com';
 
 interface JuzProgress {
   [key: number]: boolean;
@@ -97,7 +101,7 @@ export default function HatimScreen() {
     try {
       const deepLink = `ezanvaktihatim://hatim?hatimId=${hatim.id}`;
       await Share.share({
-        message: t('hatim.inviteShareMessage', { title: hatim.title, deepLink, playStore: PLAY_STORE_URL }),
+        message: t('hatim.inviteShareMessage', { title: hatim.title, deepLink, playStore: STORE_URL }),
       });
       logEvent('hatim_invite_shared', { hatim_id: hatim.id });
     } catch (error) {
@@ -113,6 +117,35 @@ export default function HatimScreen() {
   }, [weekStart]);
 
   const [sharedHatimsError, setSharedHatimsError] = useState<string | null>(null);
+
+  const [hiddenIds, setHiddenIds] = useState<string[]>([]);
+  useEffect(() => {
+    AsyncStorage.getItem(HIDDEN_HATIMS_KEY)
+      .then((raw) => raw && setHiddenIds(JSON.parse(raw)))
+      .catch(() => {});
+  }, []);
+
+  const hideHatim = (id: string) => {
+    const next = [...hiddenIds, id];
+    setHiddenIds(next);
+    AsyncStorage.setItem(HIDDEN_HATIMS_KEY, JSON.stringify(next)).catch(() => {});
+  };
+
+  const handleReportHatim = (hatim: SharedHatim) => {
+    Alert.alert(t('hatim.reportTitle'), hatim.title, [
+      {
+        text: t('hatim.report'),
+        onPress: () => {
+          hideHatim(hatim.id);
+          const subject = encodeURIComponent(`Report shared khatm ${hatim.id}`);
+          const body = encodeURIComponent(hatim.title);
+          Linking.openURL(`mailto:${REPORT_EMAIL}?subject=${subject}&body=${body}`).catch(() => {});
+        },
+      },
+      { text: t('hatim.hide'), onPress: () => hideHatim(hatim.id) },
+      { text: t('common.cancel'), style: 'cancel' },
+    ]);
+  };
 
   const loadSharedHatims = async () => {
     setLoading(true);
@@ -283,7 +316,7 @@ export default function HatimScreen() {
 
     try {
       await Share.share({
-        message: t('hatim.completionShareMessage', { count: newHistory.length, playStore: PLAY_STORE_URL }),
+        message: t('hatim.completionShareMessage', { count: newHistory.length, playStore: STORE_URL }),
       });
     } catch (error) {
       console.log('Completion share error:', error);
@@ -297,7 +330,7 @@ export default function HatimScreen() {
         message: t('hatim.progressShareMessage', {
           completed: completedCount,
           percentage: progressPercentage,
-          playStore: PLAY_STORE_URL,
+          playStore: STORE_URL,
         }),
       });
       logEvent('individual_progress_shared', { completed_count: completedCount });
@@ -513,7 +546,7 @@ export default function HatimScreen() {
                 <Text style={[styles.emptyText, { color: colors.textSecondary }]}>{t('hatim.noActiveHatim')}</Text>
               </View>
             ) : (
-              sharedHatims.map((hatim) => (
+              sharedHatims.filter((hatim) => !hiddenIds.includes(hatim.id)).map((hatim) => (
                 <TouchableOpacity
                   key={hatim.id}
                   style={[styles.collabCard, { backgroundColor: colors.surface }, Shadows.medium]}
@@ -537,6 +570,13 @@ export default function HatimScreen() {
                         style={[styles.inviteIconBtn, { backgroundColor: colors.accent + '20' }]}
                       >
                         <Ionicons name="share-social" size={14} color={colors.accent} />
+                      </TouchableOpacity>
+                      <TouchableOpacity
+                        onPress={() => handleReportHatim(hatim)}
+                        accessibilityLabel={t('hatim.report')}
+                        style={[styles.inviteIconBtn, { backgroundColor: colors.border }]}
+                      >
+                        <Ionicons name="flag-outline" size={14} color={colors.textSecondary} />
                       </TouchableOpacity>
                     </View>
                   </View>

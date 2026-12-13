@@ -71,7 +71,10 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "রিপোর্ট করুন",
+    "hide": "লুকান",
+    "reportTitle": "এই খতম রিপোর্ট করবেন?"
   },
   "settings": {
     "title": "সেটিংস",
@@ -104,7 +107,8 @@
       "medina": "মদিনার আজান",
       "egypt": "মিশরের আজান"
     },
-    "fasting": "সোম-বৃহস্পতিবারের রোজা"
+    "fasting": "সোম-বৃহস্পতিবারের রোজা",
+    "privacy": "গোপনীয়তা নীতি"
   },
   "common": {
     "cancel": "বাতিল",
@@ -156,7 +160,8 @@
     },
     "sourceLabel": "সূত্র",
     "cardSlogan": "নামাজের সময় ও খতম ট্র্যাকার",
-    "cardFooter": "Google Play-তে বিনামূল্যে"
+    "cardFooter": "Google Play-তে বিনামূল্যে",
+    "cardFooterIos": "App Store-এ বিনামূল্যে"
   },
   "splash": {
     "subtitle": "নামাজের সময়সূচি, খতম এবং দু'আ এক সাথে"

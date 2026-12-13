@@ -91,7 +91,10 @@
     "eidShareBtn": "Bayram Mesajı Paylaş",
     "kandilCardTitle": "Mübarek Kandil Gecesi",
     "kandilCardDesc": "Bu kutlu gecede dualarınız kabul, kandiliniz mübarek olsun.",
-    "kandilShareBtn": "Kandil Mesajı Paylaş"
+    "kandilShareBtn": "Kandil Mesajı Paylaş",
+    "report": "Şikayet et",
+    "hide": "Gizle",
+    "reportTitle": "Bu hatim şikayet edilsin mi?"
   },
   "settings": {
     "title": "Ayarlar",
@@ -126,7 +129,8 @@
       "soft": "Hafif bildirim (önerilen)",
       "silent": "Sessiz"
     },
-    "fasting": "Pazartesi-Perşembe orucu"
+    "fasting": "Pazartesi-Perşembe orucu",
+    "privacy": "Gizlilik politikası"
   },
   "qibla": {
     "title": "KIBLE PUSULASI",
@@ -163,7 +167,8 @@
     },
     "sourceLabel": "Kaynak",
     "cardSlogan": "Namaz Vakitleri & Hatim Takibi",
-    "cardFooter": "Google Play'den Ücretsiz İndir"
+    "cardFooter": "Google Play'den Ücretsiz İndir",
+    "cardFooterIos": "App Store'dan Ücretsiz İndir"
   },
   "splash": {
     "subtitle": "Namaz vakti, hatim ve dua bir arada"

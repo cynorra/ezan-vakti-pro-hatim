@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { Colors, Spacing, FontSize, BorderRadius, Shadows } from '@/constants/theme';
 import { getUpcomingReligiousDays, ReligiousDay } from '@/lib/data/religious-days';
-import { PLAY_STORE_URL } from '@/lib/share';
+import { STORE_URL } from '@/lib/share';
 
 export function ReligiousDaysCard() {
   const { t, i18n } = useTranslation();
@@ -17,7 +17,7 @@ export function ReligiousDaysCard() {
   const handleShareDay = async (day: ReligiousDay, name: string, dateFormatted: string) => {
     try {
       await Share.share({
-        message: `📅 ${name} (${dateFormatted})\n\n🌙 Dini gün ve kandil takvimi, namaz vakitleri ve ortak hatim için Ezan Vakti Pro+ uygulamasını ücretsiz indirin:\n${PLAY_STORE_URL}`,
+        message: `📅 ${name} (${dateFormatted})\n\n🌙 Dini gün ve kandil takvimi, namaz vakitleri ve ortak hatim için Ezan Vakti Pro+ uygulamasını ücretsiz indirin:\n${STORE_URL}`,
       });
     } catch {}
   };

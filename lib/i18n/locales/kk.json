@@ -71,7 +71,10 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Шағымдану",
+    "hide": "Жасыру",
+    "reportTitle": "Бұл хатымға шағымданасыз ба?"
   },
   "settings": {
     "title": "Параметрлер",
@@ -104,7 +107,8 @@
       "medina": "Медине азаны",
       "egypt": "Мысыр азаны"
     },
-    "fasting": "Дүйсенбі-бейсенбі оразасы"
+    "fasting": "Дүйсенбі-бейсенбі оразасы",
+    "privacy": "Құпиялылық саясаты"
   },
   "qibla": {
     "title": "ҚИБЛА КОМПАСЫ",
@@ -156,7 +160,8 @@
     },
     "sourceLabel": "Дереккөз",
     "cardSlogan": "Намаз уақыттары және хатым",
-    "cardFooter": "Google Play-де тегін"
+    "cardFooter": "Google Play-де тегін",
+    "cardFooterIos": "App Store-да тегін"
   },
   "splash": {
     "subtitle": "Намаз уақыттары, хатым және дұғалар бір жерде"

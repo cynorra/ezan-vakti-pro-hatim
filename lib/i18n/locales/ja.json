@@ -71,7 +71,10 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "報告",
+    "hide": "非表示",
+    "reportTitle": "このハトムを報告しますか？"
   },
   "settings": {
     "title": "設定",
@@ -104,7 +107,8 @@
       "medina": "マディーナのアザーン",
       "egypt": "エジプトのアザーン"
     },
-    "fasting": "月・木の断食"
+    "fasting": "月・木の断食",
+    "privacy": "プライバシーポリシー"
   },
   "common": {
     "cancel": "キャンセル",
@@ -156,7 +160,8 @@
     },
     "sourceLabel": "出典",
     "cardSlogan": "礼拝時刻とクルアーン読誦",
-    "cardFooter": "Google Playで無料"
+    "cardFooter": "Google Playで無料",
+    "cardFooterIos": "App Storeで無料"
   },
   "splash": {
     "subtitle": "礼拝時間、ハトム、ドゥアーをこれひとつで"

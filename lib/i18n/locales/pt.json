@@ -71,7 +71,10 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Denunciar",
+    "hide": "Ocultar",
+    "reportTitle": "Denunciar este khatm?"
   },
   "settings": {
     "title": "Configurações",
@@ -104,7 +107,8 @@
       "medina": "Adhan de Medina",
       "egypt": "Adhan egípcio"
     },
-    "fasting": "Jejum de segunda e quinta"
+    "fasting": "Jejum de segunda e quinta",
+    "privacy": "Política de privacidade"
   },
   "common": {
     "cancel": "Cancelar",
@@ -156,7 +160,8 @@
     },
     "sourceLabel": "Fonte",
     "cardSlogan": "Horários de oração e Alcorão",
-    "cardFooter": "Grátis no Google Play"
+    "cardFooter": "Grátis no Google Play",
+    "cardFooterIos": "Grátis na App Store"
   },
   "splash": {
     "subtitle": "Horários de oração, khatm e duas juntos"

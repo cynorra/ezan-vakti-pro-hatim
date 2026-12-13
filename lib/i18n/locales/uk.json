@@ -71,7 +71,10 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Поскаржитися",
+    "hide": "Приховати",
+    "reportTitle": "Поскаржитися на цей хатм?"
   },
   "settings": {
     "title": "Налаштування",
@@ -104,7 +107,8 @@
       "medina": "Мединський азан",
       "egypt": "Єгипетський азан"
     },
-    "fasting": "Піст у понеділок і четвер"
+    "fasting": "Піст у понеділок і четвер",
+    "privacy": "Політика конфіденційності"
   },
   "common": {
     "cancel": "Скасувати",
@@ -156,7 +160,8 @@
     },
     "sourceLabel": "Джерело",
     "cardSlogan": "Час намазу та хатм Корану",
-    "cardFooter": "Безкоштовно в Google Play"
+    "cardFooter": "Безкоштовно в Google Play",
+    "cardFooterIos": "Безкоштовно в App Store"
   },
   "splash": {
     "subtitle": "Час намазу, хатм і дуа в одному додатку"

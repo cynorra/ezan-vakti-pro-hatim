@@ -88,7 +88,10 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Report",
+    "hide": "Hide",
+    "reportTitle": "Report this khatm?"
   },
   "settings": {
     "title": "Settings",
@@ -123,7 +126,8 @@
       "soft": "Gentle notification (recommended)",
       "silent": "Silent"
     },
-    "fasting": "Monday & Thursday fasting"
+    "fasting": "Monday & Thursday fasting",
+    "privacy": "Privacy policy"
   },
   "qibla": {
     "title": "QIBLA COMPASS",
@@ -160,7 +164,8 @@
     },
     "sourceLabel": "Source",
     "cardSlogan": "Prayer Times & Quran Tracker",
-    "cardFooter": "Free on Google Play"
+    "cardFooter": "Free on Google Play",
+    "cardFooterIos": "Free on the App Store"
   },
   "splash": {
     "subtitle": "Prayer times, khatm and dua together"

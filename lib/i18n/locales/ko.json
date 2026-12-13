@@ -71,7 +71,10 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "신고",
+    "hide": "숨기기",
+    "reportTitle": "이 카트므를 신고할까요?"
   },
   "settings": {
     "title": "설정",
@@ -104,7 +107,8 @@
       "medina": "메디나 아잔",
       "egypt": "이집트 아잔"
     },
-    "fasting": "월·목 단식"
+    "fasting": "월·목 단식",
+    "privacy": "개인정보 처리방침"
   },
   "common": {
     "cancel": "취소",
@@ -156,7 +160,8 @@
     },
     "sourceLabel": "출처",
     "cardSlogan": "기도 시간 및 꾸란 완독",
-    "cardFooter": "Google Play에서 무료"
+    "cardFooter": "Google Play에서 무료",
+    "cardFooterIos": "App Store에서 무료"
   },
   "splash": {
     "subtitle": "기도 시간, 쿠란 완독, 두아를 한곳에서"

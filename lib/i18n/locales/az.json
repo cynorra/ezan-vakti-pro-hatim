@@ -71,7 +71,10 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Şikayət et",
+    "hide": "Gizlət",
+    "reportTitle": "Bu xətmdən şikayət edilsin?"
   },
   "settings": {
     "title": "Parametrlər",
@@ -104,7 +107,8 @@
       "medina": "Mədinə azanı",
       "egypt": "Misir azanı"
     },
-    "fasting": "Bazar ertəsi və cümə axşamı orucu"
+    "fasting": "Bazar ertəsi və cümə axşamı orucu",
+    "privacy": "Məxfilik siyasəti"
   },
   "qibla": {
     "title": "QİBLƏ KOMPASı",
@@ -156,7 +160,8 @@
     },
     "sourceLabel": "Mənbə",
     "cardSlogan": "Namaz vaxtları və xətm izləmə",
-    "cardFooter": "Google Play-də pulsuz"
+    "cardFooter": "Google Play-də pulsuz",
+    "cardFooterIos": "App Store-da pulsuz"
   },
   "splash": {
     "subtitle": "Namaz vaxtları, xətm və dualar bir arada"

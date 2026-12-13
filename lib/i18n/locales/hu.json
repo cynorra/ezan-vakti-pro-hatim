@@ -71,7 +71,10 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Jelentés",
+    "hide": "Elrejtés",
+    "reportTitle": "Jelented ezt a hatmot?"
   },
   "settings": {
     "title": "Beállítások",
@@ -104,7 +107,8 @@
       "medina": "Medinai Adhan",
       "egypt": "Egyiptomi Adhan"
     },
-    "fasting": "Hétfői és csütörtöki böjt"
+    "fasting": "Hétfői és csütörtöki böjt",
+    "privacy": "Adatvédelmi irányelvek"
   },
   "qibla": {
     "title": "KIBLA IRÁNYTŰ",
@@ -156,7 +160,8 @@
     },
     "sourceLabel": "Forrás",
     "cardSlogan": "Imaidők és Korán-olvasás",
-    "cardFooter": "Ingyenes a Google Playen"
+    "cardFooter": "Ingyenes a Google Playen",
+    "cardFooterIos": "Ingyenes az App Store-ban"
   },
   "splash": {
     "subtitle": "Imaidők, hatim és fohászok egy helyen"

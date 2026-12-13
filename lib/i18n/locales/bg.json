@@ -71,7 +71,10 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Подай сигнал",
+    "hide": "Скрий",
+    "reportTitle": "Да се подаде ли сигнал за този хатим?"
   },
   "settings": {
     "title": "Настройки",
@@ -104,7 +107,8 @@
       "medina": "Медина азан",
       "egypt": "Египетски азан"
     },
-    "fasting": "Пост в понеделник и четвъртък"
+    "fasting": "Пост в понеделник и четвъртък",
+    "privacy": "Политика за поверителност"
   },
   "qibla": {
     "title": "КИБЛА КОМПАС",
@@ -156,7 +160,8 @@
     },
     "sourceLabel": "Източник",
     "cardSlogan": "Времена за молитва и Коран",
-    "cardFooter": "Безплатно в Google Play"
+    "cardFooter": "Безплатно в Google Play",
+    "cardFooterIos": "Безплатно в App Store"
   },
   "splash": {
     "subtitle": "Времена за намаз, хатим и дуа на едно място"

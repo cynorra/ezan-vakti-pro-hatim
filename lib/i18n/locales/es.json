@@ -71,7 +71,10 @@
     "eidShareBtn": "Compartir saludo de Eid",
     "kandilCardTitle": "Noche Bendita",
     "kandilCardDesc": "Que tus súplicas sean escuchadas en esta noche sagrada.",
-    "kandilShareBtn": "Compartir bendiciones"
+    "kandilShareBtn": "Compartir bendiciones",
+    "report": "Denunciar",
+    "hide": "Ocultar",
+    "reportTitle": "¿Denunciar este jatm?"
   },
   "settings": {
     "title": "Ajustes",
@@ -104,7 +107,8 @@
       "medina": "Adhan de Medina",
       "egypt": "Adhan egipcio"
     },
-    "fasting": "Ayuno de lunes y jueves"
+    "fasting": "Ayuno de lunes y jueves",
+    "privacy": "Política de privacidad"
   },
   "common": {
     "cancel": "Cancelar",
@@ -156,7 +160,8 @@
     },
     "sourceLabel": "Fuente",
     "cardSlogan": "Horarios de oración y Corán",
-    "cardFooter": "Gratis en Google Play"
+    "cardFooter": "Gratis en Google Play",
+    "cardFooterIos": "Gratis en el App Store"
   },
   "splash": {
     "subtitle": "Horarios de oración, khatm y dua en un solo lugar"

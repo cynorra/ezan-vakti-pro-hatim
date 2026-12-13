@@ -71,7 +71,10 @@
     "eidShareBtn": "Festgrüße teilen",
     "kandilCardTitle": "Gesegnete Nacht",
     "kandilCardDesc": "Mögen deine Gebete in dieser gesegneten Nacht erhört werden.",
-    "kandilShareBtn": "Segenswünsche teilen"
+    "kandilShareBtn": "Segenswünsche teilen",
+    "report": "Melden",
+    "hide": "Ausblenden",
+    "reportTitle": "Diesen Hatim melden?"
   },
   "settings": {
     "title": "Einstellungen",
@@ -104,7 +107,8 @@
       "medina": "Medina-Adhan",
       "egypt": "Ägyptischer Adhan"
     },
-    "fasting": "Fasten montags und donnerstags"
+    "fasting": "Fasten montags und donnerstags",
+    "privacy": "Datenschutzerklärung"
   },
   "common": {
     "cancel": "Abbrechen",
@@ -156,7 +160,8 @@
     },
     "sourceLabel": "Quelle",
     "cardSlogan": "Gebetszeiten & Koran-Tracker",
-    "cardFooter": "Kostenlos bei Google Play"
+    "cardFooter": "Kostenlos bei Google Play",
+    "cardFooterIos": "Kostenlos im App Store"
   },
   "splash": {
     "subtitle": "Gebetszeiten, Khatm und Dua an einem Ort"

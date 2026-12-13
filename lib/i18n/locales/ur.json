@@ -71,7 +71,10 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "رپورٹ کریں",
+    "hide": "چھپائیں",
+    "reportTitle": "اس ختم کی رپورٹ کریں؟"
   },
   "settings": {
     "title": "ترتیبات",
@@ -104,7 +107,8 @@
       "medina": "مدینہ اذان",
       "egypt": "مصری اذان"
     },
-    "fasting": "پیر اور جمعرات کا روزہ"
+    "fasting": "پیر اور جمعرات کا روزہ",
+    "privacy": "رازداری کی پالیسی"
   },
   "common": {
     "cancel": "منسوخ کریں",
@@ -156,7 +160,8 @@
     },
     "sourceLabel": "ماخذ",
     "cardSlogan": "نماز کے اوقات اور ختمِ قرآن",
-    "cardFooter": "Google Play سے مفت ڈاؤن لوڈ کریں"
+    "cardFooter": "Google Play سے مفت ڈاؤن لوڈ کریں",
+    "cardFooterIos": "App Store پر مفت"
   },
   "splash": {
     "subtitle": "اوقاتِ نماز، ختم اور دعائیں ایک ساتھ"

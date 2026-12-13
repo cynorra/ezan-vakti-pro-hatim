@@ -6,7 +6,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Colors, Spacing, FontSize, BorderRadius, Shadows } from '@/constants/theme';
 import Constants from 'expo-constants';
-import { PLAY_STORE_URL } from '@/lib/share';
+import { STORE_URL } from '@/lib/share';
 import { openPlayStoreReview } from '@/lib/reviewPrompt';
 import { CALCULATION_METHODS, CALCULATION_METHOD_IDS, CalculationMethodId } from '@/lib/prayer-times';
 import { playTestEzanSound, FASTING_REMINDER_KEY } from '@/lib/notifications';
@@ -18,6 +18,7 @@ import {
 } from '@/lib/location-settings';
 
 const FEEDBACK_EMAIL = 'eren.gp54@gmail.com';
+const PRIVACY_URL = 'https://cynorra.github.io/ezanvakti/privacy.html';
 
 const LANGUAGES = [
   { code: 'tr', name: 'Türkçe', flag: '🇹🇷' },
@@ -145,7 +146,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
 
   const handleShareApp = async () => {
     try {
-      await Share.share({ message: t('settings.shareAppMessage', { playStore: PLAY_STORE_URL }) });
+      await Share.share({ message: t('settings.shareAppMessage', { playStore: STORE_URL }) });
     } catch (e) {
       console.error(e);
     }
@@ -316,33 +317,38 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                 <SettingRow icon="share-social-outline" label={t('settings.shareApp')} onPress={handleShareApp} />
                 <SettingRow icon="star-outline" label={t('settings.rateApp')} onPress={handleRateApp} />
                 <SettingRow icon="mail-outline" label={t('settings.feedback')} onPress={handleFeedback} />
+                <SettingRow icon="shield-checkmark-outline" label={t('settings.privacy')} onPress={() => Linking.openURL(PRIVACY_URL).catch(() => {})} />
                 <SettingRow icon="information-circle-outline" label={t('settings.about')} value={`v${Constants.expoConfig?.version ?? ''}`} />
               </View>
 
-              <Text style={[styles.sectionTitle, { color: colors.textSecondary }]}>{t('settings.widgetPreview')}</Text>
-              <View style={[styles.widgetPreview, { backgroundColor: colors.card, borderColor: colors.border }, Shadows.medium]}>
-                <LinearGradient
-                  colors={[colors.primary, colors.secondary]}
-                  style={styles.widgetGradient}
-                  start={{ x: 0, y: 0 }}
-                  end={{ x: 1, y: 0 }}
-                >
-                  <View style={styles.widgetTop}>
-                    <Text style={styles.widgetCity}>İstanbul</Text>
-                    <Text style={styles.widgetDate}>21 {t('hijriMonths.9')}</Text>
+              {Platform.OS === 'android' && (
+                <>
+                  <Text style={[styles.sectionTitle, { color: colors.textSecondary }]}>{t('settings.widgetPreview')}</Text>
+                  <View style={[styles.widgetPreview, { backgroundColor: colors.card, borderColor: colors.border }, Shadows.medium]}>
+                    <LinearGradient
+                      colors={[colors.primary, colors.secondary]}
+                      style={styles.widgetGradient}
+                      start={{ x: 0, y: 0 }}
+                      end={{ x: 1, y: 0 }}
+                    >
+                      <View style={styles.widgetTop}>
+                        <Text style={styles.widgetCity}>İstanbul</Text>
+                        <Text style={styles.widgetDate}>21 {t('hijriMonths.9')}</Text>
+                      </View>
+                      <View style={styles.widgetBottom}>
+                        <View>
+                          <Text style={styles.widgetLabel}>{t('settings.widgetNext')}</Text>
+                          <Text style={styles.widgetPrayer}>{t('prayerTimes.ogle')}</Text>
+                        </View>
+                        <Text style={styles.widgetTime}>13:12</Text>
+                      </View>
+                    </LinearGradient>
+                    <Text style={[styles.widgetHint, { color: colors.textMuted }]}>
+                      {t('settings.widgetHint')}
+                    </Text>
                   </View>
-                  <View style={styles.widgetBottom}>
-                    <View>
-                      <Text style={styles.widgetLabel}>{t('settings.widgetNext')}</Text>
-                      <Text style={styles.widgetPrayer}>{t('prayerTimes.ogle')}</Text>
-                    </View>
-                    <Text style={styles.widgetTime}>13:12</Text>
-                  </View>
-                </LinearGradient>
-                <Text style={[styles.widgetHint, { color: colors.textMuted }]}>
-                  {t('settings.widgetHint')}
-                </Text>
-              </View>
+                </>
+              )}
 
               <View style={styles.footer}>
                 <Text style={[styles.footerText, { color: colors.textMuted }]}>

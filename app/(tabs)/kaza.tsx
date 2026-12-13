@@ -18,7 +18,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { SEOHead } from '@/components/SEOHead';
 import { useTranslation } from 'react-i18next';
 import { logEvent } from '@/lib/analytics';
-import { PLAY_STORE_URL } from '@/lib/share';
+import { STORE_URL } from '@/lib/share';
 import { InlineBanner } from '@/components/InlineBanner';
 import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
 
@@ -77,7 +77,7 @@ export default function KazaScreen() {
     logEvent('kaza_debt_cleared');
     try {
       await Share.share({
-        message: t('kaza.completionShareMessage', { playStore: PLAY_STORE_URL }),
+        message: t('kaza.completionShareMessage', { playStore: STORE_URL }),
       });
     } catch (error) {
       console.log('Kaza completion share error:', error);
@@ -89,8 +89,8 @@ export default function KazaScreen() {
     logEvent('kaza_shared', { totalDebt: total });
     try {
       const message = total === 0
-        ? t('kaza.completionShareMessage', { playStore: PLAY_STORE_URL })
-        : `🕌 Kaza namazlarımı Ezan Vakti + Hatim ile takip ediyorum (${total} vakit kaza borcum kaldı).\n\nSen de kaza namazlarını kolayca takip etmek için hemen indir:\n${PLAY_STORE_URL}`;
+        ? t('kaza.completionShareMessage', { playStore: STORE_URL })
+        : `🕌 Kaza namazlarımı Ezan Vakti + Hatim ile takip ediyorum (${total} vakit kaza borcum kaldı).\n\nSen de kaza namazlarını kolayca takip etmek için hemen indir:\n${STORE_URL}`;
       await Share.share({ message });
     } catch (error) {
       console.log('Kaza share error:', error);

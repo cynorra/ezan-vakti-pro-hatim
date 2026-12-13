@@ -88,7 +88,10 @@
     "eidShareBtn": "مشاركة تهنئة العيد",
     "kandilCardTitle": "ليلة مباركة",
     "kandilCardDesc": "نسأل الله في هذه الليلة المباركة أن يستجيب دعاءكم ويغفر ذنوبكم.",
-    "kandilShareBtn": "مشاركة التهنئة"
+    "kandilShareBtn": "مشاركة التهنئة",
+    "report": "إبلاغ",
+    "hide": "إخفاء",
+    "reportTitle": "الإبلاغ عن هذه الختمة؟"
   },
   "settings": {
     "title": "الإعدادات",
@@ -121,7 +124,8 @@
       "medina": "أذان المدينة",
       "egypt": "الأذان المصري"
     },
-    "fasting": "صيام الاثنين والخميس"
+    "fasting": "صيام الاثنين والخميس",
+    "privacy": "سياسة الخصوصية"
   },
   "qibla": {
     "title": "بوصلة القبلة",
@@ -156,7 +160,8 @@
     },
     "sourceLabel": "المصدر",
     "cardSlogan": "مواقيت الصلاة ومتابعة الختمة",
-    "cardFooter": "حمّله مجاناً من Google Play"
+    "cardFooter": "حمّله مجاناً من Google Play",
+    "cardFooterIos": "مجانًا على App Store"
   },
   "splash": {
     "subtitle": "أوقات الصلاة والختمات والأدعية في مكان واحد"

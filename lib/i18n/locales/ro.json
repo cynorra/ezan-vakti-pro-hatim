@@ -71,7 +71,10 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Raportează",
+    "hide": "Ascunde",
+    "reportTitle": "Raportezi acest hatm?"
   },
   "settings": {
     "title": "Setări",
@@ -104,7 +107,8 @@
       "medina": "Adhan din Medina",
       "egypt": "Adhan egiptean"
     },
-    "fasting": "Post lunea și joia"
+    "fasting": "Post lunea și joia",
+    "privacy": "Politica de confidențialitate"
   },
   "qibla": {
     "title": "BUSOLA QIBLA",
@@ -156,7 +160,8 @@
     },
     "sourceLabel": "Sursa",
     "cardSlogan": "Orele de rugăciune și Coranul",
-    "cardFooter": "Gratuit pe Google Play"
+    "cardFooter": "Gratuit pe Google Play",
+    "cardFooterIos": "Gratuit în App Store"
   },
   "splash": {
     "subtitle": "Orele de rugăciune, khatm și dua într-un singur loc"

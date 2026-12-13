@@ -1,7 +1,8 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as StoreReview from 'expo-store-review';
-import { AppState, Linking } from 'react-native';
+import { AppState, Linking, Platform } from 'react-native';
 import { logEvent } from '@/lib/analytics';
+import { APP_STORE_ID } from '@/lib/share';
 
 const STORAGE_KEY = 'app_review_prompt_state_v1';
 const PACKAGE_ID = 'com.cynnora.ezanvakti';
@@ -117,6 +118,10 @@ export async function openPlayStoreReview(): Promise<void> {
   state.lastPromptAt = Date.now();
   await saveState(state);
 
+  if (Platform.OS === 'ios') {
+    Linking.openURL(`https://apps.apple.com/app/id${APP_STORE_ID}?action=write-review`).catch(() => {});
+    return;
+  }
   Linking.openURL(`market://details?id=${PACKAGE_ID}`).catch(() => {
     Linking.openURL(PLAY_STORE_WEB_URL).catch(() => {});
   });

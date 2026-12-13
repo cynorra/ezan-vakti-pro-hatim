@@ -71,7 +71,10 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "रिपोर्ट करें",
+    "hide": "छिपाएँ",
+    "reportTitle": "इस ख़त्म की रिपोर्ट करें?"
   },
   "settings": {
     "title": "सेटिंग्स",
@@ -104,7 +107,8 @@
       "medina": "मदीना अज़ान",
       "egypt": "मिस्र अज़ान"
     },
-    "fasting": "सोमवार-गुरुवार का रोज़ा"
+    "fasting": "सोमवार-गुरुवार का रोज़ा",
+    "privacy": "गोपनीयता नीति"
   },
   "common": {
     "cancel": "रद्द करें",
@@ -156,7 +160,8 @@
     },
     "sourceLabel": "स्रोत",
     "cardSlogan": "नमाज़ का समय और ख़त्म ट्रैकर",
-    "cardFooter": "Google Play पर मुफ़्त"
+    "cardFooter": "Google Play पर मुफ़्त",
+    "cardFooterIos": "App Store पर मुफ़्त"
   },
   "splash": {
     "subtitle": "नमाज़ के औक़ात, ख़त्म और दुआ एक साथ"

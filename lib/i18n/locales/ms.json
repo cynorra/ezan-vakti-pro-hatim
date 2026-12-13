@@ -71,7 +71,10 @@
     "eidShareBtn": "Kongsi Ucapan Raya",
     "kandilCardTitle": "Malam yang Diberkati",
     "kandilCardDesc": "Semoga amalan dan doa kita diperkenankan pada malam yang mulia ini.",
-    "kandilShareBtn": "Kongsi Kebaikan"
+    "kandilShareBtn": "Kongsi Kebaikan",
+    "report": "Lapor",
+    "hide": "Sembunyikan",
+    "reportTitle": "Laporkan khatam ini?"
   },
   "settings": {
     "title": "Tetapan",
@@ -104,7 +107,8 @@
       "medina": "Azan Madinah",
       "egypt": "Azan Mesir"
     },
-    "fasting": "Puasa Isnin dan Khamis"
+    "fasting": "Puasa Isnin dan Khamis",
+    "privacy": "Dasar privasi"
   },
   "qibla": {
     "title": "KOMPAS KIBLAT",
@@ -156,7 +160,8 @@
     },
     "sourceLabel": "Sumber",
     "cardSlogan": "Waktu Solat & Khatam Quran",
-    "cardFooter": "Percuma di Google Play"
+    "cardFooter": "Percuma di Google Play",
+    "cardFooterIos": "Percuma di App Store"
   },
   "splash": {
     "subtitle": "Waktu solat, khatam dan doa di satu tempat"

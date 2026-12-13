@@ -66,7 +66,7 @@ export const ShareableDuaCard = forwardRef<View, ShareableDuaCardProps>(({ dua, 
       <View style={styles.footerContainer}>
         <View style={styles.storeBadge}>
           <Ionicons name="logo-google-playstore" size={16} color="#D4AF37" />
-          <Text style={styles.footerText}>{t('dua.cardFooter')}</Text>
+          <Text style={styles.footerText}>{t(Platform.OS === 'ios' ? 'dua.cardFooterIos' : 'dua.cardFooter')}</Text>
         </View>
         <Text style={styles.footerAppId}>Ezan Vakti + Hatim</Text>
       </View>

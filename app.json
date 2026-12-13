@@ -15,11 +15,15 @@
       "**/*"
     ],
     "ios": {
-      "supportsTablet": true,
+      "supportsTablet": false,
       "bundleIdentifier": "com.cynnora.ezanvakti",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "config": {
+        "usesNonExemptEncryption": false
+      },
       "infoPlist": {
-        "NSLocationWhenInUseUsageDescription": "Kible yonunu ve namaz vakitlerini hesaplamak icin konumunuz gerekli.",
-        "NSMotionUsageDescription": "Kible pusulasi icin hareket sensoru gerekli."
+        "NSLocationWhenInUseUsageDescription": "Namaz vakitlerini hesaplamak ve kıble yönünü göstermek için konumunuz kullanılır.",
+        "NSMotionUsageDescription": "Kıble pusulası için hareket sensörü kullanılır."
       }
     },
     "android": {
@@ -46,7 +50,14 @@
     },
     "plugins": [
       "expo-router",
-      "expo-location",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Namaz vakitlerini hesaplamak ve kıble yönünü göstermek için konumunuz kullanılır.",
+          "locationAlwaysPermission": false,
+          "locationAlwaysAndWhenInUsePermission": false
+        }
+      ],
       "expo-sensors",
       [
         "expo-notifications",
@@ -71,7 +82,21 @@
         }
       ],
       "expo-secure-store",
-      "expo-sharing"
+      "expo-sharing",
+      "expo-background-task",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static",
+            "forceStaticLinking": [
+              "RNFBApp",
+              "RNFBAnalytics",
+              "RNFBCrashlytics"
+            ]
+          }
+        }
+      ]
     ],
     "jsEngine": "hermes",
     "scheme": "ezanvaktihatim"

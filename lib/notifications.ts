@@ -225,6 +225,17 @@ function buildNotificationInput(request: Notifications.NotificationRequestInput)
     }
   }
 
+  if (Platform.OS === 'ios') {
+    // No channels on iOS: the sound travels with each notification, and mp3 is not supported
+    // (CI converts the recordings to .caf).
+    const sound = (content as any).sound;
+    if ((content as any).channelId === EZAN_CHANNELS[SILENT_SOUND].id) {
+      content.sound = false;
+    } else if (typeof sound === 'string') {
+      content.sound = sound.replace('.mp3', '.caf');
+    }
+  }
+
   // Ensure data payload is purely flat string key-values to prevent JSON serialization crash
   if (content.data && typeof content.data === 'object') {
     const safeData: Record<string, string> = {};

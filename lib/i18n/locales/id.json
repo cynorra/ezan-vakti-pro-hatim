@@ -71,7 +71,10 @@
     "eidShareBtn": "Bagikan Ucapan Hari Raya",
     "kandilCardTitle": "Malam Berkah",
     "kandilCardDesc": "Semoga doa dan ibadah kita diterima di malam yang mulia ini.",
-    "kandilShareBtn": "Bagikan Berkah"
+    "kandilShareBtn": "Bagikan Berkah",
+    "report": "Laporkan",
+    "hide": "Sembunyikan",
+    "reportTitle": "Laporkan khataman ini?"
   },
   "settings": {
     "title": "Pengaturan",
@@ -104,7 +107,8 @@
       "medina": "Adzan Madinah",
       "egypt": "Adzan Mesir"
     },
-    "fasting": "Puasa Senin-Kamis"
+    "fasting": "Puasa Senin-Kamis",
+    "privacy": "Kebijakan privasi"
   },
   "common": {
     "cancel": "Batal",
@@ -156,7 +160,8 @@
     },
     "sourceLabel": "Sumber",
     "cardSlogan": "Jadwal Sholat & Khatam Quran",
-    "cardFooter": "Gratis di Google Play"
+    "cardFooter": "Gratis di Google Play",
+    "cardFooterIos": "Gratis di App Store"
   },
   "splash": {
     "subtitle": "Jadwal shalat, khataman, dan doa dalam satu aplikasi"
