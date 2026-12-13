@@ -1,4 +1,5 @@
 import { Platform } from 'react-native';
+import { SCREENSHOT_MODE } from './screenshot';
 import mobileAds, {
   AdsConsent,
   MaxAdContentRating,
@@ -66,6 +67,7 @@ const notifyAdsReady = () => {
 };
 
 export const initializeAds = async (): Promise<boolean> => {
+  if (SCREENSHOT_MODE) return false;
   if (adsInitialized) return true;
   if (initPromise) return initPromise;
 

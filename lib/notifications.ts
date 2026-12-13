@@ -5,6 +5,7 @@ import { getDailyDua, localizeDua } from './data/duas';
 import { getDailyHealingVerse, localizeVerse } from './data/quran-verses';
 import { getCurrentStreak } from './streak';
 import i18n from './i18n';
+import { SCREENSHOT_MODE } from './screenshot';
 import type { PrayerTimes } from './prayer-times';
 import { localWeekStartKey } from './date-keys';
 import { religiousDays, TURKEY_ONLY_DAYS, ReligiousDay } from './data/religious-days';
@@ -183,6 +184,7 @@ export async function playTestEzanSound(soundName?: string) {
 }
 
 export async function requestNotificationPermissions() {
+  if (SCREENSHOT_MODE) return false;
   const { status: existingStatus } = await Notifications.getPermissionsAsync();
   let finalStatus = existingStatus;
   if (existingStatus !== 'granted') {
@@ -504,12 +506,15 @@ export async function scheduleReligiousDayReminders() {
 
   const turkish = i18n.language.startsWith('tr');
   const now = Date.now();
+  let left = Platform.OS === 'ios' ? 4 : Infinity;
   for (const day of religiousDays) {
+    if (left <= 0) break;
     if (!turkish && TURKEY_ONLY_DAYS.has(day.key)) continue;
     if (day.type === 'eid' && day.day !== 1) continue;
     const [year, month, dayOfMonth] = day.date.split('-').map(Number);
     const at = new Date(year, month - 1, dayOfMonth, religiousHour(day), 0);
     if (at.getTime() <= now) continue;
+    left--;
 
     const bodyKey = day.type === 'kandil' ? 'religiousKandil' : day.type === 'eid' ? 'religiousEid' : 'religiousOther';
     await safeSchedule({

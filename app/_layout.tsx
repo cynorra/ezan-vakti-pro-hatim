@@ -6,6 +6,7 @@ import * as Notifications from 'expo-notifications';
 import { AnimatedSplash } from '@/components/AnimatedSplash';
 import { recordLaunchAndShouldPrompt, requestInAppReview } from '@/lib/reviewPrompt';
 import '@/lib/i18n';
+import { SCREENSHOT_MODE } from '@/lib/screenshot';
 
 // Sistem yazı boyutu büyütülse dahi premium tasarımımızın kaymasını ve bozulmasını engeller
 if ((Text as any).defaultProps == null) {
@@ -26,9 +27,17 @@ export default function RootLayout() {
     return () => clearTimeout(t);
   }, [showSplash]);
 
+  // Screenshot builds walk through the screens on a fixed timetable.
+  useEffect(() => {
+    if (!SCREENSHOT_MODE) return;
+    const routes = ['/(tabs)/hatim', '/(tabs)/dua', '/(tabs)/tesbih', '/(tabs)/kible', '/quran'] as const;
+    const timers = routes.map((route, i) => setTimeout(() => router.navigate(route), (i + 1) * 15000));
+    return () => timers.forEach(clearTimeout);
+  }, [router]);
+
   // Ask for a Play rating a few seconds after the splash, from the 2nd launch on.
   useEffect(() => {
-    if (showSplash) return;
+    if (showSplash || SCREENSHOT_MODE) return;
     let cancelled = false;
     let timer: ReturnType<typeof setTimeout> | null = null;
     recordLaunchAndShouldPrompt().then((shouldAsk) => {
