@@ -54,6 +54,8 @@ jobs:
       - name: Generate Xcode project
         run: |
           npx expo prebuild --platform ios --clean --no-install
+          # Only local notifications: drop the push entitlement expo-notifications adds.
+          for f in ios/*/*.entitlements; do /usr/libexec/PlistBuddy -c "Delete :aps-environment" "$f" || true; done
           cd ios && pod install
 
       - name: Import signing certificate and profile
