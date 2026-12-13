@@ -31,7 +31,7 @@ export default function RootLayout() {
   useEffect(() => {
     if (!SCREENSHOT_MODE) return;
     const routes = ['/(tabs)/hatim', '/(tabs)/dua', '/(tabs)/tesbih', '/(tabs)/kible', '/quran'] as const;
-    const timers = routes.map((route, i) => setTimeout(() => router.navigate(route), (i + 1) * 15000));
+    const timers = routes.map((route, i) => setTimeout(() => router.navigate(route), (i + 1) * 20000));
     return () => timers.forEach(clearTimeout);
   }, [router]);
 

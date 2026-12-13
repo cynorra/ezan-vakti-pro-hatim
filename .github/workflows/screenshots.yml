@@ -54,10 +54,11 @@ jobs:
             sleep 45
             xcrun simctl terminate "$UDID" com.cynnora.ezanvakti
             xcrun simctl launch "$UDID" com.cynnora.ezanvakti -AppleLanguages "($code)" -AppleLocale ${lang#*:}
-            sleep 12
+            # Absolute timetable: the screenshot command itself takes a while.
+            start=$(date +%s)
             for i in 0 1 2 3 4 5; do
+              wait=$(( start + 13 + i * 20 - $(date +%s) )); [ $wait -gt 0 ] && sleep $wait
               xcrun simctl io "$UDID" screenshot "shots/$code/${names[$i]}.png"
-              sleep 15
             done
           done
       - uses: actions/upload-artifact@v4
