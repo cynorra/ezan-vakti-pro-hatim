@@ -87,6 +87,8 @@
     "shareProgressBtn": "অগ্রগতি শেয়ার করুন"
   },
   "settings": {
+    "notificationSound": "নোটিফিকেশনের শব্দ",
+    "testNotification": "নোটিফিকেশন পরীক্ষা করুন",
     "title": "সেটিংস",
     "notifications": "বিজ্ঞপ্তি",
     "language": "ভাষা",
@@ -179,6 +181,10 @@
     "subtitle": "নামাজের সময়সূচি, খতম এবং দু'আ এক সাথে"
   },
   "notifications": {
+    "testTitle": "পরীক্ষামূলক নোটিফিকেশন",
+    "testBody": "নামাজের সময়ের নোটিফিকেশন এভাবেই আসবে।",
+    "refreshTitle": "নামাজের নোটিফিকেশন চালু রাখুন",
+    "refreshBody": "নামাজের সময়ের নোটিফিকেশন পেতে থাকতে অ্যাপটি খুলুন।",
     "dailyDuaTitle": "🤲 আজকের দু'আ",
     "dailyDuaBody": "{{title}} — পড়তে ট্যাপ করুন",
     "eveningTitle": "Ezan Vakti + Hatim",

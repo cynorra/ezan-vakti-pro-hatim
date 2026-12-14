@@ -39,14 +39,15 @@ jobs:
       - name: Convert notification sounds to CAF (iOS cannot play mp3 notification sounds)
         run: |
           set -e
-          for f in assets/sounds/*.mp3; do
+          # Adhan recordings stay out of the iOS app (no documented licence).
+          for f in assets/sounds/prayer_reminder.mp3; do
             afconvert -f caff -d ima4 -c 1 "$f" "${f%.mp3}.caf"
           done
           node -e '
             const fs = require("fs");
             const cfg = JSON.parse(fs.readFileSync("app.json"));
             const n = cfg.expo.plugins.find((p) => p[0] === "expo-notifications")[1];
-            n.sounds = n.sounds.map((s) => s.replace(".mp3", ".caf"));
+            n.sounds = n.sounds.filter((s) => !s.includes("ezan_")).map((s) => s.replace(".mp3", ".caf"));
             cfg.expo.ios.buildNumber = process.env.GITHUB_RUN_NUMBER;
             fs.writeFileSync("app.json", JSON.stringify(cfg, null, 2));
           '

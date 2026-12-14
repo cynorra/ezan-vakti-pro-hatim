@@ -9,7 +9,7 @@ import Constants from 'expo-constants';
 import { STORE_URL } from '@/lib/share';
 import { openPlayStoreReview } from '@/lib/reviewPrompt';
 import { CALCULATION_METHODS, CALCULATION_METHOD_IDS, CalculationMethodId } from '@/lib/prayer-times';
-import { playTestEzanSound, FASTING_REMINDER_KEY } from '@/lib/notifications';
+import { playTestEzanSound, FASTING_REMINDER_KEY, SOUND_OPTIONS } from '@/lib/notifications';
 import {
   getLocationPermissionState,
   openAppSettings,
@@ -111,7 +111,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
       const sound = await AsyncStorage.getItem('ezan_sound');
       const reminder = await AsyncStorage.getItem('reminder_time');
       const prayers = await AsyncStorage.getItem('prayer_notifications');
-      if (sound) setEzanSound(sound);
+      if (sound && SOUND_OPTIONS.includes(sound)) setEzanSound(sound);
       setFasting((await AsyncStorage.getItem(FASTING_REMINDER_KEY)) === '1');
       if (reminder) setReminderTime(reminder);
       if (prayers) setPrayerNotifications(JSON.parse(prayers));
@@ -260,13 +260,12 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                 />
                 <SettingRow
                   icon="volume-high-outline"
-                  label={t('settings.sound')}
+                  label={t(Platform.OS === 'ios' ? 'settings.notificationSound' : 'settings.sound')}
                   value={t(SOUND_LABEL_KEYS[ezanSound] ?? 'settings.sounds.soft')}
                   onPress={() => {
-                    const sounds = ['Hafif Bildirim', 'Sessiz', 'İstanbul Ezanı', 'Mekke Ezanı', 'Medine Ezanı', 'Mısır Ezanı'];
-                    const nextIndex = (sounds.indexOf(ezanSound) + 1) % sounds.length;
-                    setEzanSound(sounds[nextIndex]);
-                    saveSetting('ezan_sound', sounds[nextIndex]);
+                    const nextIndex = (SOUND_OPTIONS.indexOf(ezanSound) + 1) % SOUND_OPTIONS.length;
+                    setEzanSound(SOUND_OPTIONS[nextIndex]);
+                    saveSetting('ezan_sound', SOUND_OPTIONS[nextIndex]);
                   }}
                 />
                 <TouchableOpacity
@@ -276,7 +275,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                 >
                   <Ionicons name="volume-medium" size={16} color={colors.primary} />
                   <Text style={[styles.testSoundBtnText, { color: colors.primary }]}>
-                    {t('settings.testSound', { defaultValue: 'Seçili Ezan Sesini Test Et (Çal)' })}
+                    {t(Platform.OS === 'ios' ? 'settings.testNotification' : 'settings.testSound')}
                   </Text>
                 </TouchableOpacity>
                 <SettingRow

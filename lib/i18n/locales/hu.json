@@ -87,6 +87,8 @@
     "shareProgressBtn": "Haladás megosztása"
   },
   "settings": {
+    "notificationSound": "Értesítési hang",
+    "testNotification": "Értesítés kipróbálása",
     "title": "Beállítások",
     "notifications": "Értesítések",
     "language": "Nyelv",
@@ -179,6 +181,10 @@
     "subtitle": "Imaidők, hatim és fohászok egy helyen"
   },
   "notifications": {
+    "testTitle": "Próbaértesítés",
+    "testBody": "Így érkeznek majd az imaidő-értesítések.",
+    "refreshTitle": "Maradjanak meg az imaértesítések",
+    "refreshBody": "Nyisd meg az alkalmazást, hogy továbbra is kapj imaidő-értesítéseket.",
     "dailyDuaTitle": "🤲 A nap duája",
     "dailyDuaBody": "{{title}} — koppintson az olvasáshoz",
     "eveningTitle": "Ezan Vakti + Hatim",

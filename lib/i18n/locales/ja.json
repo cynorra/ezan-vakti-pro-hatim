@@ -87,6 +87,8 @@
     "shareProgressBtn": "進み具合を共有"
   },
   "settings": {
+    "notificationSound": "通知音",
+    "testNotification": "通知をテスト",
     "title": "設定",
     "notifications": "通知",
     "language": "言語",
@@ -179,6 +181,10 @@
     "subtitle": "礼拝時間、ハトム、ドゥアーをこれひとつで"
   },
   "notifications": {
+    "testTitle": "テスト通知",
+    "testBody": "礼拝時刻の通知はこのように届きます。",
+    "refreshTitle": "礼拝通知を継続するには",
+    "refreshBody": "礼拝時刻の通知を受け取り続けるには、アプリを開いてください。",
     "dailyDuaTitle": "🤲 今日のドゥアー",
     "dailyDuaBody": "{{title}} — タップして読む",
     "eveningTitle": "Ezan Vakti + Hatim",

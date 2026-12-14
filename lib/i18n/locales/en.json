@@ -104,6 +104,8 @@
     "shareProgressBtn": "Share progress"
   },
   "settings": {
+    "notificationSound": "Notification sound",
+    "testNotification": "Test the notification",
     "title": "Settings",
     "notifications": "Notifications",
     "language": "Language",
@@ -183,6 +185,10 @@
     "subtitle": "Prayer times, khatm and dua together"
   },
   "notifications": {
+    "testTitle": "Test notification",
+    "testBody": "Prayer time notifications will arrive like this.",
+    "refreshTitle": "Keep your prayer alerts",
+    "refreshBody": "Open the app to keep receiving prayer time notifications.",
     "dailyDuaTitle": "🤲 Dua of the Day",
     "dailyDuaBody": "{{title}} — tap to read",
     "fridayTitle": "🕌 Blessed Friday",

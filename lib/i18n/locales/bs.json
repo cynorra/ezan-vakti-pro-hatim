@@ -87,6 +87,8 @@
     "shareProgressBtn": "Podijeli napredak"
   },
   "settings": {
+    "notificationSound": "Zvuk obavijesti",
+    "testNotification": "Isprobaj obavijest",
     "title": "Postavke",
     "notifications": "Obavještenja",
     "language": "Jezik",
@@ -179,6 +181,10 @@
     "subtitle": "Vaktija, hatma i dove na jednom mjestu"
   },
   "notifications": {
+    "testTitle": "Probna obavijest",
+    "testBody": "Ovako će stizati obavijesti o namaskim vremenima.",
+    "refreshTitle": "Neka obavijesti nastave stizati",
+    "refreshBody": "Otvorite aplikaciju kako bi obavijesti o namazu nastavile stizati.",
     "dailyDuaTitle": "🤲 Dova dana",
     "dailyDuaBody": "{{title}} — dodirnite za čitanje",
     "eveningTitle": "Ezan Vakti + Hatim",

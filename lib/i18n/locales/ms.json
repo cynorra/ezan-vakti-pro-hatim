@@ -87,6 +87,8 @@
     "shareProgressBtn": "Kongsi kemajuan"
   },
   "settings": {
+    "notificationSound": "Bunyi pemberitahuan",
+    "testNotification": "Uji pemberitahuan",
     "title": "Tetapan",
     "notifications": "Pemberitahuan",
     "language": "Bahasa",
@@ -179,6 +181,10 @@
     "subtitle": "Waktu solat, khatam dan doa di satu tempat"
   },
   "notifications": {
+    "testTitle": "Pemberitahuan percubaan",
+    "testBody": "Pemberitahuan waktu solat akan tiba seperti ini.",
+    "refreshTitle": "Teruskan peringatan solat",
+    "refreshBody": "Buka aplikasi untuk terus menerima pemberitahuan waktu solat.",
     "dailyDuaTitle": "🤲 Doa Hari Ini",
     "dailyDuaBody": "{{title}} — ketik untuk membaca",
     "eveningTitle": "Ezan Vakti + Hatim",

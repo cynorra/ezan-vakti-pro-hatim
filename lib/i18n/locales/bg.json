@@ -87,6 +87,8 @@
     "shareProgressBtn": "Сподели напредъка"
   },
   "settings": {
+    "notificationSound": "Звук на известието",
+    "testNotification": "Изпробвай известието",
     "title": "Настройки",
     "notifications": "Известия",
     "language": "Език",
@@ -179,6 +181,10 @@
     "subtitle": "Времена за намаз, хатим и дуа на едно място"
   },
   "notifications": {
+    "testTitle": "Пробно известие",
+    "testBody": "Така ще изглеждат известията за часовете за молитва.",
+    "refreshTitle": "Известията да продължат",
+    "refreshBody": "Отворете приложението, за да продължат известията за молитва.",
     "dailyDuaTitle": "🤲 Дуа на деня",
     "dailyDuaBody": "{{title}} — докоснете за четене",
     "eveningTitle": "Ezan Vakti + Hatim",

@@ -87,6 +87,8 @@
     "shareProgressBtn": "Partager la progression"
   },
   "settings": {
+    "notificationSound": "Son de notification",
+    "testNotification": "Tester la notification",
     "title": "Paramètres",
     "notifications": "Notifications",
     "language": "Langue",
@@ -179,6 +181,10 @@
     "subtitle": "Heures de prière, khatm et invocations réunis"
   },
   "notifications": {
+    "testTitle": "Notification de test",
+    "testBody": "Les rappels des heures de prière arriveront ainsi.",
+    "refreshTitle": "Gardez vos rappels de prière",
+    "refreshBody": "Ouvrez l’application pour continuer à recevoir les rappels de prière.",
     "dailyDuaTitle": "🤲 Invocation du jour",
     "dailyDuaBody": "{{title}} — appuyez pour lire",
     "eveningTitle": "Ezan Vakti + Hatim",

@@ -126,7 +126,7 @@ ${STORE_URL}`;
 export function formatAppInviteMessage(_t?: TFunction): string {
   return `🌟 "Kim hayırlı bir işe vesile olursa, ona o hayrı yapan kadar ecir verilir." (Müslim, İmare, 133)
 
-Hayırlı günler! Ezan vakitleri, sesli ezan bildirimleri, pusulalı kıble bulucu, zikirmatik ve Türkiye'nin en aktif Ortak Hatim platformunu içeren Ezan Vakti Pro+ uygulamasını sana da tavsiye ederim:
+Hayırlı günler! Ezan vakitleri, vakit bildirimleri, pusulalı kıble bulucu, zikirmatik ve Türkiye'nin en aktif Ortak Hatim platformunu içeren Ezan Vakti Pro+ uygulamasını sana da tavsiye ederim:
 
 📲 Ücretsiz İndir:
 ${STORE_URL}`;

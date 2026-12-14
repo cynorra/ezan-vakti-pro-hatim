@@ -87,6 +87,8 @@
     "shareProgressBtn": "اشتراک‌گذاری پیشرفت"
   },
   "settings": {
+    "notificationSound": "صدای اعلان",
+    "testNotification": "آزمایش اعلان",
     "title": "تنظیمات",
     "notifications": "اعلان‌ها",
     "language": "زبان",
@@ -179,6 +181,10 @@
     "subtitle": "اوقات شرعی، ختم قرآن و ادعیه در یک برنامه"
   },
   "notifications": {
+    "testTitle": "اعلان آزمایشی",
+    "testBody": "اعلان‌های اوقات نماز این‌گونه می‌رسند.",
+    "refreshTitle": "اعلان‌های نماز ادامه یابد",
+    "refreshBody": "برای ادامه دریافت اعلان اوقات نماز، برنامه را باز کنید.",
     "dailyDuaTitle": "🤲 دعای روز",
     "dailyDuaBody": "{{title}} — برای خواندن لمس کنید",
     "eveningTitle": "Ezan Vakti + Hatim",

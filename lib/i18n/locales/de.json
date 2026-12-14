@@ -87,6 +87,8 @@
     "shareProgressBtn": "Fortschritt teilen"
   },
   "settings": {
+    "notificationSound": "Benachrichtigungston",
+    "testNotification": "Benachrichtigung testen",
     "title": "Einstellungen",
     "notifications": "Benachrichtigungen",
     "language": "Sprache",
@@ -179,6 +181,10 @@
     "subtitle": "Gebetszeiten, Khatm und Dua an einem Ort"
   },
   "notifications": {
+    "testTitle": "Testbenachrichtigung",
+    "testBody": "So erhältst du die Benachrichtigungen zu den Gebetszeiten.",
+    "refreshTitle": "Gebetserinnerungen fortsetzen",
+    "refreshBody": "Öffne die App, damit du weiter an die Gebetszeiten erinnert wirst.",
     "dailyDuaTitle": "🤲 Dua des Tages",
     "dailyDuaBody": "{{title}} — zum Lesen tippen",
     "eveningTitle": "Ezan Vakti + Hatim",

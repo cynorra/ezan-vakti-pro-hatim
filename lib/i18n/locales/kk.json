@@ -87,6 +87,8 @@
     "shareProgressBtn": "Барысын бөлісу"
   },
   "settings": {
+    "notificationSound": "Хабарлама дыбысы",
+    "testNotification": "Хабарламаны тексеру",
     "title": "Параметрлер",
     "notifications": "Хабарландырулар",
     "language": "Тіл",
@@ -179,6 +181,10 @@
     "subtitle": "Намаз уақыттары, хатым және дұғалар бір жерде"
   },
   "notifications": {
+    "testTitle": "Сынақ хабарламасы",
+    "testBody": "Намаз уақыты туралы хабарламалар осылай келеді.",
+    "refreshTitle": "Намаз хабарламалары жалғассын",
+    "refreshBody": "Намаз уақыты туралы хабарламалар келуі үшін қолданбаны ашыңыз.",
     "dailyDuaTitle": "🤲 Күн дұғасы",
     "dailyDuaBody": "{{title}} — оқу үшін түртіңіз",
     "eveningTitle": "Ezan Vakti + Hatim",

@@ -87,6 +87,8 @@
     "shareProgressBtn": "Udostępnij postęp"
   },
   "settings": {
+    "notificationSound": "Dźwięk powiadomienia",
+    "testNotification": "Przetestuj powiadomienie",
     "title": "Ustawienia",
     "notifications": "Powiadomienia",
     "language": "Język",
@@ -179,6 +181,10 @@
     "subtitle": "Godziny modlitw, chatm i dua w jednym miejscu"
   },
   "notifications": {
+    "testTitle": "Powiadomienie testowe",
+    "testBody": "Tak będą przychodzić powiadomienia o porach modlitwy.",
+    "refreshTitle": "Zachowaj powiadomienia",
+    "refreshBody": "Otwórz aplikację, aby nadal otrzymywać powiadomienia o porach modlitwy.",
     "dailyDuaTitle": "🤲 Dua dnia",
     "dailyDuaBody": "{{title}} — dotknij, aby przeczytać",
     "eveningTitle": "Ezan Vakti + Hatim",

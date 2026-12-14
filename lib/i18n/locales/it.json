@@ -87,6 +87,8 @@
     "shareProgressBtn": "Condividi i progressi"
   },
   "settings": {
+    "notificationSound": "Suono di notifica",
+    "testNotification": "Prova la notifica",
     "title": "Impostazioni",
     "notifications": "Notifiche",
     "language": "Lingua",
@@ -179,6 +181,10 @@
     "subtitle": "Orari di preghiera, khatm e dua insieme"
   },
   "notifications": {
+    "testTitle": "Notifica di prova",
+    "testBody": "Le notifiche degli orari di preghiera arriveranno così.",
+    "refreshTitle": "Continua a ricevere gli avvisi",
+    "refreshBody": "Apri l’app per continuare a ricevere le notifiche di preghiera.",
     "dailyDuaTitle": "🤲 Dua del giorno",
     "dailyDuaBody": "{{title}} — tocca per leggere",
     "eveningTitle": "Ezan Vakti + Hatim",

@@ -87,6 +87,8 @@
     "shareProgressBtn": "Κοινοποίηση προόδου"
   },
   "settings": {
+    "notificationSound": "Ήχος ειδοποίησης",
+    "testNotification": "Δοκιμή ειδοποίησης",
     "title": "Ρυθμίσεις",
     "notifications": "Ειδοποιήσεις",
     "language": "Γλώσσα",
@@ -179,6 +181,10 @@
     "subtitle": "Ώρες προσευχής, χάτμ και ντούα μαζί"
   },
   "notifications": {
+    "testTitle": "Δοκιμαστική ειδοποίηση",
+    "testBody": "Έτσι θα λαμβάνετε τις ειδοποιήσεις για τις ώρες προσευχής.",
+    "refreshTitle": "Συνέχιση ειδοποιήσεων",
+    "refreshBody": "Ανοίξτε την εφαρμογή για να συνεχίσετε να λαμβάνετε ειδοποιήσεις προσευχής.",
     "dailyDuaTitle": "🤲 Ντούα της Ημέρας",
     "dailyDuaBody": "{{title}} — πατήστε για ανάγνωση",
     "eveningTitle": "Ezan Vakti + Hatim",

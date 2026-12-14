@@ -105,6 +105,8 @@
     "tapNameHint": "Bildirmek veya engellemek için bir ada dokunun."
   },
   "settings": {
+    "notificationSound": "Bildirim sesi",
+    "testNotification": "Bildirimi dene",
     "title": "Ayarlar",
     "notifications": "Bildirimler",
     "language": "Dil Seçimi",
@@ -184,6 +186,10 @@
     "subtitle": "Namaz vakti, hatim ve dua bir arada"
   },
   "notifications": {
+    "testTitle": "Deneme bildirimi",
+    "testBody": "Namaz vakti bildirimleri bu şekilde gelecek.",
+    "refreshTitle": "Vakit bildirimleri devam etsin",
+    "refreshBody": "Namaz vakti bildirimlerini almayı sürdürmek için uygulamayı açın.",
     "dailyDuaTitle": "🤲 Günün Şifa ve Huzur Duası",
     "dailyDuaBody": "{{title}} — Güne huzurla başlamak ve anlamını okumak için dokun ✨",
     "verseTitle": "📖 Şifa & Huzur Ayeti",

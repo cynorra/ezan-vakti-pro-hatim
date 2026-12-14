@@ -87,6 +87,8 @@
     "shareProgressBtn": "Natijani ulashish"
   },
   "settings": {
+    "notificationSound": "Bildirishnoma ovozi",
+    "testNotification": "Bildirishnomani sinash",
     "title": "Sozlamalar",
     "notifications": "Bildirishnomalar",
     "language": "Til",
@@ -179,6 +181,10 @@
     "subtitle": "Namoz vaqtlari, xatm va duolar bitta ilovada"
   },
   "notifications": {
+    "testTitle": "Sinov bildirishnomasi",
+    "testBody": "Namoz vaqti bildirishnomalari shunday keladi.",
+    "refreshTitle": "Namoz eslatmalari davom etsin",
+    "refreshBody": "Namoz vaqti bildirishnomalarini olishda davom etish uchun ilovani oching.",
     "dailyDuaTitle": "🤲 Kunning duosi",
     "dailyDuaBody": "{{title}} — o'qish uchun bosing",
     "eveningTitle": "Ezan Vakti + Hatim",

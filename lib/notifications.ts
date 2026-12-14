@@ -51,6 +51,12 @@ export const SOFT_SOUND = 'Hafif Bildirim';
 export const SILENT_SOUND = 'Sessiz';
 export const DEFAULT_EZAN_SOUND = SOFT_SOUND;
 
+// The adhan recordings have no documented licence, so the iOS app neither ships nor offers them.
+export const SOUND_OPTIONS =
+  Platform.OS === 'ios'
+    ? [SOFT_SOUND, SILENT_SOUND]
+    : [SOFT_SOUND, SILENT_SOUND, 'İstanbul Ezanı', 'Mekke Ezanı', 'Medine Ezanı', 'Mısır Ezanı'];
+
 export interface EzanChannelConfig {
   id: string;
   name: string;
@@ -72,7 +78,7 @@ export const EZAN_CHANNELS: Record<string, EzanChannelConfig> = {
 export async function getSelectedEzanSound(): Promise<string> {
   try {
     const selected = await AsyncStorage.getItem(EZAN_SOUND_KEY);
-    return (selected && EZAN_CHANNELS[selected]) ? selected : DEFAULT_EZAN_SOUND;
+    return (selected && SOUND_OPTIONS.includes(selected)) ? selected : DEFAULT_EZAN_SOUND;
   } catch {
     return DEFAULT_EZAN_SOUND;
   }
@@ -167,14 +173,14 @@ export async function configureNotificationChannel() {
 /** Kullanıcının Ayarlar modalından ezan sesini anında test etmesi için bildirim çalar */
 export async function playTestEzanSound(soundName?: string) {
   if (Platform.OS === 'web') return;
-  const soundKey = soundName || (await getSelectedEzanSound());
+  const soundKey = soundName && SOUND_OPTIONS.includes(soundName) ? soundName : await getSelectedEzanSound();
   const channelConfig = EZAN_CHANNELS[soundKey] || EZAN_CHANNELS[DEFAULT_EZAN_SOUND];
 
   await safeSchedule({
     identifier: `test-ezan-${Date.now()}`,
     content: {
-      title: `🕌 ${channelConfig.name} Test Ediliyor`,
-      body: 'Ezan vakti geldiğinde ezan bu sesle okunacaktır.',
+      title: `🕌 ${i18n.t('notifications.testTitle')}`,
+      body: i18n.t('notifications.testBody'),
       channelId: channelConfig.id,
       sound: channelConfig.sound,
       data: { screen: 'home' },
@@ -365,6 +371,8 @@ async function cancelByPrefix(prefix: string) {
   );
 }
 
+const WEEKLY_DAYS = Platform.OS === 'ios' ? 3 : 7;
+
 async function scheduleWeekly(
   prefix: string,
   hour: number,
@@ -377,7 +385,7 @@ async function scheduleWeekly(
   const now = new Date();
   let scheduled = 0;
   // Eight days, because today's time may already have passed.
-  for (let i = 0; i < 8 && scheduled < 7; i++) {
+  for (let i = 0; i < 8 && scheduled < WEEKLY_DAYS; i++) {
     const date = new Date(now.getFullYear(), now.getMonth(), now.getDate() + i, hour, minute);
     if (date.getTime() <= now.getTime()) continue;
     const weekday = date.getDay() + 1; // 1 = Sunday
@@ -506,7 +514,7 @@ export async function scheduleReligiousDayReminders() {
 
   const turkish = i18n.language.startsWith('tr');
   const now = Date.now();
-  let left = Platform.OS === 'ios' ? 4 : Infinity;
+  let left = Platform.OS === 'ios' ? 3 : Infinity;
   for (const day of religiousDays) {
     if (left <= 0) break;
     if (!turkish && TURKEY_ONLY_DAYS.has(day.key)) continue;
@@ -555,9 +563,12 @@ export async function scheduleFastingReminders() {
 // Prayer times shift every day, so one repeating "daily at HH:MM" notification drifts
 // (by ~30 min over a month). Each of the next days gets its own dated notification;
 // opening the app (or the
-// background refresh) reschedules the window. iOS allows only 64 pending notifications.
+// background refresh) reschedules the window. iOS allows only 64 pending notifications:
+// 5 days x 6 alerts (30) + 3 days x 6 pre-reminders (18) + 3x3 weekly texts (9)
+// + 3 religious days + 2 fasting + 1 Friday + 1 "open the app" = 64.
 // Android keeps up to ~500 alarms per app: 21 days x 6 prayers x (alert + pre-reminder) = 252.
-const PRAYER_DAYS_AHEAD = Platform.OS === 'ios' ? 3 : 21;
+const PRAYER_DAYS_AHEAD = Platform.OS === 'ios' ? 5 : 21;
+const PRE_REMINDER_DAYS = Platform.OS === 'ios' ? 3 : PRAYER_DAYS_AHEAD;
 
 export async function scheduleAllPrayers(
   getTimes: (date: Date) => PrayerTimes,
@@ -595,8 +606,26 @@ export async function scheduleAllPrayers(
       const settingsKey = PRAYER_NAME_TO_SETTINGS_KEY[prayer.name];
       const isEnabled = !enabledPrayers || enabledPrayers[settingsKey] !== false;
       const at = prayerDate(day, prayer.time, timezone);
-      if (isEnabled && at) await schedulePrayerNotification(prayer.name, at, city, reminderMins, sound, selectedEzan, next);
+      const preMins = offset < PRE_REMINDER_DAYS ? reminderMins : 0;
+      if (isEnabled && at) await schedulePrayerNotification(prayer.name, at, city, preMins, sound, selectedEzan, next);
     }
+  }
+
+  // iOS cannot plan further ahead, so ask the user to come back before the alerts run out.
+  const anyPrayerEnabled = !enabledPrayers || Object.values(enabledPrayers).some(Boolean);
+  if (Platform.OS === 'ios' && anyPrayerEnabled) {
+    await safeSchedule({
+      identifier: `${PRAYER_PREFIX}refresh`,
+      content: {
+        title: i18n.t('notifications.refreshTitle'),
+        body: i18n.t('notifications.refreshBody'),
+        data: { screen: 'home' },
+      },
+      trigger: {
+        type: Notifications.SchedulableTriggerInputTypes.DATE,
+        date: new Date(today.getFullYear(), today.getMonth(), today.getDate() + PRAYER_DAYS_AHEAD - 1, 12, 0),
+      },
+    });
   }
 
   for (const schedule of [

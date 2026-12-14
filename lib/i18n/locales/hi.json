@@ -87,6 +87,8 @@
     "shareProgressBtn": "प्रगति साझा करें"
   },
   "settings": {
+    "notificationSound": "सूचना ध्वनि",
+    "testNotification": "सूचना जाँचें",
     "title": "सेटिंग्स",
     "notifications": "सूचनाएं",
     "language": "भाषा",
@@ -179,6 +181,10 @@
     "subtitle": "नमाज़ के औक़ात, ख़त्म और दुआ एक साथ"
   },
   "notifications": {
+    "testTitle": "परीक्षण सूचना",
+    "testBody": "नमाज़ के समय की सूचनाएँ इसी तरह आएँगी।",
+    "refreshTitle": "नमाज़ की सूचनाएँ जारी रखें",
+    "refreshBody": "नमाज़ के समय की सूचनाएँ पाते रहने के लिए ऐप खोलें।",
     "dailyDuaTitle": "🤲 आज की दुआ",
     "dailyDuaBody": "{{title}} — पढ़ने के लिए टैप करें",
     "eveningTitle": "Ezan Vakti + Hatim",

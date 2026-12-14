@@ -87,6 +87,8 @@
     "shareProgressBtn": "Distribuie progresul"
   },
   "settings": {
+    "notificationSound": "Sunet de notificare",
+    "testNotification": "Testează notificarea",
     "title": "Setări",
     "notifications": "Notificări",
     "language": "Limbă",
@@ -179,6 +181,10 @@
     "subtitle": "Orele de rugăciune, khatm și dua într-un singur loc"
   },
   "notifications": {
+    "testTitle": "Notificare de test",
+    "testBody": "Așa vor sosi notificările pentru orele de rugăciune.",
+    "refreshTitle": "Păstrează notificările de rugăciune",
+    "refreshBody": "Deschide aplicația pentru a primi în continuare notificările de rugăciune.",
     "dailyDuaTitle": "🤲 Dua zilei",
     "dailyDuaBody": "{{title}} — atinge pentru a citi",
     "eveningTitle": "Ezan Vakti + Hatim",

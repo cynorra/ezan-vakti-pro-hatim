@@ -87,6 +87,8 @@
     "shareProgressBtn": "진행 상황 공유"
   },
   "settings": {
+    "notificationSound": "알림 소리",
+    "testNotification": "알림 테스트",
     "title": "설정",
     "notifications": "알림",
     "language": "언어",
@@ -179,6 +181,10 @@
     "subtitle": "기도 시간, 쿠란 완독, 두아를 한곳에서"
   },
   "notifications": {
+    "testTitle": "테스트 알림",
+    "testBody": "기도 시간 알림이 이렇게 도착합니다.",
+    "refreshTitle": "기도 알림 계속 받기",
+    "refreshBody": "기도 시간 알림을 계속 받으려면 앱을 열어 주세요.",
     "dailyDuaTitle": "🤲 오늘의 두아",
     "dailyDuaBody": "{{title}} — 누르면 읽을 수 있습니다",
     "eveningTitle": "Ezan Vakti + Hatim",

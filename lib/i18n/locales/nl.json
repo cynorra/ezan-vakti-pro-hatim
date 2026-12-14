@@ -87,6 +87,8 @@
     "shareProgressBtn": "Voortgang delen"
   },
   "settings": {
+    "notificationSound": "Meldingsgeluid",
+    "testNotification": "Melding testen",
     "title": "Instellingen",
     "notifications": "Meldingen",
     "language": "Taal",
@@ -179,6 +181,10 @@
     "subtitle": "Gebedstijden, khatm en dua samen"
   },
   "notifications": {
+    "testTitle": "Testmelding",
+    "testBody": "Zo komen de meldingen voor de gebedstijden binnen.",
+    "refreshTitle": "Houd je gebedsmeldingen aan",
+    "refreshBody": "Open de app om meldingen voor de gebedstijden te blijven ontvangen.",
     "dailyDuaTitle": "🤲 Dua van de Dag",
     "dailyDuaBody": "{{title}} — tik om te lezen",
     "eveningTitle": "Ezan Vakti + Hatim",

@@ -87,6 +87,8 @@
     "shareProgressBtn": "分享进度"
   },
   "settings": {
+    "notificationSound": "通知声音",
+    "testNotification": "测试通知",
     "title": "设置",
     "notifications": "通知",
     "language": "语言",
@@ -179,6 +181,10 @@
     "subtitle": "礼拜时间、通读经文与祈祷助手"
   },
   "notifications": {
+    "testTitle": "测试通知",
+    "testBody": "礼拜时间通知将以这种方式送达。",
+    "refreshTitle": "保持礼拜提醒",
+    "refreshBody": "请打开应用，以继续接收礼拜时间通知。",
     "dailyDuaTitle": "🤲 每日祈祷",
     "dailyDuaBody": "{{title}} — 点击阅读",
     "eveningTitle": "Ezan Vakti + Hatim",

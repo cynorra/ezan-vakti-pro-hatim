@@ -87,6 +87,8 @@
     "shareProgressBtn": "İrəliləyişi paylaş"
   },
   "settings": {
+    "notificationSound": "Bildiriş səsi",
+    "testNotification": "Bildirişi yoxla",
     "title": "Parametrlər",
     "notifications": "Bildirişlər",
     "language": "Dil",
@@ -179,6 +181,10 @@
     "subtitle": "Namaz vaxtları, xətm və dualar bir arada"
   },
   "notifications": {
+    "testTitle": "Sınaq bildirişi",
+    "testBody": "Namaz vaxtı bildirişləri belə gələcək.",
+    "refreshTitle": "Namaz bildirişləri davam etsin",
+    "refreshBody": "Namaz vaxtı bildirişlərinin davam etməsi üçün tətbiqi açın.",
     "dailyDuaTitle": "🤲 Günün Duası",
     "dailyDuaBody": "{{title}} — oxumaq üçün toxunun",
     "eveningTitle": "Ezan Vakti + Hatim",

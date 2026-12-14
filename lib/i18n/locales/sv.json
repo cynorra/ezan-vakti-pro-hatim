@@ -87,6 +87,8 @@
     "shareProgressBtn": "Dela framsteg"
   },
   "settings": {
+    "notificationSound": "Aviseringsljud",
+    "testNotification": "Testa aviseringen",
     "title": "Inställningar",
     "notifications": "Aviseringar",
     "language": "Språk",
@@ -179,6 +181,10 @@
     "subtitle": "Bönestunder, khatm och dua på ett ställe"
   },
   "notifications": {
+    "testTitle": "Testavisering",
+    "testBody": "Så här kommer aviseringarna om bönetider.",
+    "refreshTitle": "Behåll dina böneaviseringar",
+    "refreshBody": "Öppna appen för att fortsätta få aviseringar om bönetider.",
     "dailyDuaTitle": "🤲 Dagens dua",
     "dailyDuaBody": "{{title}} – tryck för att läsa",
     "eveningTitle": "Ezan Vakti + Hatim",

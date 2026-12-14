@@ -87,6 +87,8 @@
     "shareProgressBtn": "پیش رفت شیئر کریں"
   },
   "settings": {
+    "notificationSound": "اطلاع کی آواز",
+    "testNotification": "اطلاع آزمائیں",
     "title": "ترتیبات",
     "notifications": "اطلاعات",
     "language": "زبان",
@@ -179,6 +181,10 @@
     "subtitle": "اوقاتِ نماز، ختم اور دعائیں ایک ساتھ"
   },
   "notifications": {
+    "testTitle": "آزمائشی اطلاع",
+    "testBody": "نماز کے اوقات کی اطلاعات اس طرح آئیں گی۔",
+    "refreshTitle": "نماز کی اطلاعات جاری رکھیں",
+    "refreshBody": "نماز کے اوقات کی اطلاعات حاصل کرتے رہنے کے لیے ایپ کھولیں۔",
     "dailyDuaTitle": "🤲 آج کی دعا",
     "dailyDuaBody": "{{title}} — پڑھنے کے لیے ٹیپ کریں",
     "eveningTitle": "Ezan Vakti + Hatim",
