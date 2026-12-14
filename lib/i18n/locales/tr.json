@@ -94,7 +94,15 @@
     "kandilShareBtn": "Kandil Mesajı Paylaş",
     "report": "Şikayet et",
     "hide": "Gizle",
-    "reportTitle": "Bu hatim şikayet edilsin mi?"
+    "reportTitle": "Bu hatim şikayet edilsin mi?",
+    "rulesTitle": "Paylaşım kuralları",
+    "rulesBody": "Başlık ve adınız herkese görünür. Hakaret, uygunsuz veya reklam içerikli paylaşımlara asla izin verilmez; bunlar kaldırılır.",
+    "rulesAccept": "Kabul ediyorum",
+    "objectionable": "Bu metne izin verilmiyor. Lütfen başka bir şey yazın.",
+    "reportUserTitle": "Bu katılımcı bildirilsin mi?",
+    "blockUser": "Engelle",
+    "showHidden": "Gizlenenleri göster",
+    "tapNameHint": "Bildirmek veya engellemek için bir ada dokunun."
   },
   "settings": {
     "title": "Ayarlar",
