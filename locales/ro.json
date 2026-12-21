@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "Locația ta este folosită pentru a calcula orele de rugăciune și a arăta direcția Qibla.",
+    "NSMotionUsageDescription": "Senzorul de mișcare este folosit pentru busola Qibla.",
+    "NSUserTrackingUsageDescription": "Folosit pentru a-ți afișa reclame mai relevante."
+  }
+}

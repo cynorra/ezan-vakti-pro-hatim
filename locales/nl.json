@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "Je locatie wordt gebruikt om gebedstijden te berekenen en de richting van de Qibla te tonen.",
+    "NSMotionUsageDescription": "De bewegingssensor wordt gebruikt voor het Qibla-kompas.",
+    "NSUserTrackingUsageDescription": "Wordt gebruikt om je relevantere advertenties te tonen."
+  }
+}

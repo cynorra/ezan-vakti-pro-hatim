@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "نماز کے اوقات کا حساب لگانے اور قبلہ کی سمت دکھانے کے لیے آپ کا مقام استعمال کیا جاتا ہے۔",
+    "NSMotionUsageDescription": "قبلہ کمپاس کے لیے موشن سینسر استعمال کیا جاتا ہے۔",
+    "NSUserTrackingUsageDescription": "آپ کو زیادہ متعلقہ اشتہارات دکھانے کے لیے استعمال کیا جاتا ہے۔"
+  }
+}

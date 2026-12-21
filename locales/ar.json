@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "يُستخدم موقعك لحساب أوقات الصلاة وعرض اتجاه القبلة.",
+    "NSMotionUsageDescription": "يُستخدم حساس الحركة لبوصلة القبلة.",
+    "NSUserTrackingUsageDescription": "يُستخدم لعرض إعلانات أكثر صلة بك."
+  }
+}

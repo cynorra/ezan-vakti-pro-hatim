@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "Your location is used to calculate prayer times and show the Qibla direction.",
+    "NSMotionUsageDescription": "The motion sensor is used for the Qibla compass.",
+    "NSUserTrackingUsageDescription": "Used to show you more relevant ads."
+  }
+}

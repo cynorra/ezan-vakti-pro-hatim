@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "Ваше местоположение используется для расчёта времени намаза и показа направления киблы.",
+    "NSMotionUsageDescription": "Датчик движения используется для компаса киблы.",
+    "NSUserTrackingUsageDescription": "Используется для показа более релевантной рекламы."
+  }
+}

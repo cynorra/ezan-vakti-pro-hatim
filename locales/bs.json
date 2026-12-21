@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "Vaša lokacija se koristi za izračun vremena namaza i prikaz smjera kible.",
+    "NSMotionUsageDescription": "Senzor kretanja se koristi za kible kompas.",
+    "NSUserTrackingUsageDescription": "Koristi se za prikaz relevantnijih oglasa."
+  }
+}

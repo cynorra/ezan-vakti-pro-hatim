@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "নামাজের সময় গণনা করতে এবং কিবলার দিক দেখাতে আপনার অবস্থান ব্যবহার করা হয়।",
+    "NSMotionUsageDescription": "কিবলা কম্পাসের জন্য মোশন সেন্সর ব্যবহার করা হয়।",
+    "NSUserTrackingUsageDescription": "আপনাকে আরও প্রাসঙ্গিক বিজ্ঞাপন দেখাতে ব্যবহার করা হয়।"
+  }
+}

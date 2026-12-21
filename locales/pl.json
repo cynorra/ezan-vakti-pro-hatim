@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "Twoja lokalizacja służy do obliczania czasów modlitw i wskazywania kierunku Kibli.",
+    "NSMotionUsageDescription": "Czujnik ruchu służy do kompasu Kibli.",
+    "NSUserTrackingUsageDescription": "Służy do wyświetlania bardziej trafnych reklam."
+  }
+}

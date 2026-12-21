@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "您的位置信息用于计算礼拜时间并显示奇卜拉（朝向麦加）方向。",
+    "NSMotionUsageDescription": "运动传感器用于朝向指南针。",
+    "NSUserTrackingUsageDescription": "用于向您展示更相关的广告。"
+  }
+}

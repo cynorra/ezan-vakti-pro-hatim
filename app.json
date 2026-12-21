@@ -2,7 +2,7 @@
   "expo": {
     "name": "Ezan Vakti + Hatim",
     "slug": "ezan-vakti-hatim",
-    "version": "1.0.21",
+    "version": "1.0.22",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -22,9 +22,10 @@
         "usesNonExemptEncryption": false
       },
       "infoPlist": {
-        "NSLocationWhenInUseUsageDescription": "Namaz vakitlerini hesaplamak ve kıble yönünü göstermek için konumunuz kullanılır.",
-        "NSMotionUsageDescription": "Kıble pusulası için hareket sensörü kullanılır.",
-        "UIDesignRequiresCompatibility": true
+        "NSLocationWhenInUseUsageDescription": "Your location is used to calculate prayer times and show the Qibla direction.",
+        "NSMotionUsageDescription": "The motion sensor is used for the Qibla compass.",
+        "UIDesignRequiresCompatibility": true,
+        "CFBundleAllowMixedLocalizations": true
       }
     },
     "android": {
@@ -54,7 +55,7 @@
       [
         "expo-location",
         {
-          "locationWhenInUsePermission": "Namaz vakitlerini hesaplamak ve kıble yönünü göstermek için konumunuz kullanılır.",
+          "locationWhenInUsePermission": "Your location is used to calculate prayer times and show the Qibla direction.",
           "locationAlwaysPermission": false,
           "locationAlwaysAndWhenInUsePermission": false
         }
@@ -81,7 +82,7 @@
         {
           "androidAppId": "ca-app-pub-4674211063760769~2314766209",
           "iosAppId": "ca-app-pub-4674211063760769~1418340983",
-          "userTrackingUsageDescription": "Size daha ilgili reklamlar gösterebilmek için kullanılır.",
+          "userTrackingUsageDescription": "Used to show you more relevant ads.",
           "skAdNetworkItems": [
             "cstr6suwn9.skadnetwork",
             "4fzdc2evr5.skadnetwork",
@@ -147,9 +148,80 @@
             ]
           }
         }
+      ],
+      [
+        "expo-localization",
+        {
+          "supportedLocales": {
+            "ios": [
+              "en",
+              "tr",
+              "ar",
+              "az",
+              "bg",
+              "bn",
+              "bs",
+              "de",
+              "el",
+              "es",
+              "fa",
+              "fr",
+              "hi",
+              "hu",
+              "id",
+              "it",
+              "ja",
+              "kk",
+              "ko",
+              "ms",
+              "nl",
+              "pl",
+              "pt",
+              "ro",
+              "ru",
+              "sv",
+              "uk",
+              "ur",
+              "uz",
+              "zh-Hans"
+            ]
+          }
+        }
       ]
     ],
     "jsEngine": "hermes",
-    "scheme": "ezanvaktihatim"
+    "scheme": "ezanvaktihatim",
+    "locales": {
+      "en": "./locales/en.json",
+      "tr": "./locales/tr.json",
+      "ar": "./locales/ar.json",
+      "az": "./locales/az.json",
+      "bg": "./locales/bg.json",
+      "bn": "./locales/bn.json",
+      "bs": "./locales/bs.json",
+      "de": "./locales/de.json",
+      "el": "./locales/el.json",
+      "es": "./locales/es.json",
+      "fa": "./locales/fa.json",
+      "fr": "./locales/fr.json",
+      "hi": "./locales/hi.json",
+      "hu": "./locales/hu.json",
+      "id": "./locales/id.json",
+      "it": "./locales/it.json",
+      "ja": "./locales/ja.json",
+      "kk": "./locales/kk.json",
+      "ko": "./locales/ko.json",
+      "ms": "./locales/ms.json",
+      "nl": "./locales/nl.json",
+      "pl": "./locales/pl.json",
+      "pt": "./locales/pt.json",
+      "ro": "./locales/ro.json",
+      "ru": "./locales/ru.json",
+      "sv": "./locales/sv.json",
+      "uk": "./locales/uk.json",
+      "ur": "./locales/ur.json",
+      "uz": "./locales/uz.json",
+      "zh-Hans": "./locales/zh-Hans.json"
+    }
   }
 }

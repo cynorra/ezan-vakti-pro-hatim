@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "Din plats används för att beräkna bönetider och visa Qibla-riktningen.",
+    "NSMotionUsageDescription": "Rörelsesensorn används för Qibla-kompassen.",
+    "NSUserTrackingUsageDescription": "Används för att visa mer relevanta annonser för dig."
+  }
+}
