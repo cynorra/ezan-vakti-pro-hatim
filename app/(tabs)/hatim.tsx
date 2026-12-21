@@ -14,6 +14,8 @@ import {
   ActivityIndicator,
   Platform,
   Share,
+  Alert,
+  Linking,
 } from 'react-native';
 import { useLocalSearchParams } from 'expo-router';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -27,13 +29,19 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Colors, Spacing, FontSize, BorderRadius, Shadows, Gradients } from '@/constants/theme';
 import { quranJuzData, Juz } from '@/lib/data/quran-juz';
 import { hatimService, JuzTakenError, SharedHatim, SharedHatimJuz } from '@/lib/services/hatim-service';
-import { PLAY_STORE_URL } from '@/lib/share';
+import { STORE_URL } from '@/lib/share';
 import { localWeekStartKey } from '@/lib/date-keys';
 import { InlineBanner } from '@/components/InlineBanner';
 import { showInterstitialIfDue } from '@/lib/ads';
 import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
+import { isObjectionable } from '@/lib/moderation';
 
 const HATIM_USER_NAME_KEY = 'hatim_user_name';
+const HIDDEN_HATIMS_KEY = 'hidden_hatims';
+const BLOCKED_NAMES_KEY = 'hatim_blocked_names';
+const RULES_ACCEPTED_KEY = 'hatim_rules_accepted';
+const nameKey = (name?: string) => (name || '').trim().toLocaleLowerCase();
+const REPORT_EMAIL = 'eren.gp54@gmail.com';
 
 interface JuzProgress {
   [key: number]: boolean;
@@ -97,7 +105,7 @@ export default function HatimScreen() {
     try {
       const deepLink = `ezanvaktihatim://hatim?hatimId=${hatim.id}`;
       await Share.share({
-        message: t('hatim.inviteShareMessage', { title: hatim.title, deepLink, playStore: PLAY_STORE_URL }),
+        message: t('hatim.inviteShareMessage', { title: hatim.title, deepLink, playStore: STORE_URL }),
       });
       logEvent('hatim_invite_shared', { hatim_id: hatim.id });
     } catch (error) {
@@ -113,6 +121,93 @@ export default function HatimScreen() {
   }, [weekStart]);
 
   const [sharedHatimsError, setSharedHatimsError] = useState<string | null>(null);
+
+  const [hiddenIds, setHiddenIds] = useState<string[]>([]);
+  useEffect(() => {
+    AsyncStorage.getItem(HIDDEN_HATIMS_KEY)
+      .then((raw) => raw && setHiddenIds(JSON.parse(raw)))
+      .catch(() => {});
+  }, []);
+
+  const [blockedNames, setBlockedNames] = useState<string[]>([]);
+  useEffect(() => {
+    AsyncStorage.getItem(BLOCKED_NAMES_KEY)
+      .then((raw) => raw && setBlockedNames(JSON.parse(raw)))
+      .catch(() => {});
+  }, []);
+
+  /** Names this user blocked, or that the filter rejects, are not shown. */
+  const isNameHidden = (name?: string) => blockedNames.includes(nameKey(name)) || isObjectionable(name);
+
+  const blockName = (name: string) => {
+    const next = [...blockedNames, nameKey(name)];
+    setBlockedNames(next);
+    AsyncStorage.setItem(BLOCKED_NAMES_KEY, JSON.stringify(next)).catch(() => {});
+  };
+
+  const showHidden = () => {
+    setHiddenIds([]);
+    setBlockedNames([]);
+    AsyncStorage.multiRemove([HIDDEN_HATIMS_KEY, BLOCKED_NAMES_KEY]).catch(() => {});
+  };
+
+  const sendReport = (subject: string, body: string) => {
+    const url = `mailto:${REPORT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    Linking.openURL(url).catch(() => {});
+  };
+
+  const handleReportName = (name: string) => {
+    Alert.alert(t('hatim.reportUserTitle'), name, [
+      {
+        text: t('hatim.report'),
+        onPress: () => {
+          blockName(name);
+          sendReport(`Report participant in khatm ${selectedSharedHatim?.id}`, name);
+        },
+      },
+      { text: t('hatim.blockUser'), style: 'destructive', onPress: () => blockName(name) },
+      { text: t('common.cancel'), style: 'cancel' },
+    ]);
+  };
+
+  /** Nothing is published before the user has accepted the content rules. */
+  const withRules = async (action: () => void) => {
+    const accepted = await AsyncStorage.getItem(RULES_ACCEPTED_KEY).catch(() => null);
+    if (accepted) {
+      action();
+      return;
+    }
+    Alert.alert(t('hatim.rulesTitle'), t('hatim.rulesBody'), [
+      { text: t('common.cancel'), style: 'cancel' },
+      {
+        text: t('hatim.rulesAccept'),
+        onPress: () => {
+          AsyncStorage.setItem(RULES_ACCEPTED_KEY, '1').catch(() => {});
+          action();
+        },
+      },
+    ]);
+  };
+
+  const hideHatim = (id: string) => {
+    const next = [...hiddenIds, id];
+    setHiddenIds(next);
+    AsyncStorage.setItem(HIDDEN_HATIMS_KEY, JSON.stringify(next)).catch(() => {});
+  };
+
+  const handleReportHatim = (hatim: SharedHatim) => {
+    Alert.alert(t('hatim.reportTitle'), hatim.title, [
+      {
+        text: t('hatim.report'),
+        onPress: () => {
+          hideHatim(hatim.id);
+          sendReport(`Report shared khatm ${hatim.id}`, hatim.title);
+        },
+      },
+      { text: t('hatim.hide'), onPress: () => hideHatim(hatim.id) },
+      { text: t('common.cancel'), style: 'cancel' },
+    ]);
+  };
 
   const loadSharedHatims = async () => {
     setLoading(true);
@@ -147,7 +242,15 @@ export default function HatimScreen() {
       alert(t('hatim.enterNameAlert'));
       return;
     }
+    if (isObjectionable(userName)) {
+      alert(t('hatim.objectionable'));
+      return;
+    }
+    withRules(() => joinJuz(juzNumber));
+  };
 
+  const joinJuz = async (juzNumber: number) => {
+    if (!selectedSharedHatim) return;
     try {
       await hatimService.joinHatim(selectedSharedHatim.id, juzNumber, userName);
       AsyncStorage.setItem(HATIM_USER_NAME_KEY, userName.trim()).catch(() => {});
@@ -173,7 +276,14 @@ export default function HatimScreen() {
       alert(t('hatim.enterTitleAlert'));
       return;
     }
+    if (isObjectionable(newHatimTitle)) {
+      alert(t('hatim.objectionable'));
+      return;
+    }
+    withRules(createHatim);
+  };
 
+  const createHatim = async () => {
     try {
       const endsAt = new Date(Date.now() + 30 * 24 * 60 * 60 * 1000).toISOString();
       const created = await hatimService.createSharedHatim(newHatimTitle, '', endsAt);
@@ -283,7 +393,7 @@ export default function HatimScreen() {
 
     try {
       await Share.share({
-        message: t('hatim.completionShareMessage', { count: newHistory.length, playStore: PLAY_STORE_URL }),
+        message: t('hatim.completionShareMessage', { count: newHistory.length, playStore: STORE_URL }),
       });
     } catch (error) {
       console.log('Completion share error:', error);
@@ -297,7 +407,7 @@ export default function HatimScreen() {
         message: t('hatim.progressShareMessage', {
           completed: completedCount,
           percentage: progressPercentage,
-          playStore: PLAY_STORE_URL,
+          playStore: STORE_URL,
         }),
       });
       logEvent('individual_progress_shared', { completed_count: completedCount });
@@ -328,7 +438,7 @@ export default function HatimScreen() {
 
   // Açık ortak hatim için katılımcı bazında cüz sayımı (en çok cüz alanlar)
   const leaderboard = Object.entries(
-    sharedHatimDetails.reduce<Record<string, number>>((acc, juz) => {
+    sharedHatimDetails.filter((juz) => !isNameHidden(juz.user_name)).reduce<Record<string, number>>((acc, juz) => {
       const name = juz.user_name || t('hatim.unnamedParticipant');
       acc[name] = (acc[name] || 0) + 1;
       return acc;
@@ -491,6 +601,12 @@ export default function HatimScreen() {
               </TouchableOpacity>
             </View>
 
+            {(hiddenIds.length > 0 || blockedNames.length > 0) && (
+              <TouchableOpacity onPress={showHidden} style={{ alignSelf: 'flex-end', paddingVertical: Spacing.sm }}>
+                <Text style={{ color: colors.primary, fontWeight: '700' }}>{t('hatim.showHidden')}</Text>
+              </TouchableOpacity>
+            )}
+
             {loading ? (
               <ActivityIndicator size="large" color={colors.primary} style={{ marginTop: 40 }} />
             ) : sharedHatimsError ? (
@@ -513,7 +629,7 @@ export default function HatimScreen() {
                 <Text style={[styles.emptyText, { color: colors.textSecondary }]}>{t('hatim.noActiveHatim')}</Text>
               </View>
             ) : (
-              sharedHatims.map((hatim) => (
+              sharedHatims.filter((hatim) => !hiddenIds.includes(hatim.id) && !isObjectionable(hatim.title)).map((hatim) => (
                 <TouchableOpacity
                   key={hatim.id}
                   style={[styles.collabCard, { backgroundColor: colors.surface }, Shadows.medium]}
@@ -537,6 +653,13 @@ export default function HatimScreen() {
                         style={[styles.inviteIconBtn, { backgroundColor: colors.accent + '20' }]}
                       >
                         <Ionicons name="share-social" size={14} color={colors.accent} />
+                      </TouchableOpacity>
+                      <TouchableOpacity
+                        onPress={() => handleReportHatim(hatim)}
+                        accessibilityLabel={t('hatim.report')}
+                        style={[styles.inviteIconBtn, { backgroundColor: colors.border }]}
+                      >
+                        <Ionicons name="flag-outline" size={14} color={colors.textSecondary} />
                       </TouchableOpacity>
                     </View>
                   </View>
@@ -642,6 +765,7 @@ export default function HatimScreen() {
               placeholder={t('hatim.namePlaceholder')}
               placeholderTextColor={colors.textMuted}
               value={userName}
+              maxLength={60}
               onChangeText={setUserName}
             />
           </View>
@@ -662,15 +786,23 @@ export default function HatimScreen() {
           )}
 
           <ScrollView contentContainerStyle={styles.juzListContent}>
+            {sharedHatimDetails.length > 0 && (
+              <Text style={{ color: colors.textSecondary, fontSize: 12, marginBottom: Spacing.sm }}>
+                {t('hatim.tapNameHint')}
+              </Text>
+            )}
             <View style={styles.juzGrid}>
               {Array.from({ length: 30 }, (_, i) => i + 1).map((num) => {
                 const juzDetail = sharedHatimDetails.find(d => d.juz_number === num);
                 const isTaken = !!juzDetail;
+                const holder = juzDetail?.user_name;
+                const hidden = isNameHidden(holder);
+                const canReport = !!holder && !hidden && nameKey(holder) !== nameKey(userName);
                 return (
                   <TouchableOpacity
                     key={num}
-                    onPress={() => !isTaken && handleJoinJuz(num)}
-                    disabled={isTaken}
+                    onPress={() => (isTaken ? canReport && handleReportName(holder) : handleJoinJuz(num))}
+                    disabled={isTaken && !canReport}
                     style={[
                       styles.juzBox,
                       { 
@@ -681,7 +813,7 @@ export default function HatimScreen() {
                   >
                     <Text style={[styles.juzNum, { color: isTaken ? colors.textMuted : colors.primary }]}>{num}</Text>
                     {isTaken ? (
-                      <Text style={styles.takenText} numberOfLines={1}>{juzDetail.user_name}</Text>
+                      <Text style={styles.takenText} numberOfLines={1}>{hidden ? '—' : holder}</Text>
                     ) : (
                       <Text style={[styles.juzAction, { color: colors.success }]}>{t('hatim.takeJuz')}</Text>
                     )}
@@ -709,6 +841,7 @@ export default function HatimScreen() {
                 style={[styles.nameInput, { backgroundColor: colors.background, color: colors.text, borderColor: colors.border }]}
                 placeholder={t('hatim.hatimTitlePlaceholder')}
                 value={newHatimTitle}
+                maxLength={120}
                 onChangeText={setNewHatimTitle}
                 autoFocus
               />

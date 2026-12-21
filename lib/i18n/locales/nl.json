@@ -71,9 +71,24 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Melden",
+    "hide": "Verbergen",
+    "reportTitle": "Deze khatm melden?",
+    "rulesTitle": "Regels voor delen",
+    "rulesBody": "Anderen zien de titel en je naam. Beledigende, onfatsoenlijke of reclame-inhoud wordt niet getolereerd en wordt verwijderd.",
+    "rulesAccept": "Akkoord",
+    "objectionable": "Deze tekst is niet toegestaan. Kies een andere.",
+    "reportUserTitle": "Deze deelnemer melden?",
+    "blockUser": "Blokkeren",
+    "showHidden": "Verborgen tonen",
+    "tapNameHint": "Tik op een naam om te melden of te blokkeren.",
+    "inviteFriendsBtn": "Vrienden uitnodigen",
+    "shareProgressBtn": "Voortgang delen"
   },
   "settings": {
+    "notificationSound": "Meldingsgeluid",
+    "testNotification": "Melding testen",
     "title": "Instellingen",
     "notifications": "Meldingen",
     "language": "Taal",
@@ -104,14 +119,17 @@
       "medina": "Medina Adhan",
       "egypt": "Egyptische Adhan"
     },
-    "fasting": "Vasten op maandag en donderdag"
+    "fasting": "Vasten op maandag en donderdag",
+    "privacy": "Privacybeleid",
+    "testSound": "Gekozen adhan testen"
   },
   "common": {
     "cancel": "Annuleren",
     "save": "Opslaan",
     "close": "Sluiten",
     "search": "Zoeken...",
-    "errorGeneric": "Er is iets misgegaan."
+    "errorGeneric": "Er is iets misgegaan.",
+    "retry": "Opnieuw proberen"
   },
   "esma": {
     "title": "Namen van Allah",
@@ -156,12 +174,17 @@
     },
     "sourceLabel": "Bron",
     "cardSlogan": "Gebedstijden & Koranlezing",
-    "cardFooter": "Gratis op Google Play"
+    "cardFooter": "Gratis op Google Play",
+    "cardFooterIos": "Gratis in de App Store"
   },
   "splash": {
     "subtitle": "Gebedstijden, khatm en dua samen"
   },
   "notifications": {
+    "testTitle": "Testmelding",
+    "testBody": "Zo komen de meldingen voor de gebedstijden binnen.",
+    "refreshTitle": "Houd je gebedsmeldingen aan",
+    "refreshBody": "Open de app om meldingen voor de gebedstijden te blijven ontvangen.",
     "dailyDuaTitle": "🤲 Dua van de Dag",
     "dailyDuaBody": "{{title}} — tik om te lezen",
     "eveningTitle": "Ezan Vakti + Hatim",
@@ -178,7 +201,10 @@
     "religiousEid": "Eid Mubarak! Vergeet niet je dierbaren te groeten ✨",
     "religiousOther": "Vandaag is een gezegende dag. Denk eraan met een smeekbede 🤲",
     "fastingTitle": "🌙 Morgen vrijwillig vasten",
-    "fastingBody": "Maak je intentie en mis de suhoor niet voor het vasten op maandag en donderdag."
+    "fastingBody": "Maak je intentie en mis de suhoor niet voor het vasten op maandag en donderdag.",
+    "prayerPreReminderTitle": "{{prayer}} over {{minutes}} min",
+    "prayerPreReminderBody": "Nog {{minutes}} minuten tot {{prayer}} in {{city}}.",
+    "verseTitle": "Vers van de dag"
   },
   "ramadan": {
     "badge": "RAMADAN",

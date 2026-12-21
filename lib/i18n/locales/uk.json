@@ -71,9 +71,24 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Поскаржитися",
+    "hide": "Приховати",
+    "reportTitle": "Поскаржитися на цей хатм?",
+    "rulesTitle": "Правила поширення",
+    "rulesBody": "Назву та ваше ім’я бачать інші. Образливий, непристойний чи рекламний вміст не допускається і буде видалений.",
+    "rulesAccept": "Погоджуюсь",
+    "objectionable": "Такий текст не дозволений. Введіть інший.",
+    "reportUserTitle": "Поскаржитися на цього учасника?",
+    "blockUser": "Заблокувати",
+    "showHidden": "Показати приховане",
+    "tapNameHint": "Торкніться імені, щоб поскаржитися або заблокувати.",
+    "inviteFriendsBtn": "Запросити друзів",
+    "shareProgressBtn": "Поділитися поступом"
   },
   "settings": {
+    "notificationSound": "Звук сповіщення",
+    "testNotification": "Перевірити сповіщення",
     "title": "Налаштування",
     "notifications": "Сповіщення",
     "language": "Мова",
@@ -104,14 +119,17 @@
       "medina": "Мединський азан",
       "egypt": "Єгипетський азан"
     },
-    "fasting": "Піст у понеділок і четвер"
+    "fasting": "Піст у понеділок і четвер",
+    "privacy": "Політика конфіденційності",
+    "testSound": "Перевірити вибраний азан"
   },
   "common": {
     "cancel": "Скасувати",
     "save": "Зберегти",
     "close": "Закрити",
     "search": "Пошук...",
-    "errorGeneric": "Щось пішло не так."
+    "errorGeneric": "Щось пішло не так.",
+    "retry": "Спробувати ще"
   },
   "esma": {
     "title": "Імена Аллага",
@@ -156,12 +174,17 @@
     },
     "sourceLabel": "Джерело",
     "cardSlogan": "Час намазу та хатм Корану",
-    "cardFooter": "Безкоштовно в Google Play"
+    "cardFooter": "Безкоштовно в Google Play",
+    "cardFooterIos": "Безкоштовно в App Store"
   },
   "splash": {
     "subtitle": "Час намазу, хатм і дуа в одному додатку"
   },
   "notifications": {
+    "testTitle": "Тестове сповіщення",
+    "testBody": "Так надходитимуть сповіщення про час намазу.",
+    "refreshTitle": "Залиште сповіщення увімкненими",
+    "refreshBody": "Відкрийте застосунок, щоб і надалі отримувати сповіщення про намаз.",
     "dailyDuaTitle": "🤲 Дуа дня",
     "dailyDuaBody": "{{title}} — натисніть, щоб прочитати",
     "eveningTitle": "Ezan Vakti + Hatim",
@@ -178,7 +201,10 @@
     "religiousEid": "Ід мубарак! Не забудьте привітати рідних ✨",
     "religiousOther": "Сьогодні благословенний день. Згадайте про нього в дуа 🤲",
     "fastingTitle": "🌙 Завтра бажаний піст",
-    "fastingBody": "Зробіть намір і не пропустіть сухур перед постом у понеділок і четвер."
+    "fastingBody": "Зробіть намір і не пропустіть сухур перед постом у понеділок і четвер.",
+    "prayerPreReminderTitle": "{{prayer}} через {{minutes}} хв",
+    "prayerPreReminderBody": "До {{prayer}} у місті {{city}} залишилося {{minutes}} хвилин.",
+    "verseTitle": "Аят дня"
   },
   "ramadan": {
     "badge": "РАМАДАН",

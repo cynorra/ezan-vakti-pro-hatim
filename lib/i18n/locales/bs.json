@@ -71,9 +71,24 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Prijavi",
+    "hide": "Sakrij",
+    "reportTitle": "Prijaviti ovu hatmu?",
+    "rulesTitle": "Pravila dijeljenja",
+    "rulesBody": "Naslov i vaše ime vide i drugi. Uvredljiv, nepristojan ili reklamni sadržaj nije dozvoljen i bit će uklonjen.",
+    "rulesAccept": "Prihvatam",
+    "objectionable": "Ovaj tekst nije dozvoljen. Izaberite drugi.",
+    "reportUserTitle": "Prijaviti ovog učesnika?",
+    "blockUser": "Blokiraj",
+    "showHidden": "Prikaži skriveno",
+    "tapNameHint": "Dodirnite ime da ga prijavite ili blokirate.",
+    "inviteFriendsBtn": "Pozovi prijatelje",
+    "shareProgressBtn": "Podijeli napredak"
   },
   "settings": {
+    "notificationSound": "Zvuk obavijesti",
+    "testNotification": "Isprobaj obavijest",
     "title": "Postavke",
     "notifications": "Obavještenja",
     "language": "Jezik",
@@ -104,7 +119,9 @@
       "medina": "Medini ezan",
       "egypt": "Egipatski ezan"
     },
-    "fasting": "Post ponedjeljkom i četvrtkom"
+    "fasting": "Post ponedjeljkom i četvrtkom",
+    "privacy": "Politika privatnosti",
+    "testSound": "Isprobaj odabrani ezan"
   },
   "qibla": {
     "title": "KIBLA KOMPAS",
@@ -121,7 +138,8 @@
     "save": "Sačuvaj",
     "close": "Zatvori",
     "search": "Pretraži...",
-    "errorGeneric": "Došlo je do greške."
+    "errorGeneric": "Došlo je do greške.",
+    "retry": "Pokušaj ponovo"
   },
   "esma": {
     "title": "Allahova lijepa imena",
@@ -156,12 +174,17 @@
     },
     "sourceLabel": "Izvor",
     "cardSlogan": "Vaktija i praćenje hatme",
-    "cardFooter": "Besplatno na Google Playu"
+    "cardFooter": "Besplatno na Google Playu",
+    "cardFooterIos": "Besplatno na App Storeu"
   },
   "splash": {
     "subtitle": "Vaktija, hatma i dove na jednom mjestu"
   },
   "notifications": {
+    "testTitle": "Probna obavijest",
+    "testBody": "Ovako će stizati obavijesti o namaskim vremenima.",
+    "refreshTitle": "Neka obavijesti nastave stizati",
+    "refreshBody": "Otvorite aplikaciju kako bi obavijesti o namazu nastavile stizati.",
     "dailyDuaTitle": "🤲 Dova dana",
     "dailyDuaBody": "{{title}} — dodirnite za čitanje",
     "eveningTitle": "Ezan Vakti + Hatim",
@@ -178,7 +201,10 @@
     "religiousEid": "Bajram šerif mubarek olsun! Ne zaboravite se javiti najmilijima ✨",
     "religiousOther": "Danas je mubarek dan. Sjetite ga se dovom 🤲",
     "fastingTitle": "🌙 Sutra je dobrovoljni post",
-    "fastingBody": "Donesite nijet i ne propustite sehur za post ponedjeljkom i četvrtkom."
+    "fastingBody": "Donesite nijet i ne propustite sehur za post ponedjeljkom i četvrtkom.",
+    "prayerPreReminderTitle": "{{prayer}} za {{minutes}} min",
+    "prayerPreReminderBody": "Još {{minutes}} minuta do {{prayer}} u mjestu {{city}}.",
+    "verseTitle": "Ajet dana"
   },
   "ramadan": {
     "badge": "RAMAZAN",

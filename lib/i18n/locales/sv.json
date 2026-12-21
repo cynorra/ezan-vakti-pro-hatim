@@ -71,9 +71,24 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Rapportera",
+    "hide": "Dölj",
+    "reportTitle": "Rapportera denna khatm?",
+    "rulesTitle": "Regler för delning",
+    "rulesBody": "Andra kan se titeln och ditt namn. Kränkande, oanständigt eller reklaminnehåll tolereras inte och tas bort.",
+    "rulesAccept": "Jag godkänner",
+    "objectionable": "Den här texten är inte tillåten. Välj en annan.",
+    "reportUserTitle": "Rapportera den här deltagaren?",
+    "blockUser": "Blockera",
+    "showHidden": "Visa dolda",
+    "tapNameHint": "Tryck på ett namn för att rapportera eller blockera.",
+    "inviteFriendsBtn": "Bjud in vänner",
+    "shareProgressBtn": "Dela framsteg"
   },
   "settings": {
+    "notificationSound": "Aviseringsljud",
+    "testNotification": "Testa aviseringen",
     "title": "Inställningar",
     "notifications": "Aviseringar",
     "language": "Språk",
@@ -104,14 +119,17 @@
       "medina": "Medina Adhan",
       "egypt": "Egyptisk Adhan"
     },
-    "fasting": "Fasta måndag och torsdag"
+    "fasting": "Fasta måndag och torsdag",
+    "privacy": "Integritetspolicy",
+    "testSound": "Testa valt böneutrop"
   },
   "common": {
     "cancel": "Avbryt",
     "save": "Spara",
     "close": "Stäng",
     "search": "Sök...",
-    "errorGeneric": "Något gick fel."
+    "errorGeneric": "Något gick fel.",
+    "retry": "Försök igen"
   },
   "esma": {
     "title": "Allahs namn",
@@ -156,12 +174,17 @@
     },
     "sourceLabel": "Källa",
     "cardSlogan": "Bönetider & koranläsning",
-    "cardFooter": "Gratis på Google Play"
+    "cardFooter": "Gratis på Google Play",
+    "cardFooterIos": "Gratis i App Store"
   },
   "splash": {
     "subtitle": "Bönestunder, khatm och dua på ett ställe"
   },
   "notifications": {
+    "testTitle": "Testavisering",
+    "testBody": "Så här kommer aviseringarna om bönetider.",
+    "refreshTitle": "Behåll dina böneaviseringar",
+    "refreshBody": "Öppna appen för att fortsätta få aviseringar om bönetider.",
     "dailyDuaTitle": "🤲 Dagens dua",
     "dailyDuaBody": "{{title}} – tryck för att läsa",
     "eveningTitle": "Ezan Vakti + Hatim",
@@ -178,7 +201,10 @@
     "religiousEid": "Eid Mubarak! Glöm inte att höra av dig till dina nära ✨",
     "religiousOther": "I dag är en välsignad dag. Minns den med en bön 🤲",
     "fastingTitle": "🌙 Frivillig fasta i morgon",
-    "fastingBody": "Gör din avsikt och missa inte suhur inför måndags- och torsdagsfastan."
+    "fastingBody": "Gör din avsikt och missa inte suhur inför måndags- och torsdagsfastan.",
+    "prayerPreReminderTitle": "{{prayer}} om {{minutes}} min",
+    "prayerPreReminderBody": "{{minutes}} minuter kvar till {{prayer}} i {{city}}.",
+    "verseTitle": "Dagens vers"
   },
   "ramadan": {
     "badge": "RAMADAN",

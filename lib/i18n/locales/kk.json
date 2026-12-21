@@ -71,9 +71,24 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Шағымдану",
+    "hide": "Жасыру",
+    "reportTitle": "Бұл хатымға шағымданасыз ба?",
+    "rulesTitle": "Бөлісу ережелері",
+    "rulesBody": "Тақырып пен атыңыз басқаларға көрінеді. Балағат, әдепсіз немесе жарнамалық мазмұнға жол берілмейді; ол өшіріледі.",
+    "rulesAccept": "Келісемін",
+    "objectionable": "Бұл мәтінге рұқсат жоқ. Басқасын жазыңыз.",
+    "reportUserTitle": "Бұл қатысушыға шағымдану керек пе?",
+    "blockUser": "Бұғаттау",
+    "showHidden": "Жасырылғандарды көрсету",
+    "tapNameHint": "Шағымдану немесе бұғаттау үшін есімді басыңыз.",
+    "inviteFriendsBtn": "Достарды шақыру",
+    "shareProgressBtn": "Барысын бөлісу"
   },
   "settings": {
+    "notificationSound": "Хабарлама дыбысы",
+    "testNotification": "Хабарламаны тексеру",
     "title": "Параметрлер",
     "notifications": "Хабарландырулар",
     "language": "Тіл",
@@ -104,7 +119,9 @@
       "medina": "Медине азаны",
       "egypt": "Мысыр азаны"
     },
-    "fasting": "Дүйсенбі-бейсенбі оразасы"
+    "fasting": "Дүйсенбі-бейсенбі оразасы",
+    "privacy": "Құпиялылық саясаты",
+    "testSound": "Таңдалған азанды тыңдау"
   },
   "qibla": {
     "title": "ҚИБЛА КОМПАСЫ",
@@ -121,7 +138,8 @@
     "save": "Сақтау",
     "close": "Жабу",
     "search": "Іздеу...",
-    "errorGeneric": "Бір кінәрат орын алды."
+    "errorGeneric": "Бір кінәрат орын алды.",
+    "retry": "Қайталау"
   },
   "esma": {
     "title": "Алланың есімдері",
@@ -156,12 +174,17 @@
     },
     "sourceLabel": "Дереккөз",
     "cardSlogan": "Намаз уақыттары және хатым",
-    "cardFooter": "Google Play-де тегін"
+    "cardFooter": "Google Play-де тегін",
+    "cardFooterIos": "App Store-да тегін"
   },
   "splash": {
     "subtitle": "Намаз уақыттары, хатым және дұғалар бір жерде"
   },
   "notifications": {
+    "testTitle": "Сынақ хабарламасы",
+    "testBody": "Намаз уақыты туралы хабарламалар осылай келеді.",
+    "refreshTitle": "Намаз хабарламалары жалғассын",
+    "refreshBody": "Намаз уақыты туралы хабарламалар келуі үшін қолданбаны ашыңыз.",
     "dailyDuaTitle": "🤲 Күн дұғасы",
     "dailyDuaBody": "{{title}} — оқу үшін түртіңіз",
     "eveningTitle": "Ezan Vakti + Hatim",
@@ -178,7 +201,10 @@
     "religiousEid": "Айт мүбәрак! Жақындарыңызды ұмытпаңыз ✨",
     "religiousOther": "Бүгін берекелі күн. Оны дұғамен еске алыңыз 🤲",
     "fastingTitle": "🌙 Ертең нәпіл ораза",
-    "fastingBody": "Дүйсенбі мен бейсенбі оразасына ниет етіп, сәресіні қалдырмаңыз."
+    "fastingBody": "Дүйсенбі мен бейсенбі оразасына ниет етіп, сәресіні қалдырмаңыз.",
+    "prayerPreReminderTitle": "{{prayer}}: {{minutes}} минут қалды",
+    "prayerPreReminderBody": "{{city}}: {{prayer}} уақытына {{minutes}} минут қалды.",
+    "verseTitle": "Күннің аяты"
   },
   "ramadan": {
     "badge": "РАМАЗАН",

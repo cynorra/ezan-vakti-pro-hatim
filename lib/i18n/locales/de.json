@@ -71,9 +71,24 @@
     "eidShareBtn": "Festgrüße teilen",
     "kandilCardTitle": "Gesegnete Nacht",
     "kandilCardDesc": "Mögen deine Gebete in dieser gesegneten Nacht erhört werden.",
-    "kandilShareBtn": "Segenswünsche teilen"
+    "kandilShareBtn": "Segenswünsche teilen",
+    "report": "Melden",
+    "hide": "Ausblenden",
+    "reportTitle": "Diesen Hatim melden?",
+    "rulesTitle": "Regeln zum Teilen",
+    "rulesBody": "Titel und dein Name sind für andere sichtbar. Beleidigende, anstößige oder werbliche Inhalte werden nicht geduldet und entfernt.",
+    "rulesAccept": "Ich stimme zu",
+    "objectionable": "Dieser Text ist nicht erlaubt. Bitte wähle einen anderen.",
+    "reportUserTitle": "Diesen Teilnehmer melden?",
+    "blockUser": "Blockieren",
+    "showHidden": "Ausgeblendete anzeigen",
+    "tapNameHint": "Tippe auf einen Namen, um ihn zu melden oder zu blockieren.",
+    "inviteFriendsBtn": "Freunde einladen",
+    "shareProgressBtn": "Fortschritt teilen"
   },
   "settings": {
+    "notificationSound": "Benachrichtigungston",
+    "testNotification": "Benachrichtigung testen",
     "title": "Einstellungen",
     "notifications": "Benachrichtigungen",
     "language": "Sprache",
@@ -104,14 +119,17 @@
       "medina": "Medina-Adhan",
       "egypt": "Ägyptischer Adhan"
     },
-    "fasting": "Fasten montags und donnerstags"
+    "fasting": "Fasten montags und donnerstags",
+    "privacy": "Datenschutzerklärung",
+    "testSound": "Gewählten Gebetsruf testen"
   },
   "common": {
     "cancel": "Abbrechen",
     "save": "Speichern",
     "close": "Schließen",
     "search": "Suchen...",
-    "errorGeneric": "Etwas ist schiefgelaufen."
+    "errorGeneric": "Etwas ist schiefgelaufen.",
+    "retry": "Erneut versuchen"
   },
   "esma": {
     "title": "Namen Allahs",
@@ -156,12 +174,17 @@
     },
     "sourceLabel": "Quelle",
     "cardSlogan": "Gebetszeiten & Koran-Tracker",
-    "cardFooter": "Kostenlos bei Google Play"
+    "cardFooter": "Kostenlos bei Google Play",
+    "cardFooterIos": "Kostenlos im App Store"
   },
   "splash": {
     "subtitle": "Gebetszeiten, Khatm und Dua an einem Ort"
   },
   "notifications": {
+    "testTitle": "Testbenachrichtigung",
+    "testBody": "So erhältst du die Benachrichtigungen zu den Gebetszeiten.",
+    "refreshTitle": "Gebetserinnerungen fortsetzen",
+    "refreshBody": "Öffne die App, damit du weiter an die Gebetszeiten erinnert wirst.",
     "dailyDuaTitle": "🤲 Dua des Tages",
     "dailyDuaBody": "{{title}} — zum Lesen tippen",
     "eveningTitle": "Ezan Vakti + Hatim",
@@ -178,7 +201,10 @@
     "religiousEid": "Eid Mubarak! Denk daran, dich bei deinen Lieben zu melden ✨",
     "religiousOther": "Heute ist ein gesegneter Tag. Gedenke seiner im Bittgebet 🤲",
     "fastingTitle": "🌙 Morgen freiwilliges Fasten",
-    "fastingBody": "Fasse die Absicht und verpasse den Sahur für das Montags- und Donnerstagsfasten nicht."
+    "fastingBody": "Fasse die Absicht und verpasse den Sahur für das Montags- und Donnerstagsfasten nicht.",
+    "prayerPreReminderTitle": "{{prayer}} in {{minutes}} Min.",
+    "prayerPreReminderBody": "Noch {{minutes}} Minuten bis {{prayer}} in {{city}}.",
+    "verseTitle": "Vers des Tages"
   },
   "ramadan": {
     "badge": "RAMADAN",

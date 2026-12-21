@@ -30,7 +30,7 @@ export default function EsmaulHusnaScreen() {
           headerShadowVisible: false,
           headerLeft: () => (
             <TouchableOpacity onPress={() => router.back()} style={{ marginLeft: Platform.OS === 'ios' ? 0 : 16 }}>
-              <Ionicons name="arrow-back" size={24} color="#ffffff" />
+              <Ionicons name="arrow-back" size={24} color={Platform.OS === 'ios' ? colors.primary : '#ffffff'} />
             </TouchableOpacity>
           )
         }} 

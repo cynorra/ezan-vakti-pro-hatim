@@ -71,9 +71,24 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Shikoyat qilish",
+    "hide": "Yashirish",
+    "reportTitle": "Ushbu xatm ustidan shikoyat qilinsinmi?",
+    "rulesTitle": "Ulashish qoidalari",
+    "rulesBody": "Sarlavha va ismingiz boshqalarga ko‘rinadi. Haqoratli, odobsiz yoki reklama mazmuni taqiqlanadi va o‘chiriladi.",
+    "rulesAccept": "Roziman",
+    "objectionable": "Bu matnga ruxsat berilmaydi. Boshqasini yozing.",
+    "reportUserTitle": "Bu ishtirokchi haqida shikoyat qilinsinmi?",
+    "blockUser": "Bloklash",
+    "showHidden": "Yashirilganlarni ko‘rsatish",
+    "tapNameHint": "Shikoyat qilish yoki bloklash uchun ism ustiga bosing.",
+    "inviteFriendsBtn": "Do'stlarni taklif qilish",
+    "shareProgressBtn": "Natijani ulashish"
   },
   "settings": {
+    "notificationSound": "Bildirishnoma ovozi",
+    "testNotification": "Bildirishnomani sinash",
     "title": "Sozlamalar",
     "notifications": "Bildirishnomalar",
     "language": "Til",
@@ -104,7 +119,9 @@
       "medina": "Madina azon",
       "egypt": "Misr azon"
     },
-    "fasting": "Dushanba-payshanba ro‘zasi"
+    "fasting": "Dushanba-payshanba ro‘zasi",
+    "privacy": "Maxfiylik siyosati",
+    "testSound": "Tanlangan azonni tekshirish"
   },
   "qibla": {
     "title": "QIBLA KOMPASI",
@@ -121,7 +138,8 @@
     "save": "Saqlash",
     "close": "Yopish",
     "search": "Qidirish...",
-    "errorGeneric": "Nimadir xato ketdi."
+    "errorGeneric": "Nimadir xato ketdi.",
+    "retry": "Qayta urinish"
   },
   "esma": {
     "title": "Allohning ismlari",
@@ -156,12 +174,17 @@
     },
     "sourceLabel": "Manba",
     "cardSlogan": "Namoz vaqtlari va xatm kuzatuvi",
-    "cardFooter": "Google Play'da bepul"
+    "cardFooter": "Google Play'da bepul",
+    "cardFooterIos": "App Store'da bepul"
   },
   "splash": {
     "subtitle": "Namoz vaqtlari, xatm va duolar bitta ilovada"
   },
   "notifications": {
+    "testTitle": "Sinov bildirishnomasi",
+    "testBody": "Namoz vaqti bildirishnomalari shunday keladi.",
+    "refreshTitle": "Namoz eslatmalari davom etsin",
+    "refreshBody": "Namoz vaqti bildirishnomalarini olishda davom etish uchun ilovani oching.",
     "dailyDuaTitle": "🤲 Kunning duosi",
     "dailyDuaBody": "{{title}} — o'qish uchun bosing",
     "eveningTitle": "Ezan Vakti + Hatim",
@@ -178,7 +201,10 @@
     "religiousEid": "Hayit muborak! Yaqinlaringizni yo‘qlashni unutmang ✨",
     "religiousOther": "Bugun muborak kun. Uni duo bilan yod eting 🤲",
     "fastingTitle": "🌙 Ertaga nafl ro‘za",
-    "fastingBody": "Dushanba va payshanba ro‘zasi uchun niyat qiling, saharlikni qoldirmang."
+    "fastingBody": "Dushanba va payshanba ro‘zasi uchun niyat qiling, saharlikni qoldirmang.",
+    "prayerPreReminderTitle": "{{prayer}}: {{minutes}} daqiqa qoldi",
+    "prayerPreReminderBody": "{{city}}: {{prayer}} vaqtiga {{minutes}} daqiqa qoldi.",
+    "verseTitle": "Kun oyati"
   },
   "ramadan": {
     "badge": "RAMAZON",

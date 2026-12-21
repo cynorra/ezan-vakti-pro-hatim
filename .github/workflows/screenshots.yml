@@ -1,0 +1,67 @@
+name: iOS store screenshots
+
+# Push to store-shots: builds a simulator app in screenshot mode and captures 6.9" images.
+on:
+  push:
+    branches: [store-shots]
+
+jobs:
+  shots:
+    runs-on: macos-26
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --legacy-peer-deps
+      - name: Select Xcode 26
+        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -n1)/Contents/Developer"
+      - name: Generate Xcode project
+        run: |
+          npx expo prebuild --platform ios --clean --no-install
+          cd ios && pod install
+      - name: Build for the simulator
+        env:
+          EXPO_PUBLIC_SCREENSHOTS: "1"
+          EXPO_PUBLIC_SUPABASE_URL: ${{ secrets.EXPO_PUBLIC_SUPABASE_URL }}
+          EXPO_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.EXPO_PUBLIC_SUPABASE_ANON_KEY }}
+        run: |
+          WS=$(ls -d ios/*.xcworkspace)
+          mkdir -p build
+          xcodebuild build -workspace "$WS" -scheme "$(basename "$WS" .xcworkspace)" -configuration Release \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath build/dd \
+            ARCHS=arm64 CODE_SIGNING_ALLOWED=NO CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES=YES \
+            > build/xcodebuild.log 2>&1 || { grep -n "error:" build/xcodebuild.log | head -30; exit 1; }
+      - name: Capture
+        run: |
+          set -e
+          APP=$(ls -d build/dd/Build/Products/Release-iphonesimulator/*.app | head -1)
+          UDID=$(xcrun simctl create shots "iPhone 17 Pro Max")
+          xcrun simctl boot "$UDID"
+          xcrun simctl bootstatus "$UDID"
+          xcrun simctl status_bar "$UDID" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4
+          xcrun simctl location "$UDID" set 41.0082,28.9784
+          names=(1-vakitler 2-hatim 3-dua 4-zikirmatik 5-kible 6-kuran)
+          for lang in tr:tr_TR en:en_US; do
+            code=${lang%:*}; mkdir -p shots/$code
+            xcrun simctl uninstall "$UDID" com.cynnora.ezanvakti || true
+            xcrun simctl install "$UDID" "$APP"
+            xcrun simctl privacy "$UDID" grant location com.cynnora.ezanvakti
+            # The first launch after install is slow and would shift the timetable.
+            xcrun simctl launch "$UDID" com.cynnora.ezanvakti -AppleLanguages "($code)" -AppleLocale ${lang#*:}
+            sleep 45
+            xcrun simctl terminate "$UDID" com.cynnora.ezanvakti
+            xcrun simctl launch "$UDID" com.cynnora.ezanvakti -AppleLanguages "($code)" -AppleLocale ${lang#*:}
+            # Absolute timetable: the screenshot command itself takes a while.
+            start=$(date +%s)
+            for i in 0 1 2 3 4 5; do
+              wait=$(( start + 13 + i * 20 - $(date +%s) )); [ $wait -gt 0 ] && sleep $wait
+              xcrun simctl io "$UDID" screenshot "shots/$code/${names[$i]}.png"
+            done
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ios-screenshots
+          path: shots

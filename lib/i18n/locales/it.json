@@ -71,9 +71,24 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Segnala",
+    "hide": "Nascondi",
+    "reportTitle": "Segnalare questo khatm?",
+    "rulesTitle": "Regole di condivisione",
+    "rulesBody": "Il titolo e il tuo nome sono visibili agli altri. Non sono tollerati contenuti offensivi, indecenti o pubblicitari; vengono rimossi.",
+    "rulesAccept": "Accetto",
+    "objectionable": "Questo testo non è consentito. Scegline un altro.",
+    "reportUserTitle": "Segnalare questo partecipante?",
+    "blockUser": "Blocca",
+    "showHidden": "Mostra nascosti",
+    "tapNameHint": "Tocca un nome per segnalarlo o bloccarlo.",
+    "inviteFriendsBtn": "Invita amici",
+    "shareProgressBtn": "Condividi i progressi"
   },
   "settings": {
+    "notificationSound": "Suono di notifica",
+    "testNotification": "Prova la notifica",
     "title": "Impostazioni",
     "notifications": "Notifiche",
     "language": "Lingua",
@@ -104,14 +119,17 @@
       "medina": "Adhan di Medina",
       "egypt": "Adhan egiziano"
     },
-    "fasting": "Digiuno del lunedì e giovedì"
+    "fasting": "Digiuno del lunedì e giovedì",
+    "privacy": "Informativa sulla privacy",
+    "testSound": "Prova l’adhan selezionato"
   },
   "common": {
     "cancel": "Annulla",
     "save": "Salva",
     "close": "Chiudi",
     "search": "Cerca...",
-    "errorGeneric": "Qualcosa è andato storto."
+    "errorGeneric": "Qualcosa è andato storto.",
+    "retry": "Riprova"
   },
   "esma": {
     "title": "Nomi di Allah",
@@ -156,12 +174,17 @@
     },
     "sourceLabel": "Fonte",
     "cardSlogan": "Orari di preghiera e Corano",
-    "cardFooter": "Gratis su Google Play"
+    "cardFooter": "Gratis su Google Play",
+    "cardFooterIos": "Gratis su App Store"
   },
   "splash": {
     "subtitle": "Orari di preghiera, khatm e dua insieme"
   },
   "notifications": {
+    "testTitle": "Notifica di prova",
+    "testBody": "Le notifiche degli orari di preghiera arriveranno così.",
+    "refreshTitle": "Continua a ricevere gli avvisi",
+    "refreshBody": "Apri l’app per continuare a ricevere le notifiche di preghiera.",
     "dailyDuaTitle": "🤲 Dua del giorno",
     "dailyDuaBody": "{{title}} — tocca per leggere",
     "eveningTitle": "Ezan Vakti + Hatim",
@@ -178,7 +201,10 @@
     "religiousEid": "Eid Mubarak! Ricordati di sentire i tuoi cari ✨",
     "religiousOther": "Oggi è un giorno benedetto. Ricordalo con una supplica 🤲",
     "fastingTitle": "🌙 Domani digiuno volontario",
-    "fastingBody": "Formula l'intenzione e non saltare il suhur per il digiuno del lunedì e giovedì."
+    "fastingBody": "Formula l'intenzione e non saltare il suhur per il digiuno del lunedì e giovedì.",
+    "prayerPreReminderTitle": "{{prayer}} tra {{minutes}} min",
+    "prayerPreReminderBody": "Mancano {{minutes}} minuti a {{prayer}} a {{city}}.",
+    "verseTitle": "Versetto del giorno"
   },
   "ramadan": {
     "badge": "RAMADAN",

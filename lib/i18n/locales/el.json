@@ -71,9 +71,24 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Αναφορά",
+    "hide": "Απόκρυψη",
+    "reportTitle": "Να γίνει αναφορά αυτού του χατίμ;",
+    "rulesTitle": "Κανόνες κοινοποίησης",
+    "rulesBody": "Ο τίτλος και το όνομά σας είναι ορατά σε άλλους. Δεν γίνεται ανεκτό προσβλητικό, ακατάλληλο ή διαφημιστικό περιεχόμενο· αφαιρείται.",
+    "rulesAccept": "Συμφωνώ",
+    "objectionable": "Αυτό το κείμενο δεν επιτρέπεται. Επιλέξτε άλλο.",
+    "reportUserTitle": "Να αναφερθεί αυτός ο συμμετέχων;",
+    "blockUser": "Αποκλεισμός",
+    "showHidden": "Εμφάνιση κρυφών",
+    "tapNameHint": "Πατήστε ένα όνομα για αναφορά ή αποκλεισμό.",
+    "inviteFriendsBtn": "Πρόσκληση φίλων",
+    "shareProgressBtn": "Κοινοποίηση προόδου"
   },
   "settings": {
+    "notificationSound": "Ήχος ειδοποίησης",
+    "testNotification": "Δοκιμή ειδοποίησης",
     "title": "Ρυθμίσεις",
     "notifications": "Ειδοποιήσεις",
     "language": "Γλώσσα",
@@ -104,14 +119,17 @@
       "medina": "Adhan Μεδίνας",
       "egypt": "Αιγυπτιακός Adhan"
     },
-    "fasting": "Νηστεία Δευτέρας και Πέμπτης"
+    "fasting": "Νηστεία Δευτέρας και Πέμπτης",
+    "privacy": "Πολιτική απορρήτου",
+    "testSound": "Δοκιμή του επιλεγμένου αζάν"
   },
   "common": {
     "cancel": "Ακύρωση",
     "save": "Αποθήκευση",
     "close": "Κλείσιμο",
     "search": "Αναζήτηση...",
-    "errorGeneric": "Κάτι πήγε στραβά."
+    "errorGeneric": "Κάτι πήγε στραβά.",
+    "retry": "Δοκιμή ξανά"
   },
   "esma": {
     "title": "Τα Ονόματα του Αλλάχ",
@@ -156,12 +174,17 @@
     },
     "sourceLabel": "Πηγή",
     "cardSlogan": "Ώρες προσευχής & Κοράνι",
-    "cardFooter": "Δωρεάν στο Google Play"
+    "cardFooter": "Δωρεάν στο Google Play",
+    "cardFooterIos": "Δωρεάν στο App Store"
   },
   "splash": {
     "subtitle": "Ώρες προσευχής, χάτμ και ντούα μαζί"
   },
   "notifications": {
+    "testTitle": "Δοκιμαστική ειδοποίηση",
+    "testBody": "Έτσι θα λαμβάνετε τις ειδοποιήσεις για τις ώρες προσευχής.",
+    "refreshTitle": "Συνέχιση ειδοποιήσεων",
+    "refreshBody": "Ανοίξτε την εφαρμογή για να συνεχίσετε να λαμβάνετε ειδοποιήσεις προσευχής.",
     "dailyDuaTitle": "🤲 Ντούα της Ημέρας",
     "dailyDuaBody": "{{title}} — πατήστε για ανάγνωση",
     "eveningTitle": "Ezan Vakti + Hatim",
@@ -178,7 +201,10 @@
     "religiousEid": "Eid Mubarak! Μην ξεχάσετε τους αγαπημένους σας ✨",
     "religiousOther": "Σήμερα είναι ευλογημένη ημέρα. Θυμηθείτε τη με μια δέηση 🤲",
     "fastingTitle": "🌙 Αύριο προαιρετική νηστεία",
-    "fastingBody": "Κάντε την πρόθεσή σας και μη χάσετε το σουχούρ για τη νηστεία Δευτέρας και Πέμπτης."
+    "fastingBody": "Κάντε την πρόθεσή σας και μη χάσετε το σουχούρ για τη νηστεία Δευτέρας και Πέμπτης.",
+    "prayerPreReminderTitle": "{{prayer}} σε {{minutes}} λεπτά",
+    "prayerPreReminderBody": "Απομένουν {{minutes}} λεπτά για {{prayer}} ({{city}}).",
+    "verseTitle": "Εδάφιο της ημέρας"
   },
   "ramadan": {
     "badge": "ΡΑΜΑΖΑΝΙ",

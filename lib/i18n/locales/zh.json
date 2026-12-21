@@ -71,9 +71,24 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "举报",
+    "hide": "隐藏",
+    "reportTitle": "要举报这个诵经接龙吗？",
+    "rulesTitle": "分享规则",
+    "rulesBody": "标题和您的名字会被他人看到。严禁冒犯、不雅或广告内容，此类内容会被删除。",
+    "rulesAccept": "我同意",
+    "objectionable": "该内容不被允许，请换一个。",
+    "reportUserTitle": "举报这位参与者？",
+    "blockUser": "屏蔽",
+    "showHidden": "显示已隐藏内容",
+    "tapNameHint": "点按名字即可举报或屏蔽。",
+    "inviteFriendsBtn": "邀请好友",
+    "shareProgressBtn": "分享进度"
   },
   "settings": {
+    "notificationSound": "通知声音",
+    "testNotification": "测试通知",
     "title": "设置",
     "notifications": "通知",
     "language": "语言",
@@ -104,14 +119,17 @@
       "medina": "麦地那宣礼",
       "egypt": "埃及宣礼"
     },
-    "fasting": "周一和周四斋戒"
+    "fasting": "周一和周四斋戒",
+    "privacy": "隐私政策",
+    "testSound": "试听所选宣礼声"
   },
   "common": {
     "cancel": "取消",
     "save": "保存",
     "close": "关闭",
     "search": "搜索...",
-    "errorGeneric": "出错了，请稍后再试。"
+    "errorGeneric": "出错了，请稍后再试。",
+    "retry": "重试"
   },
   "esma": {
     "title": "真主的尊名",
@@ -156,12 +174,17 @@
     },
     "sourceLabel": "出处",
     "cardSlogan": "礼拜时间与古兰经诵读",
-    "cardFooter": "Google Play 免费下载"
+    "cardFooter": "Google Play 免费下载",
+    "cardFooterIos": "在 App Store 免费下载"
   },
   "splash": {
     "subtitle": "礼拜时间、通读经文与祈祷助手"
   },
   "notifications": {
+    "testTitle": "测试通知",
+    "testBody": "礼拜时间通知将以这种方式送达。",
+    "refreshTitle": "保持礼拜提醒",
+    "refreshBody": "请打开应用，以继续接收礼拜时间通知。",
     "dailyDuaTitle": "🤲 每日祈祷",
     "dailyDuaBody": "{{title}} — 点击阅读",
     "eveningTitle": "Ezan Vakti + Hatim",
@@ -178,7 +201,10 @@
     "religiousEid": "开斋/宰牲节快乐！别忘了问候亲友 ✨",
     "religiousOther": "今天是吉庆之日，请以祈祷铭记 🤲",
     "fastingTitle": "🌙 明天是自愿斋戒日",
-    "fastingBody": "为周一和周四的斋戒立意，别错过封斋饭。"
+    "fastingBody": "为周一和周四的斋戒立意，别错过封斋饭。",
+    "prayerPreReminderTitle": "{{minutes}} 分钟后{{prayer}}",
+    "prayerPreReminderBody": "距{{city}}的{{prayer}}还有 {{minutes}} 分钟。",
+    "verseTitle": "今日经文"
   },
   "ramadan": {
     "badge": "斋月",

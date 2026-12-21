@@ -71,9 +71,24 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "گزارش",
+    "hide": "پنهان کردن",
+    "reportTitle": "این ختم گزارش شود؟",
+    "rulesTitle": "قوانین اشتراک‌گذاری",
+    "rulesBody": "عنوان و نام شما برای دیگران نمایش داده می‌شود. محتوای توهین‌آمیز، ناشایست یا تبلیغاتی پذیرفته نیست و حذف می‌شود.",
+    "rulesAccept": "می‌پذیرم",
+    "objectionable": "این متن مجاز نیست. متن دیگری انتخاب کنید.",
+    "reportUserTitle": "این شرکت‌کننده گزارش شود؟",
+    "blockUser": "مسدود کردن",
+    "showHidden": "نمایش موارد پنهان",
+    "tapNameHint": "برای گزارش یا مسدود کردن، روی یک نام بزنید.",
+    "inviteFriendsBtn": "دعوت از دوستان",
+    "shareProgressBtn": "اشتراک‌گذاری پیشرفت"
   },
   "settings": {
+    "notificationSound": "صدای اعلان",
+    "testNotification": "آزمایش اعلان",
     "title": "تنظیمات",
     "notifications": "اعلان‌ها",
     "language": "زبان",
@@ -104,7 +119,9 @@
       "medina": "اذان مدینه",
       "egypt": "اذان مصری"
     },
-    "fasting": "روزه دوشنبه و پنج‌شنبه"
+    "fasting": "روزه دوشنبه و پنج‌شنبه",
+    "privacy": "سیاست حفظ حریم خصوصی",
+    "testSound": "آزمایش صدای اذان انتخابی"
   },
   "qibla": {
     "title": "قبله‌نما",
@@ -121,7 +138,8 @@
     "save": "ذخیره",
     "close": "بستن",
     "search": "جستجو...",
-    "errorGeneric": "مشکلی پیش آمد."
+    "errorGeneric": "مشکلی پیش آمد.",
+    "retry": "تلاش دوباره"
   },
   "esma": {
     "title": "اسماء الحسنی",
@@ -156,12 +174,17 @@
     },
     "sourceLabel": "منبع",
     "cardSlogan": "اوقات نماز و پیگیری ختم قرآن",
-    "cardFooter": "دانلود رایگان از Google Play"
+    "cardFooter": "دانلود رایگان از Google Play",
+    "cardFooterIos": "رایگان در App Store"
   },
   "splash": {
     "subtitle": "اوقات شرعی، ختم قرآن و ادعیه در یک برنامه"
   },
   "notifications": {
+    "testTitle": "اعلان آزمایشی",
+    "testBody": "اعلان‌های اوقات نماز این‌گونه می‌رسند.",
+    "refreshTitle": "اعلان‌های نماز ادامه یابد",
+    "refreshBody": "برای ادامه دریافت اعلان اوقات نماز، برنامه را باز کنید.",
     "dailyDuaTitle": "🤲 دعای روز",
     "dailyDuaBody": "{{title}} — برای خواندن لمس کنید",
     "eveningTitle": "Ezan Vakti + Hatim",
@@ -178,7 +201,10 @@
     "religiousEid": "عید مبارک! احوال‌پرسی از عزیزان را فراموش نکنید ✨",
     "religiousOther": "امروز روز مبارکی است، با دعا آن را گرامی بدارید 🤲",
     "fastingTitle": "🌙 فردا روزه مستحبی",
-    "fastingBody": "برای روزه دوشنبه و پنج‌شنبه نیت کنید و سحری را از دست ندهید."
+    "fastingBody": "برای روزه دوشنبه و پنج‌شنبه نیت کنید و سحری را از دست ندهید.",
+    "prayerPreReminderTitle": "{{prayer}} تا {{minutes}} دقیقه دیگر",
+    "prayerPreReminderBody": "{{minutes}} دقیقه تا {{prayer}} در {{city}} مانده است.",
+    "verseTitle": "آیه روز"
   },
   "ramadan": {
     "badge": "رمضان",

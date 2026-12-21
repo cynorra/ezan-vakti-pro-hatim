@@ -8,9 +8,7 @@ const LIVE_BANNER_AD_UNIT_ID = Platform.select({
   android:
     process.env.EXPO_PUBLIC_ADMOB_BANNER_ID_ANDROID ||
     'ca-app-pub-4674211063760769/3925185177',
-  ios:
-    process.env.EXPO_PUBLIC_ADMOB_BANNER_ID_IOS ||
-    'ca-app-pub-4674211063760769/3925185177',
+  ios: 'ca-app-pub-4674211063760769/9759865430',
   default:
     process.env.EXPO_PUBLIC_ADMOB_BANNER_ID_ANDROID ||
     'ca-app-pub-4674211063760769/3925185177',
@@ -19,7 +17,7 @@ const LIVE_BANNER_AD_UNIT_ID = Platform.select({
 // Always the real banner unit, in every build type
 export const BANNER_AD_UNIT_ID = LIVE_BANNER_AD_UNIT_ID;
 
-export const SCREEN_BANNER_IDS = {
+const ANDROID_SCREEN_BANNER_IDS = {
   default: LIVE_BANNER_AD_UNIT_ID,
   home: 'ca-app-pub-4674211063760769/6661809248',
   kible: 'ca-app-pub-4674211063760769/7831420686',
@@ -29,7 +27,15 @@ export const SCREEN_BANNER_IDS = {
   kaza: 'ca-app-pub-4674211063760769/9150699229',
 } as const;
 
-export type BannerPlacement = keyof typeof SCREEN_BANNER_IDS;
+export type BannerPlacement = keyof typeof ANDROID_SCREEN_BANNER_IDS;
+
+// The per-screen units belong to the Android app; iOS has a single banner unit.
+export const SCREEN_BANNER_IDS: Record<BannerPlacement, string | undefined> =
+  Platform.OS === 'ios'
+    ? (Object.fromEntries(
+        Object.keys(ANDROID_SCREEN_BANNER_IDS).map((k) => [k, LIVE_BANNER_AD_UNIT_ID])
+      ) as Record<BannerPlacement, string | undefined>)
+    : ANDROID_SCREEN_BANNER_IDS;
 
 export const INLINE_BANNER_AD_UNIT_ID = SCREEN_BANNER_IDS.default;
 

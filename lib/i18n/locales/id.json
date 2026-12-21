@@ -71,9 +71,24 @@
     "eidShareBtn": "Bagikan Ucapan Hari Raya",
     "kandilCardTitle": "Malam Berkah",
     "kandilCardDesc": "Semoga doa dan ibadah kita diterima di malam yang mulia ini.",
-    "kandilShareBtn": "Bagikan Berkah"
+    "kandilShareBtn": "Bagikan Berkah",
+    "report": "Laporkan",
+    "hide": "Sembunyikan",
+    "reportTitle": "Laporkan khataman ini?",
+    "rulesTitle": "Aturan berbagi",
+    "rulesBody": "Judul dan nama Anda terlihat oleh orang lain. Konten yang menghina, tidak senonoh, atau berisi promosi tidak ditoleransi dan akan dihapus.",
+    "rulesAccept": "Saya setuju",
+    "objectionable": "Teks ini tidak diizinkan. Silakan pilih yang lain.",
+    "reportUserTitle": "Laporkan peserta ini?",
+    "blockUser": "Blokir",
+    "showHidden": "Tampilkan yang disembunyikan",
+    "tapNameHint": "Ketuk nama untuk melaporkan atau memblokirnya.",
+    "inviteFriendsBtn": "Undang teman",
+    "shareProgressBtn": "Bagikan kemajuan"
   },
   "settings": {
+    "notificationSound": "Suara notifikasi",
+    "testNotification": "Uji notifikasi",
     "title": "Pengaturan",
     "notifications": "Notifikasi",
     "language": "Bahasa",
@@ -104,14 +119,17 @@
       "medina": "Adzan Madinah",
       "egypt": "Adzan Mesir"
     },
-    "fasting": "Puasa Senin-Kamis"
+    "fasting": "Puasa Senin-Kamis",
+    "privacy": "Kebijakan privasi",
+    "testSound": "Tes suara azan yang dipilih"
   },
   "common": {
     "cancel": "Batal",
     "save": "Simpan",
     "close": "Tutup",
     "search": "Cari...",
-    "errorGeneric": "Terjadi kesalahan."
+    "errorGeneric": "Terjadi kesalahan.",
+    "retry": "Coba lagi"
   },
   "esma": {
     "title": "Asmaul Husna",
@@ -156,12 +174,17 @@
     },
     "sourceLabel": "Sumber",
     "cardSlogan": "Jadwal Sholat & Khatam Quran",
-    "cardFooter": "Gratis di Google Play"
+    "cardFooter": "Gratis di Google Play",
+    "cardFooterIos": "Gratis di App Store"
   },
   "splash": {
     "subtitle": "Jadwal shalat, khataman, dan doa dalam satu aplikasi"
   },
   "notifications": {
+    "testTitle": "Notifikasi percobaan",
+    "testBody": "Notifikasi waktu salat akan muncul seperti ini.",
+    "refreshTitle": "Lanjutkan notifikasi salat",
+    "refreshBody": "Buka aplikasi agar notifikasi waktu salat terus diterima.",
     "dailyDuaTitle": "🤲 Doa Hari Ini",
     "dailyDuaBody": "{{title}} — ketuk untuk membaca",
     "eveningTitle": "Ezan Vakti + Hatim",
@@ -178,7 +201,10 @@
     "religiousEid": "Selamat Hari Raya! Jangan lupa menyapa orang tersayang ✨",
     "religiousOther": "Hari ini hari yang diberkahi. Kenang dengan doa 🤲",
     "fastingTitle": "🌙 Besok puasa sunah",
-    "fastingBody": "Pasang niat dan jangan lewatkan sahur untuk puasa Senin-Kamis."
+    "fastingBody": "Pasang niat dan jangan lewatkan sahur untuk puasa Senin-Kamis.",
+    "prayerPreReminderTitle": "{{prayer}} dalam {{minutes}} menit",
+    "prayerPreReminderBody": "{{minutes}} menit lagi menuju {{prayer}} di {{city}}.",
+    "verseTitle": "Ayat hari ini"
   },
   "ramadan": {
     "badge": "RAMADAN",

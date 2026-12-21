@@ -138,7 +138,7 @@ export default function QuranReaderScreen() {
           headerShadowVisible: false,
           headerLeft: () => (
             <TouchableOpacity onPress={() => router.back()} style={{ marginLeft: Platform.OS === 'ios' ? 0 : 16 }}>
-              <Ionicons name="arrow-back" size={24} color="#ffffff" />
+              <Ionicons name="arrow-back" size={24} color={Platform.OS === 'ios' ? colors.primary : '#ffffff'} />
             </TouchableOpacity>
           ),
           headerRight: () => (
@@ -159,7 +159,7 @@ export default function QuranReaderScreen() {
                 onPress={() => updatePrefs({ showTranslation: !prefs.showTranslation })}
                 accessibilityLabel={t('quran.translation', { defaultValue: 'Meal' })}
               >
-                <Ionicons name={prefs.showTranslation ? 'language' : 'language-outline'} size={22} color="#ffffff" />
+                <Ionicons name={prefs.showTranslation ? 'language' : 'language-outline'} size={22} color={Platform.OS === 'ios' ? colors.primary : '#ffffff'} />
               </TouchableOpacity>
             </View>
           ),
@@ -225,7 +225,7 @@ const styles = StyleSheet.create({
   container: { flex: 1 },
   list: { paddingBottom: Spacing.xxl },
   headerActions: { flexDirection: 'row', alignItems: 'center', gap: 16, marginRight: 16 },
-  headerText: { color: '#ffffff', fontSize: 15, fontWeight: '700' },
+  headerText: { color: Platform.OS === 'ios' ? '#0d7a3e' : '#ffffff', fontSize: 15, fontWeight: '700' },
   surahHeader: { alignItems: 'center', padding: Spacing.lg, marginBottom: Spacing.sm },
   surahAr: { color: '#F4D03F', fontSize: 34 },
   surahTr: { color: '#ffffff', fontSize: FontSize.xl, fontWeight: '700', marginTop: 4 },

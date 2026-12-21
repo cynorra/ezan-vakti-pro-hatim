@@ -71,9 +71,24 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Raportează",
+    "hide": "Ascunde",
+    "reportTitle": "Raportezi acest hatm?",
+    "rulesTitle": "Reguli de distribuire",
+    "rulesBody": "Titlul și numele tău sunt vizibile pentru alții. Conținutul jignitor, indecent sau publicitar nu este tolerat și va fi eliminat.",
+    "rulesAccept": "Sunt de acord",
+    "objectionable": "Acest text nu este permis. Alege altul.",
+    "reportUserTitle": "Raportezi acest participant?",
+    "blockUser": "Blochează",
+    "showHidden": "Arată cele ascunse",
+    "tapNameHint": "Atinge un nume pentru a raporta sau bloca.",
+    "inviteFriendsBtn": "Invită prieteni",
+    "shareProgressBtn": "Distribuie progresul"
   },
   "settings": {
+    "notificationSound": "Sunet de notificare",
+    "testNotification": "Testează notificarea",
     "title": "Setări",
     "notifications": "Notificări",
     "language": "Limbă",
@@ -104,7 +119,9 @@
       "medina": "Adhan din Medina",
       "egypt": "Adhan egiptean"
     },
-    "fasting": "Post lunea și joia"
+    "fasting": "Post lunea și joia",
+    "privacy": "Politica de confidențialitate",
+    "testSound": "Testează adhanul ales"
   },
   "qibla": {
     "title": "BUSOLA QIBLA",
@@ -121,7 +138,8 @@
     "save": "Salvare",
     "close": "Închide",
     "search": "Căutare...",
-    "errorGeneric": "A apărut o eroare."
+    "errorGeneric": "A apărut o eroare.",
+    "retry": "Reîncearcă"
   },
   "esma": {
     "title": "Numele lui Allah",
@@ -156,12 +174,17 @@
     },
     "sourceLabel": "Sursa",
     "cardSlogan": "Orele de rugăciune și Coranul",
-    "cardFooter": "Gratuit pe Google Play"
+    "cardFooter": "Gratuit pe Google Play",
+    "cardFooterIos": "Gratuit în App Store"
   },
   "splash": {
     "subtitle": "Orele de rugăciune, khatm și dua într-un singur loc"
   },
   "notifications": {
+    "testTitle": "Notificare de test",
+    "testBody": "Așa vor sosi notificările pentru orele de rugăciune.",
+    "refreshTitle": "Păstrează notificările de rugăciune",
+    "refreshBody": "Deschide aplicația pentru a primi în continuare notificările de rugăciune.",
     "dailyDuaTitle": "🤲 Dua zilei",
     "dailyDuaBody": "{{title}} — atinge pentru a citi",
     "eveningTitle": "Ezan Vakti + Hatim",
@@ -178,7 +201,10 @@
     "religiousEid": "Eid Mubarak! Nu uitați de cei dragi ✨",
     "religiousOther": "Astăzi este o zi binecuvântată. Amintiți-vă de ea printr-o rugă 🤲",
     "fastingTitle": "🌙 Mâine post voluntar",
-    "fastingBody": "Faceți intenția și nu pierdeți suhurul pentru postul de luni și joi."
+    "fastingBody": "Faceți intenția și nu pierdeți suhurul pentru postul de luni și joi.",
+    "prayerPreReminderTitle": "{{prayer}} în {{minutes}} min",
+    "prayerPreReminderBody": "Mai sunt {{minutes}} minute până la {{prayer}} în {{city}}.",
+    "verseTitle": "Versetul zilei"
   },
   "ramadan": {
     "badge": "RAMADAN",

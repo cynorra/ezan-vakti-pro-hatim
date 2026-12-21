@@ -22,6 +22,7 @@
     "date-fns": "^4.1.0",
     "expo": "~55.0.26",
     "expo-background-task": "~55.0.22",
+    "expo-build-properties": "~55.0.0",
     "expo-constants": "~55.0.16",
     "expo-file-system": "~55.0.26",
     "expo-font": "~55.0.8",

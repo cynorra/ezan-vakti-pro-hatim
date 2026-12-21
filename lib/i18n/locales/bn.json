@@ -71,9 +71,24 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "রিপোর্ট করুন",
+    "hide": "লুকান",
+    "reportTitle": "এই খতম রিপোর্ট করবেন?",
+    "rulesTitle": "শেয়ার করার নিয়ম",
+    "rulesBody": "শিরোনাম ও আপনার নাম অন্যরা দেখতে পায়। আপত্তিকর, অশালীন বা বিজ্ঞাপনমূলক কিছু সহ্য করা হয় না; তা মুছে ফেলা হয়।",
+    "rulesAccept": "আমি সম্মত",
+    "objectionable": "এই লেখা অনুমোদিত নয়। অন্য কিছু লিখুন।",
+    "reportUserTitle": "এই অংশগ্রহণকারীকে রিপোর্ট করবেন?",
+    "blockUser": "ব্লক করুন",
+    "showHidden": "লুকানোগুলো দেখান",
+    "tapNameHint": "রিপোর্ট বা ব্লক করতে কোনো নামে চাপ দিন।",
+    "inviteFriendsBtn": "বন্ধুদের আমন্ত্রণ জানান",
+    "shareProgressBtn": "অগ্রগতি শেয়ার করুন"
   },
   "settings": {
+    "notificationSound": "নোটিফিকেশনের শব্দ",
+    "testNotification": "নোটিফিকেশন পরীক্ষা করুন",
     "title": "সেটিংস",
     "notifications": "বিজ্ঞপ্তি",
     "language": "ভাষা",
@@ -104,14 +119,17 @@
       "medina": "মদিনার আজান",
       "egypt": "মিশরের আজান"
     },
-    "fasting": "সোম-বৃহস্পতিবারের রোজা"
+    "fasting": "সোম-বৃহস্পতিবারের রোজা",
+    "privacy": "গোপনীয়তা নীতি",
+    "testSound": "নির্বাচিত আযান শুনে দেখুন"
   },
   "common": {
     "cancel": "বাতিল",
     "save": "সেভ",
     "close": "বন্ধ",
     "search": "অনুসন্ধান...",
-    "errorGeneric": "একটি ত্রুটি ঘটেছে।"
+    "errorGeneric": "একটি ত্রুটি ঘটেছে।",
+    "retry": "আবার চেষ্টা করুন"
   },
   "esma": {
     "title": "আল্লাহর নামসমূহ",
@@ -156,12 +174,17 @@
     },
     "sourceLabel": "সূত্র",
     "cardSlogan": "নামাজের সময় ও খতম ট্র্যাকার",
-    "cardFooter": "Google Play-তে বিনামূল্যে"
+    "cardFooter": "Google Play-তে বিনামূল্যে",
+    "cardFooterIos": "App Store-এ বিনামূল্যে"
   },
   "splash": {
     "subtitle": "নামাজের সময়সূচি, খতম এবং দু'আ এক সাথে"
   },
   "notifications": {
+    "testTitle": "পরীক্ষামূলক নোটিফিকেশন",
+    "testBody": "নামাজের সময়ের নোটিফিকেশন এভাবেই আসবে।",
+    "refreshTitle": "নামাজের নোটিফিকেশন চালু রাখুন",
+    "refreshBody": "নামাজের সময়ের নোটিফিকেশন পেতে থাকতে অ্যাপটি খুলুন।",
     "dailyDuaTitle": "🤲 আজকের দু'আ",
     "dailyDuaBody": "{{title}} — পড়তে ট্যাপ করুন",
     "eveningTitle": "Ezan Vakti + Hatim",
@@ -178,7 +201,10 @@
     "religiousEid": "ঈদ মোবারক! প্রিয়জনদের খোঁজ নিতে ভুলবেন না ✨",
     "religiousOther": "আজ বরকতময় দিন। দোয়ার মাধ্যমে স্মরণ করুন 🤲",
     "fastingTitle": "🌙 আগামীকাল নফল রোজা",
-    "fastingBody": "সোম ও বৃহস্পতিবারের রোজার নিয়ত করুন, সাহরি বাদ দেবেন না।"
+    "fastingBody": "সোম ও বৃহস্পতিবারের রোজার নিয়ত করুন, সাহরি বাদ দেবেন না।",
+    "prayerPreReminderTitle": "{{minutes}} মিনিট পর {{prayer}}",
+    "prayerPreReminderBody": "{{city}}-এ {{prayer}} ওয়াক্তের {{minutes}} মিনিট বাকি।",
+    "verseTitle": "আজকের আয়াত"
   },
   "ramadan": {
     "badge": "রমজান",

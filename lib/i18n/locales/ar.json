@@ -88,9 +88,24 @@
     "eidShareBtn": "مشاركة تهنئة العيد",
     "kandilCardTitle": "ليلة مباركة",
     "kandilCardDesc": "نسأل الله في هذه الليلة المباركة أن يستجيب دعاءكم ويغفر ذنوبكم.",
-    "kandilShareBtn": "مشاركة التهنئة"
+    "kandilShareBtn": "مشاركة التهنئة",
+    "report": "إبلاغ",
+    "hide": "إخفاء",
+    "reportTitle": "الإبلاغ عن هذه الختمة؟",
+    "rulesTitle": "قواعد المشاركة",
+    "rulesBody": "يرى الآخرون العنوان واسمك. لا نتسامح مع المحتوى المسيء أو غير اللائق أو الدعائي؛ يُحذف ويُمنع صاحبه.",
+    "rulesAccept": "أوافق",
+    "objectionable": "هذا النص غير مسموح به. يرجى اختيار نص آخر.",
+    "reportUserTitle": "الإبلاغ عن هذا المشارك؟",
+    "blockUser": "حظر",
+    "showHidden": "إظهار المخفي",
+    "tapNameHint": "اضغط على اسم للإبلاغ عنه أو حظره.",
+    "inviteFriendsBtn": "ادعُ أصدقاءك",
+    "shareProgressBtn": "مشاركة التقدم"
   },
   "settings": {
+    "notificationSound": "صوت الإشعار",
+    "testNotification": "تجربة الإشعار",
     "title": "الإعدادات",
     "notifications": "الإشعارات",
     "language": "اللغة",
@@ -121,7 +136,9 @@
       "medina": "أذان المدينة",
       "egypt": "الأذان المصري"
     },
-    "fasting": "صيام الاثنين والخميس"
+    "fasting": "صيام الاثنين والخميس",
+    "privacy": "سياسة الخصوصية",
+    "testSound": "تجربة صوت الأذان المحدد"
   },
   "qibla": {
     "title": "بوصلة القبلة",
@@ -138,7 +155,8 @@
     "save": "حفظ",
     "close": "إغلاق",
     "search": "بحث...",
-    "errorGeneric": "حدث خطأ ما."
+    "errorGeneric": "حدث خطأ ما.",
+    "retry": "إعادة المحاولة"
   },
   "dua": {
     "headerTitle": "مكتبة الأدعية",
@@ -156,12 +174,17 @@
     },
     "sourceLabel": "المصدر",
     "cardSlogan": "مواقيت الصلاة ومتابعة الختمة",
-    "cardFooter": "حمّله مجاناً من Google Play"
+    "cardFooter": "حمّله مجاناً من Google Play",
+    "cardFooterIos": "مجانًا على App Store"
   },
   "splash": {
     "subtitle": "أوقات الصلاة والختمات والأدعية في مكان واحد"
   },
   "notifications": {
+    "testTitle": "إشعار تجريبي",
+    "testBody": "هكذا ستصلك إشعارات أوقات الصلاة.",
+    "refreshTitle": "استمرار إشعارات الصلاة",
+    "refreshBody": "افتح التطبيق لمواصلة تلقي إشعارات أوقات الصلاة.",
     "dailyDuaTitle": "🤲 دعاء اليوم",
     "dailyDuaBody": "{{title}} — اضغط للقراءة",
     "eveningTitle": "Ezan Vakti + Hatim",
@@ -178,7 +201,10 @@
     "religiousEid": "عيدكم مبارك! لا تنسوا صلة أحبتكم ✨",
     "religiousOther": "اليوم يوم مبارك، اذكروه بالدعاء 🤲",
     "fastingTitle": "🌙 غدًا صيام التطوع",
-    "fastingBody": "اعقد النية ولا تنسَ السحور لصيام الاثنين والخميس."
+    "fastingBody": "اعقد النية ولا تنسَ السحور لصيام الاثنين والخميس.",
+    "prayerPreReminderTitle": "{{prayer}} بعد {{minutes}} دقيقة",
+    "prayerPreReminderBody": "بقي {{minutes}} دقيقة على {{prayer}} في {{city}}.",
+    "verseTitle": "آية اليوم"
   },
   "ramadan": {
     "badge": "رمضان",

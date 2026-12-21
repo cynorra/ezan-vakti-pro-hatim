@@ -71,9 +71,24 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "رپورٹ کریں",
+    "hide": "چھپائیں",
+    "reportTitle": "اس ختم کی رپورٹ کریں؟",
+    "rulesTitle": "شیئر کرنے کے اصول",
+    "rulesBody": "عنوان اور آپ کا نام دوسروں کو نظر آتا ہے۔ توہین آمیز، نازیبا یا اشتہاری مواد برداشت نہیں کیا جاتا اور ہٹا دیا جاتا ہے۔",
+    "rulesAccept": "میں متفق ہوں",
+    "objectionable": "یہ متن اجازت نہیں رکھتا۔ کوئی اور لکھیں۔",
+    "reportUserTitle": "اس شریک کی رپورٹ کریں؟",
+    "blockUser": "بلاک کریں",
+    "showHidden": "چھپے ہوئے دکھائیں",
+    "tapNameHint": "رپورٹ یا بلاک کرنے کے لیے کسی نام پر ٹیپ کریں۔",
+    "inviteFriendsBtn": "دوستوں کو دعوت دیں",
+    "shareProgressBtn": "پیش رفت شیئر کریں"
   },
   "settings": {
+    "notificationSound": "اطلاع کی آواز",
+    "testNotification": "اطلاع آزمائیں",
     "title": "ترتیبات",
     "notifications": "اطلاعات",
     "language": "زبان",
@@ -104,14 +119,17 @@
       "medina": "مدینہ اذان",
       "egypt": "مصری اذان"
     },
-    "fasting": "پیر اور جمعرات کا روزہ"
+    "fasting": "پیر اور جمعرات کا روزہ",
+    "privacy": "رازداری کی پالیسی",
+    "testSound": "منتخب اذان کی آواز آزمائیں"
   },
   "common": {
     "cancel": "منسوخ کریں",
     "save": "محفوظ کریں",
     "close": "بند کریں",
     "search": "تلاش کریں...",
-    "errorGeneric": "کوئی خرابی پیش آ گئی ہے۔"
+    "errorGeneric": "کوئی خرابی پیش آ گئی ہے۔",
+    "retry": "دوبارہ کوشش کریں"
   },
   "esma": {
     "title": "اسمائے حسنیٰ",
@@ -156,12 +174,17 @@
     },
     "sourceLabel": "ماخذ",
     "cardSlogan": "نماز کے اوقات اور ختمِ قرآن",
-    "cardFooter": "Google Play سے مفت ڈاؤن لوڈ کریں"
+    "cardFooter": "Google Play سے مفت ڈاؤن لوڈ کریں",
+    "cardFooterIos": "App Store پر مفت"
   },
   "splash": {
     "subtitle": "اوقاتِ نماز، ختم اور دعائیں ایک ساتھ"
   },
   "notifications": {
+    "testTitle": "آزمائشی اطلاع",
+    "testBody": "نماز کے اوقات کی اطلاعات اس طرح آئیں گی۔",
+    "refreshTitle": "نماز کی اطلاعات جاری رکھیں",
+    "refreshBody": "نماز کے اوقات کی اطلاعات حاصل کرتے رہنے کے لیے ایپ کھولیں۔",
     "dailyDuaTitle": "🤲 آج کی دعا",
     "dailyDuaBody": "{{title}} — پڑھنے کے لیے ٹیپ کریں",
     "eveningTitle": "Ezan Vakti + Hatim",
@@ -178,7 +201,10 @@
     "religiousEid": "عید مبارک! اپنے پیاروں کو یاد کرنا نہ بھولیں ✨",
     "religiousOther": "آج بابرکت دن ہے، دعا کے ساتھ یاد رکھیں 🤲",
     "fastingTitle": "🌙 کل نفلی روزہ",
-    "fastingBody": "پیر اور جمعرات کے روزے کی نیت کریں اور سحری نہ چھوڑیں۔"
+    "fastingBody": "پیر اور جمعرات کے روزے کی نیت کریں اور سحری نہ چھوڑیں۔",
+    "prayerPreReminderTitle": "{{minutes}} منٹ بعد {{prayer}}",
+    "prayerPreReminderBody": "{{city}} میں {{prayer}} میں {{minutes}} منٹ باقی ہیں۔",
+    "verseTitle": "آج کی آیت"
   },
   "ramadan": {
     "badge": "رمضان",

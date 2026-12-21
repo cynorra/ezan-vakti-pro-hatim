@@ -71,9 +71,24 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "신고",
+    "hide": "숨기기",
+    "reportTitle": "이 카트므를 신고할까요?",
+    "rulesTitle": "공유 규칙",
+    "rulesBody": "제목과 이름은 다른 사람에게 보입니다. 불쾌하거나 음란하거나 광고성인 내용은 허용되지 않으며 삭제됩니다.",
+    "rulesAccept": "동의합니다",
+    "objectionable": "사용할 수 없는 문구입니다. 다른 문구를 입력하세요.",
+    "reportUserTitle": "이 참여자를 신고할까요?",
+    "blockUser": "차단",
+    "showHidden": "숨긴 항목 보기",
+    "tapNameHint": "이름을 누르면 신고하거나 차단할 수 있습니다.",
+    "inviteFriendsBtn": "친구 초대",
+    "shareProgressBtn": "진행 상황 공유"
   },
   "settings": {
+    "notificationSound": "알림 소리",
+    "testNotification": "알림 테스트",
     "title": "설정",
     "notifications": "알림",
     "language": "언어",
@@ -104,14 +119,17 @@
       "medina": "메디나 아잔",
       "egypt": "이집트 아잔"
     },
-    "fasting": "월·목 단식"
+    "fasting": "월·목 단식",
+    "privacy": "개인정보 처리방침",
+    "testSound": "선택한 아잔 소리 들어보기"
   },
   "common": {
     "cancel": "취소",
     "save": "저장",
     "close": "닫기",
     "search": "검색...",
-    "errorGeneric": "문제가 발생했습니다."
+    "errorGeneric": "문제가 발생했습니다.",
+    "retry": "다시 시도"
   },
   "esma": {
     "title": "알라의 아름다운 이름들",
@@ -156,12 +174,17 @@
     },
     "sourceLabel": "출처",
     "cardSlogan": "기도 시간 및 꾸란 완독",
-    "cardFooter": "Google Play에서 무료"
+    "cardFooter": "Google Play에서 무료",
+    "cardFooterIos": "App Store에서 무료"
   },
   "splash": {
     "subtitle": "기도 시간, 쿠란 완독, 두아를 한곳에서"
   },
   "notifications": {
+    "testTitle": "테스트 알림",
+    "testBody": "기도 시간 알림이 이렇게 도착합니다.",
+    "refreshTitle": "기도 알림 계속 받기",
+    "refreshBody": "기도 시간 알림을 계속 받으려면 앱을 열어 주세요.",
     "dailyDuaTitle": "🤲 오늘의 두아",
     "dailyDuaBody": "{{title}} — 누르면 읽을 수 있습니다",
     "eveningTitle": "Ezan Vakti + Hatim",
@@ -178,7 +201,10 @@
     "religiousEid": "이드 무바라크! 사랑하는 사람들에게 안부를 전하세요 ✨",
     "religiousOther": "오늘은 축복받은 날입니다. 두아로 기념하세요 🤲",
     "fastingTitle": "🌙 내일은 자발적 단식일",
-    "fastingBody": "월요일·목요일 단식을 위해 의도를 세우고 수후르를 놓치지 마세요."
+    "fastingBody": "월요일·목요일 단식을 위해 의도를 세우고 수후르를 놓치지 마세요.",
+    "prayerPreReminderTitle": "{{minutes}}분 후 {{prayer}}",
+    "prayerPreReminderBody": "{{city}}의 {{prayer}}까지 {{minutes}}분 남았습니다.",
+    "verseTitle": "오늘의 구절"
   },
   "ramadan": {
     "badge": "라마단",

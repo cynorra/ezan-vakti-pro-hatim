@@ -88,9 +88,24 @@
     "eidShareBtn": "Share Eid Greetings",
     "kandilCardTitle": "Blessed Holy Night",
     "kandilCardDesc": "May your prayers and worship be accepted on this sacred night.",
-    "kandilShareBtn": "Share Blessings"
+    "kandilShareBtn": "Share Blessings",
+    "report": "Report",
+    "hide": "Hide",
+    "reportTitle": "Report this khatm?",
+    "rulesTitle": "Sharing rules",
+    "rulesBody": "Others can see the title and your name. Offensive, indecent or promotional content is not tolerated and will be removed.",
+    "rulesAccept": "I agree",
+    "objectionable": "This text is not allowed. Please choose another.",
+    "reportUserTitle": "Report this participant?",
+    "blockUser": "Block",
+    "showHidden": "Show hidden",
+    "tapNameHint": "Tap a name to report or block it.",
+    "inviteFriendsBtn": "Invite friends",
+    "shareProgressBtn": "Share progress"
   },
   "settings": {
+    "notificationSound": "Notification sound",
+    "testNotification": "Test the notification",
     "title": "Settings",
     "notifications": "Notifications",
     "language": "Language",
@@ -123,7 +138,9 @@
       "soft": "Gentle notification (recommended)",
       "silent": "Silent"
     },
-    "fasting": "Monday & Thursday fasting"
+    "fasting": "Monday & Thursday fasting",
+    "privacy": "Privacy policy",
+    "testSound": "Test the selected adhan sound"
   },
   "qibla": {
     "title": "QIBLA COMPASS",
@@ -140,7 +157,8 @@
     "save": "Save",
     "close": "Close",
     "search": "Search...",
-    "errorGeneric": "Something went wrong."
+    "errorGeneric": "Something went wrong.",
+    "retry": "Try again"
   },
   "dua": {
     "headerTitle": "DUA LIBRARY",
@@ -160,12 +178,17 @@
     },
     "sourceLabel": "Source",
     "cardSlogan": "Prayer Times & Quran Tracker",
-    "cardFooter": "Free on Google Play"
+    "cardFooter": "Free on Google Play",
+    "cardFooterIos": "Free on the App Store"
   },
   "splash": {
     "subtitle": "Prayer times, khatm and dua together"
   },
   "notifications": {
+    "testTitle": "Test notification",
+    "testBody": "Prayer time notifications will arrive like this.",
+    "refreshTitle": "Keep your prayer alerts",
+    "refreshBody": "Open the app to keep receiving prayer time notifications.",
     "dailyDuaTitle": "🤲 Dua of the Day",
     "dailyDuaBody": "{{title}} — tap to read",
     "fridayTitle": "🕌 Blessed Friday",
@@ -185,7 +208,10 @@
     "religiousEid": "Eid Mubarak! Remember to reach out to your loved ones ✨",
     "religiousOther": "Today is a blessed day. Remember it with a prayer 🤲",
     "fastingTitle": "🌙 Voluntary fast tomorrow",
-    "fastingBody": "Make your intention and don't miss suhoor for the Monday and Thursday fast."
+    "fastingBody": "Make your intention and don't miss suhoor for the Monday and Thursday fast.",
+    "prayerPreReminderTitle": "{{prayer}} in {{minutes}} min",
+    "prayerPreReminderBody": "{{minutes}} minutes left until {{prayer}} in {{city}}.",
+    "verseTitle": "Verse of the day"
   },
   "ramadan": {
     "badge": "RAMADAN",

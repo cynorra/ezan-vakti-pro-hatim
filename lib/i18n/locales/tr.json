@@ -91,9 +91,22 @@
     "eidShareBtn": "Bayram Mesajı Paylaş",
     "kandilCardTitle": "Mübarek Kandil Gecesi",
     "kandilCardDesc": "Bu kutlu gecede dualarınız kabul, kandiliniz mübarek olsun.",
-    "kandilShareBtn": "Kandil Mesajı Paylaş"
+    "kandilShareBtn": "Kandil Mesajı Paylaş",
+    "report": "Şikayet et",
+    "hide": "Gizle",
+    "reportTitle": "Bu hatim şikayet edilsin mi?",
+    "rulesTitle": "Paylaşım kuralları",
+    "rulesBody": "Başlık ve adınız herkese görünür. Hakaret, uygunsuz veya reklam içerikli paylaşımlara asla izin verilmez; bunlar kaldırılır.",
+    "rulesAccept": "Kabul ediyorum",
+    "objectionable": "Bu metne izin verilmiyor. Lütfen başka bir şey yazın.",
+    "reportUserTitle": "Bu katılımcı bildirilsin mi?",
+    "blockUser": "Engelle",
+    "showHidden": "Gizlenenleri göster",
+    "tapNameHint": "Bildirmek veya engellemek için bir ada dokunun."
   },
   "settings": {
+    "notificationSound": "Bildirim sesi",
+    "testNotification": "Bildirimi dene",
     "title": "Ayarlar",
     "notifications": "Bildirimler",
     "language": "Dil Seçimi",
@@ -126,7 +139,9 @@
       "soft": "Hafif bildirim (önerilen)",
       "silent": "Sessiz"
     },
-    "fasting": "Pazartesi-Perşembe orucu"
+    "fasting": "Pazartesi-Perşembe orucu",
+    "privacy": "Gizlilik politikası",
+    "testSound": "Seçili ezan sesini test et"
   },
   "qibla": {
     "title": "KIBLE PUSULASI",
@@ -143,7 +158,8 @@
     "save": "Kaydet",
     "close": "Kapat",
     "search": "Ara...",
-    "errorGeneric": "Bir hata oluştu."
+    "errorGeneric": "Bir hata oluştu.",
+    "retry": "Tekrar dene"
   },
   "dua": {
     "headerTitle": "DUA KİTAPLIĞI",
@@ -163,12 +179,17 @@
     },
     "sourceLabel": "Kaynak",
     "cardSlogan": "Namaz Vakitleri & Hatim Takibi",
-    "cardFooter": "Google Play'den Ücretsiz İndir"
+    "cardFooter": "Google Play'den Ücretsiz İndir",
+    "cardFooterIos": "App Store'dan Ücretsiz İndir"
   },
   "splash": {
     "subtitle": "Namaz vakti, hatim ve dua bir arada"
   },
   "notifications": {
+    "testTitle": "Deneme bildirimi",
+    "testBody": "Namaz vakti bildirimleri bu şekilde gelecek.",
+    "refreshTitle": "Vakit bildirimleri devam etsin",
+    "refreshBody": "Namaz vakti bildirimlerini almayı sürdürmek için uygulamayı açın.",
     "dailyDuaTitle": "🤲 Günün Şifa ve Huzur Duası",
     "dailyDuaBody": "{{title}} — Güne huzurla başlamak ve anlamını okumak için dokun ✨",
     "verseTitle": "📖 Şifa & Huzur Ayeti",
