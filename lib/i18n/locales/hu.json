@@ -117,7 +117,9 @@
       "istanbul": "Isztambuli Adhan",
       "mecca": "Mekkai Adhan",
       "medina": "Medinai Adhan",
-      "egypt": "Egyiptomi Adhan"
+      "egypt": "Egyiptomi Adhan",
+      "soft": "Kíméletes értesítés (ajánlott)",
+      "silent": "Néma"
     },
     "fasting": "Hétfői és csütörtöki böjt",
     "privacy": "Adatvédelmi irányelvek",
@@ -175,7 +177,9 @@
     "sourceLabel": "Forrás",
     "cardSlogan": "Imaidők és Korán-olvasás",
     "cardFooter": "Ingyenes a Google Playen",
-    "cardFooterIos": "Ingyenes az App Store-ban"
+    "cardFooterIos": "Ingyenes az App Store-ban",
+    "shareImage": "Kép megosztása",
+    "shareText": "Szöveg megosztása"
   },
   "splash": {
     "subtitle": "Imaidők, hatim és fohászok egy helyen"
@@ -204,7 +208,10 @@
     "fastingBody": "Fogalmazd meg a szándékod, és ne hagyd ki a szuhúrt a hétfői és csütörtöki böjthöz.",
     "prayerPreReminderTitle": "{{prayer}} {{minutes}} perc múlva",
     "prayerPreReminderBody": "Még {{minutes}} perc van hátra: {{prayer}} ({{city}}).",
-    "verseTitle": "A nap verse"
+    "verseTitle": "A nap verse",
+    "fridayTitle": "🕌 Áldott péntek",
+    "fridayBody": "Legyen áldott pénteked! Ne felejtsd el elolvasni az Al-Kahf szúrát és duát tenni ma ✨",
+    "prayerBodyNext": "{{city}} • Következő: {{next}} {{time}}"
   },
   "ramadan": {
     "badge": "RAMADÁN",
@@ -250,7 +257,8 @@
   "quickAccess": {
     "mosques": "Közeli mecsetek",
     "zekat": "Zakát kalkulátor",
-    "abdest": "Wudu útmutató"
+    "abdest": "Wudu útmutató",
+    "quran": "Korán"
   },
   "location": {
     "selectCity": "Város kiválasztása",
@@ -308,7 +316,8 @@
     "reset": "Alaphelyzet",
     "choose": "DHIKR VÁLASZTÁSA",
     "setTarget": "Cél beállítása",
-    "defaultName": "Dhikr"
+    "defaultName": "Dhikr",
+    "target": "CÉL"
   },
   "checklist": {
     "title": "Napi jó cselekedetek",
@@ -332,5 +341,34 @@
     "ramadanIn": "{{days}} nap a ramadánig",
     "dua": "Ó Allah, áldj meg minket Radzsab és Saabán havában, és engedd, hogy elérjük a ramadánt.",
     "zikr": "Zikr végzése"
+  },
+  "reliability": {
+    "exactTitle": "Adhán a pontos percre",
+    "exactBody": "Ahhoz, hogy az adhán pontosan az imaidőben szólaljon meg, engedélyezd a „Riasztások és emlékeztetők” lehetőséget az alkalmazás számára a következő képernyőn.",
+    "batteryTitle": "Tartsd megbízhatónak az adhánt",
+    "batteryBody": "Egyes telefonok késleltetik a riasztásokat az akkumulátor kímélése érdekében. Keresd meg ezt az alkalmazást a listában, és válaszd a „Nem optimizált” / „Korlátozás nélküli” lehetőséget.",
+    "openSettings": "Beállítások megnyitása",
+    "later": "Később"
+  },
+  "quran": {
+    "title": "Szent Korán",
+    "resume": "Folytatás ott, ahol abbahagytad",
+    "ayah": "Ája",
+    "surahs": "Szúrák",
+    "juz": "Dzsüzök",
+    "juzOne": "Dzsüz",
+    "bookmarks": "Könyvjelzők",
+    "search": "Szúra keresése (név vagy szám)",
+    "meccan": "Mekkai",
+    "medinan": "Medinai",
+    "noBookmarks": "Még nincsenek könyvjelzők. Olvasás közben koppints a könyvjelző ikonra egy ájánál.",
+    "prev": "Előző szúra",
+    "next": "Következő szúra",
+    "smaller": "Kisebb szöveg",
+    "larger": "Nagyobb szöveg",
+    "translation": "Fordítás",
+    "share": "Megosztás",
+    "bookmark": "Könyvjelző",
+    "credit": "Arab szöveg: Tanzil Project (tanzil.net), Uthmani. Török jelentés: Elmalili Muhammed Hamdi Yazir."
   }
 }

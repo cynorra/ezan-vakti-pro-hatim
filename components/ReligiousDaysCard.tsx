@@ -1,4 +1,5 @@
-import { View, Text, StyleSheet, useColorScheme, TouchableOpacity, Share } from 'react-native';
+import { View, StyleSheet, useColorScheme, TouchableOpacity, Share } from 'react-native';
+import { Text } from '@/components/AppText';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { Colors, Spacing, FontSize, BorderRadius, Shadows } from '@/constants/theme';

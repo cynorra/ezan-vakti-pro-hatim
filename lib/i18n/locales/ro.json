@@ -117,7 +117,9 @@
       "istanbul": "Adhan din Istanbul",
       "mecca": "Adhan din Meca",
       "medina": "Adhan din Medina",
-      "egypt": "Adhan egiptean"
+      "egypt": "Adhan egiptean",
+      "soft": "Notificare blândă (recomandat)",
+      "silent": "Silențios"
     },
     "fasting": "Post lunea și joia",
     "privacy": "Politica de confidențialitate",
@@ -175,7 +177,9 @@
     "sourceLabel": "Sursa",
     "cardSlogan": "Orele de rugăciune și Coranul",
     "cardFooter": "Gratuit pe Google Play",
-    "cardFooterIos": "Gratuit în App Store"
+    "cardFooterIos": "Gratuit în App Store",
+    "shareImage": "Distribuie imaginea",
+    "shareText": "Distribuie textul"
   },
   "splash": {
     "subtitle": "Orele de rugăciune, khatm și dua într-un singur loc"
@@ -204,7 +208,10 @@
     "fastingBody": "Faceți intenția și nu pierdeți suhurul pentru postul de luni și joi.",
     "prayerPreReminderTitle": "{{prayer}} în {{minutes}} min",
     "prayerPreReminderBody": "Mai sunt {{minutes}} minute până la {{prayer}} în {{city}}.",
-    "verseTitle": "Versetul zilei"
+    "verseTitle": "Versetul zilei",
+    "fridayTitle": "🕌 Vineri binecuvântată",
+    "fridayBody": "Să ai o vineri binecuvântată! Nu uita să citești Surah Al-Kahf și să faci dua astăzi ✨",
+    "prayerBodyNext": "{{city}} • Următoarea: {{next}} {{time}}"
   },
   "ramadan": {
     "badge": "RAMADAN",
@@ -250,7 +257,8 @@
   "quickAccess": {
     "mosques": "Moschei apropiate",
     "zekat": "Calculator Zakat",
-    "abdest": "Ghid Wudu"
+    "abdest": "Ghid Wudu",
+    "quran": "Coran"
   },
   "location": {
     "selectCity": "Alege orașul",
@@ -308,7 +316,8 @@
     "reset": "Resetează",
     "choose": "ALEGE DHIKR",
     "setTarget": "Setează ținta",
-    "defaultName": "Dhikr"
+    "defaultName": "Dhikr",
+    "target": "ȚINTĂ"
   },
   "checklist": {
     "title": "Fapte bune zilnice",
@@ -332,5 +341,34 @@
     "ramadanIn": "{{days}} zile până la Ramadan",
     "dua": "O, Allah, binecuvântează-ne în Rajab și Sha'ban și ajută-ne să ajungem la Ramadan.",
     "zikr": "Fă dhikr"
+  },
+  "reliability": {
+    "exactTitle": "Adhan la minutul exact",
+    "exactBody": "Pentru ca adhan-ul să sune exact la ora rugăciunii, permiteți „Alarme și mementouri” pentru această aplicație în ecranul următor.",
+    "batteryTitle": "Păstrați adhan-ul de încredere",
+    "batteryBody": "Unele telefoane întârzie alarmele pentru a economisi bateria. Găsiți această aplicație în listă și alegeți „Nu optimizați” / „Fără restricții”.",
+    "openSettings": "Deschide setările",
+    "later": "Mai târziu"
+  },
+  "quran": {
+    "title": "Sfântul Coran",
+    "resume": "Continuă de unde ai rămas",
+    "ayah": "Ayah",
+    "surahs": "Surah-uri",
+    "juz": "Juz",
+    "juzOne": "Juz",
+    "bookmarks": "Marcaje",
+    "search": "Caută surah (nume sau număr)",
+    "meccan": "Meca",
+    "medinan": "Medina",
+    "noBookmarks": "Niciun marcaj încă. Atingeți pictograma de marcaj pe un ayah în timp ce citiți.",
+    "prev": "Surah anterioară",
+    "next": "Surah următoare",
+    "smaller": "Text mai mic",
+    "larger": "Text mai mare",
+    "translation": "Traducere",
+    "share": "Distribuie",
+    "bookmark": "Adaugă marcaj",
+    "credit": "Text arab: Tanzil Project (tanzil.net), Uthmani. Semnificație în limba turcă: Elmalili Muhammed Hamdi Yazir."
   }
 }

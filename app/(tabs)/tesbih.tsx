@@ -1,18 +1,6 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
-import {
-  View,
-  Text,
-  StyleSheet,
-  TouchableOpacity,
-  useColorScheme,
-  TextInput,
-  ActivityIndicator,
-  Platform,
-  Dimensions,
-  ScrollView,
-  Modal,
-  Animated,
-} from 'react-native';
+import { View, StyleSheet, TouchableOpacity, useColorScheme, TextInput, ActivityIndicator, Platform, Dimensions, ScrollView, Modal, Animated } from 'react-native';
+import { Text } from '@/components/AppText';
 import Svg, { Circle } from 'react-native-svg';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -252,7 +240,7 @@ export default function TesbihScreen() {
                 }}
               >
                 <Text style={[styles.targetText, { color: colors.primary }]}>
-                  HEDEF: {currentDhikr.target} ✎
+                  {t('tesbih.target')}: {currentDhikr.target} ✎
                 </Text>
               </TouchableOpacity>
             </LinearGradient>

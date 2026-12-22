@@ -1,12 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
-import {
-  View,
-  Text,
-  StyleSheet,
-  useColorScheme,
-  Animated,
-  Platform,
-} from 'react-native';
+import { View, StyleSheet, useColorScheme, Animated, Platform } from 'react-native';
+import { Text } from '@/components/AppText';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import * as Location from 'expo-location';

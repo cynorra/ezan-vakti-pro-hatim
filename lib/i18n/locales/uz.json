@@ -117,7 +117,9 @@
       "istanbul": "Istanbul azon",
       "mecca": "Makka azon",
       "medina": "Madina azon",
-      "egypt": "Misr azon"
+      "egypt": "Misr azon",
+      "soft": "Yumshoq bildirishnoma (tavsiya etiladi)",
+      "silent": "Ovozsiz"
     },
     "fasting": "Dushanba-payshanba ro‘zasi",
     "privacy": "Maxfiylik siyosati",
@@ -175,7 +177,9 @@
     "sourceLabel": "Manba",
     "cardSlogan": "Namoz vaqtlari va xatm kuzatuvi",
     "cardFooter": "Google Play'da bepul",
-    "cardFooterIos": "App Store'da bepul"
+    "cardFooterIos": "App Store'da bepul",
+    "shareImage": "Rasm shaklida ulashish",
+    "shareText": "Matn shaklida ulashish"
   },
   "splash": {
     "subtitle": "Namoz vaqtlari, xatm va duolar bitta ilovada"
@@ -204,7 +208,10 @@
     "fastingBody": "Dushanba va payshanba ro‘zasi uchun niyat qiling, saharlikni qoldirmang.",
     "prayerPreReminderTitle": "{{prayer}}: {{minutes}} daqiqa qoldi",
     "prayerPreReminderBody": "{{city}}: {{prayer}} vaqtiga {{minutes}} daqiqa qoldi.",
-    "verseTitle": "Kun oyati"
+    "verseTitle": "Kun oyati",
+    "fridayTitle": "🕌 Juma muborak",
+    "fridayBody": "Juma muborak bo'lsin! Bugun Kahf surasini o'qishni va duo qilishni unutmang ✨",
+    "prayerBodyNext": "{{city}} • Keyingi: {{next}} {{time}}"
   },
   "ramadan": {
     "badge": "RAMAZON",
@@ -250,7 +257,8 @@
   "quickAccess": {
     "mosques": "Yaqin masjidlar",
     "zekat": "Zakot kalkulyatori",
-    "abdest": "Tahorat qo'llanmasi"
+    "abdest": "Tahorat qo'llanmasi",
+    "quran": "Qur'on"
   },
   "location": {
     "selectCity": "Shaharni tanlang",
@@ -308,7 +316,8 @@
     "reset": "Qayta o'rnatish",
     "choose": "ZIKRNI TANLASH",
     "setTarget": "Maqsadni belgilash",
-    "defaultName": "Zikr"
+    "defaultName": "Zikr",
+    "target": "MAQSAD"
   },
   "checklist": {
     "title": "Kunlik yaxshi amallar",
@@ -332,5 +341,34 @@
     "ramadanIn": "Ramazonga {{days}} kun qoldi",
     "dua": "Allohim, Rajab va Sha’bonni bizga muborak qil va bizni Ramazonga yetkaz.",
     "zikr": "Zikr qilish"
+  },
+  "reliability": {
+    "exactTitle": "Azon o'z vaqtida",
+    "exactBody": "Azon namoz vaqtida aniq yangrashi uchun keyingi ekranda ushbu ilova uchun \"Balar va eslatmalar\"ga ruxsat bering.",
+    "batteryTitle": "Azon barqaror bo'lishini ta'minlang",
+    "batteryBody": "Ba'zi telefonlar batareyani tejash uchun signallarni kechiktiradi. Ro'yxatdan ushbu ilovani toping va \"Optimallashtirilmasin\" / \"Cheklovsiz\"ni tanlang.",
+    "openSettings": "Sozlamalarni ochish",
+    "later": "Keyinroq"
+  },
+  "quran": {
+    "title": "Qur'oni Karim",
+    "resume": "To'xtagan joyingizdan davom eting",
+    "ayah": "Oyat",
+    "surahs": "Suralar",
+    "juz": "Poralar",
+    "juzOne": "Pora",
+    "bookmarks": "Xatcho'plar",
+    "search": "Surani qidirish (nomi yoki raqami)",
+    "meccan": "Makkiy",
+    "medinan": "Madaniy",
+    "noBookmarks": "Hali xatcho'plar yo'q. O'qish paytida oyatdagi xatcho'p belgisini bosing.",
+    "prev": "Oldingi sura",
+    "next": "Keyingi sura",
+    "smaller": "Kichikroq matn",
+    "larger": "Kattaroq matn",
+    "translation": "Tarjima",
+    "share": "Ulashish",
+    "bookmark": "Xatcho'p",
+    "credit": "Arabcha matn: Tanzil Project (tanzil.net), Uthmani. Turkcha ma'nosi: Elmalili Muhammed Hamdi Yazir."
   }
 }

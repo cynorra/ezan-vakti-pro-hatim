@@ -16,6 +16,7 @@ import {
   QuranPrefs,
   Position,
 } from '@/lib/quran';
+import { nameScript, surahName } from '@/lib/quran-names';
 import { InlineBanner } from '@/components/InlineBanner';
 import { showInterstitialIfDue } from '@/lib/ads';
 import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
@@ -74,7 +75,7 @@ export default function QuranReaderScreen() {
   const shareAyah = async (index: number) => {
     const a = surah.v[index];
     try {
-      const res = await Share.share({ message: `${a[0]}\n\n${a[1]}\n\n— ${surah.tr} ${index + 1}` });
+      const res = await Share.share({ message: `${a[0]}\n\n${a[1]}\n\n— ${surahName(surah)} ${index + 1}` });
       if (res.action !== Share.dismissedAction) {
         triggerReviewAfterActivity('quran_ayah_shared');
       }
@@ -89,7 +90,7 @@ export default function QuranReaderScreen() {
   const Header = (
     <View style={[styles.surahHeader, { backgroundColor: colors.primary }]}>
       <Text style={styles.surahAr}>{surah.ar}</Text>
-      <Text style={styles.surahTr}>{surah.tr}</Text>
+      {nameScript() !== 'ar' && <Text style={styles.surahTr}>{surahName(surah)}</Text>}
       <Text style={styles.surahMeta}>
         {surah.en} · {surah.t === 'M' ? t('quran.meccan', { defaultValue: 'Mekki' }) : t('quran.medinan', { defaultValue: 'Medeni' })} ·{' '}
         {surah.v.length} {t('quran.ayah', { defaultValue: 'Ayet' })}
@@ -132,7 +133,7 @@ export default function QuranReaderScreen() {
       <Stack.Screen
         options={{
           headerShown: true,
-          title: surah.tr,
+          title: surahName(surah),
           headerStyle: { backgroundColor: colors.primary },
           headerTintColor: '#ffffff',
           headerShadowVisible: false,

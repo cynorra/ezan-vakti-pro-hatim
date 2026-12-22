@@ -117,7 +117,9 @@
       "istanbul": "İstanbul azanı",
       "mecca": "Məkkə azanı",
       "medina": "Mədinə azanı",
-      "egypt": "Misir azanı"
+      "egypt": "Misir azanı",
+      "soft": "Həzin bildiriş (tövsiyə olunur)",
+      "silent": "Səssiz"
     },
     "fasting": "Bazar ertəsi və cümə axşamı orucu",
     "privacy": "Məxfilik siyasəti",
@@ -175,7 +177,9 @@
     "sourceLabel": "Mənbə",
     "cardSlogan": "Namaz vaxtları və xətm izləmə",
     "cardFooter": "Google Play-də pulsuz",
-    "cardFooterIos": "App Store-da pulsuz"
+    "cardFooterIos": "App Store-da pulsuz",
+    "shareImage": "Şəkli paylaş",
+    "shareText": "Mətni paylaş"
   },
   "splash": {
     "subtitle": "Namaz vaxtları, xətm və dualar bir arada"
@@ -204,7 +208,10 @@
     "fastingBody": "Bazar ertəsi və cümə axşamı orucu üçün niyyət edin, sahuru unutmayın.",
     "prayerPreReminderTitle": "{{prayer}}: {{minutes}} dəqiqə qaldı",
     "prayerPreReminderBody": "{{city}}: {{prayer}} vaxtına {{minutes}} dəqiqə qaldı.",
-    "verseTitle": "Günün ayəsi"
+    "verseTitle": "Günün ayəsi",
+    "fridayTitle": "🕌 Cüməniz mübarək",
+    "fridayBody": "Cüməniz mübarək olsun! Bu gün Əl-Kəhf surəsini oxumağı və dua etməyi unutmayın ✨",
+    "prayerBodyNext": "{{city}} • Növbəti: {{next}} {{time}}"
   },
   "ramadan": {
     "badge": "RAMAZAN",
@@ -250,7 +257,8 @@
   "quickAccess": {
     "mosques": "Yaxın məscidlər",
     "zekat": "Zəkat kalkulyatoru",
-    "abdest": "Dəstəmaz bələdçisi"
+    "abdest": "Dəstəmaz bələdçisi",
+    "quran": "Qurani-Kərim"
   },
   "location": {
     "selectCity": "Şəhər seçin",
@@ -308,7 +316,8 @@
     "reset": "Sıfırla",
     "choose": "ZİKRİ SEÇ",
     "setTarget": "Hədəf təyin et",
-    "defaultName": "Zikr"
+    "defaultName": "Zikr",
+    "target": "HƏDƏF"
   },
   "checklist": {
     "title": "Gündəlik yaxşı əməllər",
@@ -332,5 +341,34 @@
     "ramadanIn": "Ramazana {{days}} gün qalıb",
     "dua": "Allahım, Rəcəb və Şəbanı bizə mübarək et və bizi Ramazana çatdır.",
     "zikr": "Zikr et"
+  },
+  "reliability": {
+    "exactTitle": "Azan dəqiq vaxtında",
+    "exactBody": "Azanın tam namaz vaxtında səslənməsi üçün növbəti ekranda bu tətbiqə \"Həyəcan siqnalları və xatırlatmalar\" icazəsi verin.",
+    "batteryTitle": "Azanın vaxtında oxunmasını təmin edin",
+    "batteryBody": "Bəzi telefonlar batareyaya qənaət etmək üçün xəbərdarlıqları gecikdirir. Bu tətbiqi siyahıda tapın və \"Optimallaşdırma\" / \"Məhdudiyyətsiz\" seçin.",
+    "openSettings": "Tənzimləmələri aç",
+    "later": "Sonra"
+  },
+  "quran": {
+    "title": "Qurani-Kərim",
+    "resume": "Qaldığınız yerdən davam edin",
+    "ayah": "Ayə",
+    "surahs": "Surələr",
+    "juz": "Cüzlər",
+    "juzOne": "Cüz",
+    "bookmarks": "Əlfəcinlər",
+    "search": "Surə axtar (ad və ya nömrə)",
+    "meccan": "Məkkə",
+    "medinan": "Mədinə",
+    "noBookmarks": "Hələ heç bir əlfəcin yoxdur. Oxuyarkən ayənin üzərindəki əlfəcin ikonuna toxunun.",
+    "prev": "Əvvəlki surə",
+    "next": "Növbəti surə",
+    "smaller": "Kiçik mətn",
+    "larger": "Böyük mətn",
+    "translation": "Tərcümə",
+    "share": "Paylaş",
+    "bookmark": "Əlfəcin et",
+    "credit": "Ərəb mətni: Tanzil Layihəsi (tanzil.net), Osmanı. Türkcə mənası: Elmalılı Muhammed Hamdi Yazır."
   }
 }

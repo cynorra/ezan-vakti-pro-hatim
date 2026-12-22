@@ -11,7 +11,7 @@ import { BannerAd } from '@/components/BannerAd';
 export default function TabLayout() {
   const colorScheme = useColorScheme() ?? 'light';
   const colors = Colors[colorScheme];
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const insets = useSafeAreaInsets();
 
   useEffect(() => {
@@ -48,7 +48,7 @@ export default function TabLayout() {
             fontWeight: '700',
             marginTop: 2,
             textTransform: 'uppercase',
-            letterSpacing: 0.4,
+            letterSpacing: /^(ar|fa|ur|hi|bn)/.test(i18n.language) ? 0 : 0.4,
           },
         }}
       >

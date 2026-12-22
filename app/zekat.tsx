@@ -1,15 +1,6 @@
 import { useMemo, useState } from 'react';
-import {
-  View,
-  Text,
-  StyleSheet,
-  TouchableOpacity,
-  useColorScheme,
-  Platform,
-  ScrollView,
-  TextInput,
-  KeyboardAvoidingView,
-} from 'react-native';
+import { View, StyleSheet, TouchableOpacity, useColorScheme, Platform, ScrollView, TextInput, KeyboardAvoidingView } from 'react-native';
+import { Text } from '@/components/AppText';
 import { Stack, useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';

@@ -117,7 +117,9 @@
       "istanbul": "이스탄불 아잔",
       "mecca": "메카 아잔",
       "medina": "메디나 아잔",
-      "egypt": "이집트 아잔"
+      "egypt": "이집트 아잔",
+      "soft": "부드러운 알림 (권장)",
+      "silent": "무음"
     },
     "fasting": "월·목 단식",
     "privacy": "개인정보 처리방침",
@@ -175,7 +177,9 @@
     "sourceLabel": "출처",
     "cardSlogan": "기도 시간 및 꾸란 완독",
     "cardFooter": "Google Play에서 무료",
-    "cardFooterIos": "App Store에서 무료"
+    "cardFooterIos": "App Store에서 무료",
+    "shareImage": "이미지 카드 공유",
+    "shareText": "텍스트 공유"
   },
   "splash": {
     "subtitle": "기도 시간, 쿠란 완독, 두아를 한곳에서"
@@ -204,7 +208,10 @@
     "fastingBody": "월요일·목요일 단식을 위해 의도를 세우고 수후르를 놓치지 마세요.",
     "prayerPreReminderTitle": "{{minutes}}분 후 {{prayer}}",
     "prayerPreReminderBody": "{{city}}의 {{prayer}}까지 {{minutes}}분 남았습니다.",
-    "verseTitle": "오늘의 구절"
+    "verseTitle": "오늘의 구절",
+    "fridayTitle": "🕌 은혜로운 금요일",
+    "fridayBody": "은혜로운 금요일 보내세요! 오늘 수라 알 카프(Surah Al-Kahf) 독송과 두아(Dua) 잊지 마세요 ✨",
+    "prayerBodyNext": "{{city}} • 다음: {{next}} {{time}}"
   },
   "ramadan": {
     "badge": "라마단",
@@ -250,7 +257,8 @@
   "quickAccess": {
     "mosques": "주변 모스크",
     "zekat": "자카트 계산기",
-    "abdest": "우두 가이드"
+    "abdest": "우두 가이드",
+    "quran": "꾸란"
   },
   "location": {
     "selectCity": "도시 선택",
@@ -308,7 +316,8 @@
     "reset": "초기화",
     "choose": "디크르 선택",
     "setTarget": "목표 설정",
-    "defaultName": "디크르"
+    "defaultName": "디크르",
+    "target": "목표"
   },
   "checklist": {
     "title": "매일의 선행",
@@ -332,5 +341,34 @@
     "ramadanIn": "라마단까지 {{days}}일",
     "dua": "알라시여, 라자브와 샤반에 저희를 축복하시고 라마단에 이르게 하소서.",
     "zikr": "지크르 하기"
+  },
+  "reliability": {
+    "exactTitle": "정확한 시간에 아잔 알림",
+    "exactBody": "정시에 아잔이 울리도록 다음 화면에서 이 앱의 \"알람 및 리마인더\" 권한을 허용해 주세요.",
+    "batteryTitle": "아잔 알림을 안정적으로 유지",
+    "batteryBody": "일부 기기는 배터리 절약을 위해 알람을 지연시킵니다. 목록에서 이 앱을 찾아 \"최적화하지 않음\" / \"제한 없음\"을 선택해 주세요.",
+    "openSettings": "설정 열기",
+    "later": "나중에"
+  },
+  "quran": {
+    "title": "성 꾸란",
+    "resume": "읽던 곳부터 계속하기",
+    "ayah": "아야",
+    "surahs": "수라 목록",
+    "juz": "주즈",
+    "juzOne": "주즈",
+    "bookmarks": "북마크",
+    "search": "수라 검색 (이름 또는 번호)",
+    "meccan": "메카 장",
+    "medinan": "메디나 장",
+    "noBookmarks": "아직 북마크가 없습니다. 읽는 동안 아야의 북마크 아이콘을 누르세요.",
+    "prev": "이전 수라",
+    "next": "다음 수라",
+    "smaller": "글자 작게",
+    "larger": "글자 크게",
+    "translation": "번역",
+    "share": "공유",
+    "bookmark": "북마크",
+    "credit": "아랍어 텍스트: Tanzil Project (tanzil.net), Uthmani. 터키어 번역: Elmalili Muhammed Hamdi Yazir."
   }
 }

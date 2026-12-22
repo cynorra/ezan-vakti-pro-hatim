@@ -117,7 +117,9 @@
       "istanbul": "Istanbul Adhan",
       "mecca": "Mekka Adhan",
       "medina": "Medina Adhan",
-      "egypt": "Egyptische Adhan"
+      "egypt": "Egyptische Adhan",
+      "soft": "Zachte melding (aanbevolen)",
+      "silent": "Stil"
     },
     "fasting": "Vasten op maandag en donderdag",
     "privacy": "Privacybeleid",
@@ -175,7 +177,9 @@
     "sourceLabel": "Bron",
     "cardSlogan": "Gebedstijden & Koranlezing",
     "cardFooter": "Gratis op Google Play",
-    "cardFooterIos": "Gratis in de App Store"
+    "cardFooterIos": "Gratis in de App Store",
+    "shareImage": "Afbeelding delen",
+    "shareText": "Tekst delen"
   },
   "splash": {
     "subtitle": "Gebedstijden, khatm en dua samen"
@@ -204,7 +208,10 @@
     "fastingBody": "Maak je intentie en mis de suhoor niet voor het vasten op maandag en donderdag.",
     "prayerPreReminderTitle": "{{prayer}} over {{minutes}} min",
     "prayerPreReminderBody": "Nog {{minutes}} minuten tot {{prayer}} in {{city}}.",
-    "verseTitle": "Vers van de dag"
+    "verseTitle": "Vers van de dag",
+    "fridayTitle": "🕌 Gezegende Vrijdag",
+    "fridayBody": "Een gezegende vrijdag gewenst! Vergeet niet om vandaag Soerah Al-Kahf te lezen en dua te doen ✨",
+    "prayerBodyNext": "{{city}} • Volgende: {{next}} {{time}}"
   },
   "ramadan": {
     "badge": "RAMADAN",
@@ -250,7 +257,8 @@
   "quickAccess": {
     "mosques": "Moskeeën in de buurt",
     "zekat": "Zakat Calculator",
-    "abdest": "Wudu-gids"
+    "abdest": "Wudu-gids",
+    "quran": "Koran"
   },
   "location": {
     "selectCity": "Kies stad",
@@ -308,7 +316,8 @@
     "reset": "Reset",
     "choose": "KIES DHIKR",
     "setTarget": "Doel instellen",
-    "defaultName": "Dhikr"
+    "defaultName": "Dhikr",
+    "target": "DOEL"
   },
   "checklist": {
     "title": "Dagelijkse goede daden",
@@ -332,5 +341,34 @@
     "ramadanIn": "Nog {{days}} dagen tot Ramadan",
     "dua": "O Allah, zegen ons in Radjab en Sha'ban en laat ons de Ramadan bereiken.",
     "zikr": "Dhikr doen"
+  },
+  "reliability": {
+    "exactTitle": "Adhan op de exacte minuut",
+    "exactBody": "Om de adhan precies op de gebedstijd te laten afspelen, staat u \"Alarms & herinneringen\" toe voor deze app op het volgende scherm.",
+    "batteryTitle": "Houd de adhan betrouwbaar",
+    "batteryBody": "Sommige telefoons vertragen alarmen om batterij te besparen. Zoek deze app in de lijst en kies \"Niet optimaliseren\" / \"Onbeperkt\".",
+    "openSettings": "Instellingen openen",
+    "later": "Later"
+  },
+  "quran": {
+    "title": "Heilige Koran",
+    "resume": "Verder lezen waar je gebleven bent",
+    "ayah": "Ayah",
+    "surahs": "Soerahs",
+    "juz": "Juz",
+    "juzOne": "Juz",
+    "bookmarks": "Bladwijzers",
+    "search": "Zoek soerah (naam of nummer)",
+    "meccan": "Mekkaans",
+    "medinan": "Medinaans",
+    "noBookmarks": "Nog geen bladwijzers. Tik op het bladwijzer-icoon bij een ayah tijdens het lezen.",
+    "prev": "Vorige soerah",
+    "next": "Volgende soerah",
+    "smaller": "Kleinere tekst",
+    "larger": "Grotere tekst",
+    "translation": "Vertaling",
+    "share": "Delen",
+    "bookmark": "Bladwijzer",
+    "credit": "Arabische tekst: Tanzil Project (tanzil.net), Uthmani. Turkse vertaling: Elmalili Muhammed Hamdi Yazir."
   }
 }

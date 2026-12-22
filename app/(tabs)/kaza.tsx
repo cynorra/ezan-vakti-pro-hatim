@@ -1,14 +1,6 @@
 import { useState, useEffect } from 'react';
-import {
-  View,
-  Text,
-  StyleSheet,
-  TouchableOpacity,
-  useColorScheme,
-  ScrollView,
-  Platform,
-  Share,
-} from 'react-native';
+import { View, StyleSheet, TouchableOpacity, useColorScheme, ScrollView, Platform, Share } from 'react-native';
+import { Text } from '@/components/AppText';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import * as Haptics from 'expo-haptics';

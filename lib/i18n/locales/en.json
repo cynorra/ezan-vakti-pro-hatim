@@ -316,7 +316,8 @@
     "reset": "Reset",
     "choose": "CHOOSE DHIKR",
     "setTarget": "Set Target",
-    "defaultName": "Dhikr"
+    "defaultName": "Dhikr",
+    "target": "TARGET"
   },
   "checklist": {
     "title": "Daily Good Deeds",

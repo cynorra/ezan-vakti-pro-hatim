@@ -5,6 +5,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
 import { Colors, Spacing, FontSize, BorderRadius, Shadows } from '@/constants/theme';
 import { getQuran, getJuzStarts, getLastRead, getBookmarks, getSurah, Position } from '@/lib/quran';
+import { nameScript, surahName } from '@/lib/quran-names';
 import { InlineBanner } from '@/components/InlineBanner';
 
 type Tab = 'surah' | 'juz' | 'marks';
@@ -82,7 +83,7 @@ export default function QuranIndexScreen() {
           <View style={{ flex: 1, marginLeft: Spacing.sm }}>
             <Text style={styles.resumeLabel}>{t('quran.resume', { defaultValue: 'Kaldığın yerden devam et' })}</Text>
             <Text style={styles.resumeTitle}>
-              {lastSurah.tr} · {t('quran.ayah', { defaultValue: 'Ayet' })} {last.a}
+              {surahName(lastSurah)} · {t('quran.ayah', { defaultValue: 'Ayet' })} {last.a}
             </Text>
           </View>
           <Ionicons name="chevron-forward" size={20} color="#fff" />
@@ -129,13 +130,13 @@ export default function QuranIndexScreen() {
                   <Text style={[styles.badgeText, { color: colors.primary }]}>{s.n}</Text>
                 </View>
                 <View style={{ flex: 1 }}>
-                  <Text style={[styles.rowTitle, { color: colors.text }]}>{s.tr}</Text>
+                  <Text style={[styles.rowTitle, { color: colors.text }]}>{surahName(s)}</Text>
                   <Text style={[styles.rowSub, { color: colors.textSecondary }]}>
                     {s.en} · {s.t === 'M' ? t('quran.meccan', { defaultValue: 'Mekki' }) : t('quran.medinan', { defaultValue: 'Medeni' })} ·{' '}
                     {s.v.length} {t('quran.ayah', { defaultValue: 'Ayet' })}
                   </Text>
                 </View>
-                <Text style={[styles.arName, { color: colors.primary }]}>{s.ar}</Text>
+                {nameScript() !== 'ar' && <Text style={[styles.arName, { color: colors.primary }]}>{s.ar}</Text>}
               </TouchableOpacity>
             )}
           />
@@ -160,7 +161,7 @@ export default function QuranIndexScreen() {
                   {t('quran.juzOne', { defaultValue: 'Cüz' })} {j.juz}
                 </Text>
                 <Text style={[styles.rowSub, { color: colors.textSecondary }]}>
-                  {getSurah(j.surah)?.tr} {j.ayah}
+                  {surahName(getSurah(j.surah)!)} {j.ayah}
                 </Text>
               </View>
               <Ionicons name="chevron-forward" size={18} color={colors.textMuted} />
@@ -189,7 +190,7 @@ export default function QuranIndexScreen() {
                 <Ionicons name="bookmark" size={22} color={colors.accent} style={{ marginRight: Spacing.sm }} />
                 <View style={{ flex: 1 }}>
                   <Text style={[styles.rowTitle, { color: colors.text }]}>
-                    {s?.tr} · {m.a}
+                    {s ? surahName(s) : ''} · {m.a}
                   </Text>
                   <Text numberOfLines={1} style={[styles.rowSub, { color: colors.textSecondary }]}>
                     {s?.v[m.a - 1]?.[1]}

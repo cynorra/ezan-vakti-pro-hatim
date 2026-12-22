@@ -117,7 +117,9 @@
       "istanbul": "Istanbul Adhan",
       "mecca": "Mekka Adhan",
       "medina": "Medina Adhan",
-      "egypt": "Egyptisk Adhan"
+      "egypt": "Egyptisk Adhan",
+      "soft": "Mjuk avisering (rekommenderas)",
+      "silent": "Tyst"
     },
     "fasting": "Fasta måndag och torsdag",
     "privacy": "Integritetspolicy",
@@ -175,7 +177,9 @@
     "sourceLabel": "Källa",
     "cardSlogan": "Bönetider & koranläsning",
     "cardFooter": "Gratis på Google Play",
-    "cardFooterIos": "Gratis i App Store"
+    "cardFooterIos": "Gratis i App Store",
+    "shareImage": "Dela bild",
+    "shareText": "Dela text"
   },
   "splash": {
     "subtitle": "Bönestunder, khatm och dua på ett ställe"
@@ -204,7 +208,10 @@
     "fastingBody": "Gör din avsikt och missa inte suhur inför måndags- och torsdagsfastan.",
     "prayerPreReminderTitle": "{{prayer}} om {{minutes}} min",
     "prayerPreReminderBody": "{{minutes}} minuter kvar till {{prayer}} i {{city}}.",
-    "verseTitle": "Dagens vers"
+    "verseTitle": "Dagens vers",
+    "fridayTitle": "🕌 Välsignad fredag",
+    "fridayBody": "Ha en välsignad fredag! Glöm inte att läsa Surah Al-Kahf och göra dua idag ✨",
+    "prayerBodyNext": "{{city}} • Nästa: {{next}} {{time}}"
   },
   "ramadan": {
     "badge": "RAMADAN",
@@ -250,7 +257,8 @@
   "quickAccess": {
     "mosques": "Moskéer i närheten",
     "zekat": "Zakat-räknare",
-    "abdest": "Wudu-guide"
+    "abdest": "Wudu-guide",
+    "quran": "Koranen"
   },
   "location": {
     "selectCity": "Välj stad",
@@ -308,7 +316,8 @@
     "reset": "Återställ",
     "choose": "VÄLJ DHIKR",
     "setTarget": "Ange mål",
-    "defaultName": "Dhikr"
+    "defaultName": "Dhikr",
+    "target": "MÅL"
   },
   "checklist": {
     "title": "Dagliga goda gärningar",
@@ -332,5 +341,34 @@
     "ramadanIn": "{{days}} dagar till ramadan",
     "dua": "O Allah, välsigna oss i Rajab och Sha'ban och låt oss nå ramadan.",
     "zikr": "Gör dhikr"
+  },
+  "reliability": {
+    "exactTitle": "Adhan på exakt minut",
+    "exactBody": "För att adhan ska spelas exakt vid bönetid, tillåt \"Larm och påminnelser\" för den här appen på nästa skärm.",
+    "batteryTitle": "Håll adhan tillförlitlig",
+    "batteryBody": "Vissa telefoner fördröjer larm för att spara batteri. Hitta den här appen i listan och välj \"Optimera inte\" / \"Obegränsad\".",
+    "openSettings": "Öppna inställningar",
+    "later": "Senare"
+  },
+  "quran": {
+    "title": "Heliga Koranen",
+    "resume": "Fortsätt där du slutade",
+    "ayah": "Ayah",
+    "surahs": "Suror",
+    "juz": "Juz",
+    "juzOne": "Juz",
+    "bookmarks": "Bokmärken",
+    "search": "Sök sura (namn eller nummer)",
+    "meccan": "Makkah",
+    "medinan": "Madinah",
+    "noBookmarks": "Inga bokmärken än. Tryck på bokmärkesikonen på en ayah medan du läser.",
+    "prev": "Föregående sura",
+    "next": "Nästa sura",
+    "smaller": "Minska text",
+    "larger": "Öka text",
+    "translation": "Översättning",
+    "share": "Dela",
+    "bookmark": "Bokmärke",
+    "credit": "Arabisk text: Tanzil Project (tanzil.net), Uthmani. Turkisk mening: Elmalili Muhammed Hamdi Yazir."
   }
 }

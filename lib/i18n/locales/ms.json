@@ -117,7 +117,9 @@
       "istanbul": "Azan Istanbul",
       "mecca": "Azan Makkah",
       "medina": "Azan Madinah",
-      "egypt": "Azan Mesir"
+      "egypt": "Azan Mesir",
+      "soft": "Pemberitahuan lembut (disyorkan)",
+      "silent": "Senyap"
     },
     "fasting": "Puasa Isnin dan Khamis",
     "privacy": "Dasar privasi",
@@ -175,7 +177,9 @@
     "sourceLabel": "Sumber",
     "cardSlogan": "Waktu Solat & Khatam Quran",
     "cardFooter": "Percuma di Google Play",
-    "cardFooterIos": "Percuma di App Store"
+    "cardFooterIos": "Percuma di App Store",
+    "shareImage": "Kongsi Kad",
+    "shareText": "Kongsi Teks"
   },
   "splash": {
     "subtitle": "Waktu solat, khatam dan doa di satu tempat"
@@ -204,7 +208,10 @@
     "fastingBody": "Pasang niat dan jangan tinggalkan sahur untuk puasa Isnin dan Khamis.",
     "prayerPreReminderTitle": "{{prayer}} dalam {{minutes}} minit",
     "prayerPreReminderBody": "{{minutes}} minit lagi sebelum {{prayer}} di {{city}}.",
-    "verseTitle": "Ayat hari ini"
+    "verseTitle": "Ayat hari ini",
+    "fridayTitle": "🕌 Jumaat Barakah",
+    "fridayBody": "Selamat Hari Jumaat! Jangan lupa membaca Surah Al-Kahfi dan berdoa hari ini ✨",
+    "prayerBodyNext": "{{city}} • Seterusnya: {{next}} {{time}}"
   },
   "ramadan": {
     "badge": "RAMADAN",
@@ -250,7 +257,8 @@
   "quickAccess": {
     "mosques": "Masjid Berdekatan",
     "zekat": "Kalkulator Zakat",
-    "abdest": "Panduan Wuduk"
+    "abdest": "Panduan Wuduk",
+    "quran": "Al-Quran"
   },
   "location": {
     "selectCity": "Pilih Bandar",
@@ -308,7 +316,8 @@
     "reset": "Set Semula",
     "choose": "PILIH ZIKIR",
     "setTarget": "Tetapkan Sasaran",
-    "defaultName": "Zikir"
+    "defaultName": "Zikir",
+    "target": "SASARAN"
   },
   "checklist": {
     "title": "Amalan Baik Harian",
@@ -332,5 +341,34 @@
     "ramadanIn": "{{days}} hari lagi ke Ramadan",
     "dua": "Ya Allah, berkatilah kami pada bulan Rejab dan Syaaban, dan sampaikanlah kami ke bulan Ramadan.",
     "zikr": "Berzikir"
+  },
+  "reliability": {
+    "exactTitle": "Azan pada minit yang tepat",
+    "exactBody": "Untuk membunyikan azan tepat pada waktu solat, benarkan \"Penggera & peringatan\" untuk aplikasi ini di skrin seterusnya.",
+    "batteryTitle": "Kekalkan kebolehpercayaan azan",
+    "batteryBody": "Sesetengah telefon melambat-lambatkan penggera untuk jimat bateri. Cari aplikasi ini dalam senarai dan pilih \"Jangan optimalkan\" / \"Tiada had\".",
+    "openSettings": "Buka tetapan",
+    "later": "Kemudian"
+  },
+  "quran": {
+    "title": "Al-Quran al-Karim",
+    "resume": "Teruskan dari tempat terakhir",
+    "ayah": "Ayat",
+    "surahs": "Surah",
+    "juz": "Juzuk",
+    "juzOne": "Juzuk",
+    "bookmarks": "Penanda buku",
+    "search": "Cari surah (nama atau nombor)",
+    "meccan": "Makkiyah",
+    "medinan": "Madaniyah",
+    "noBookmarks": "Tiada penanda buku lagi. Ketik ikon penanda buku pada ayat semasa membaca.",
+    "prev": "Surah sebelumnya",
+    "next": "Surah seterusnya",
+    "smaller": "Teks lebih kecil",
+    "larger": "Teks lebih besar",
+    "translation": "Terjemahan",
+    "share": "Kongsi",
+    "bookmark": "Penanda buku",
+    "credit": "Teks Bahasa Arab: Tanzil Project (tanzil.net), Uthmani. Terjemahan Bahasa Turki: Elmalili Muhammed Hamdi Yazir."
   }
 }

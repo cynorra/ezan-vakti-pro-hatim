@@ -1,6 +1,7 @@
 import { forwardRef } from 'react';
 import { useTranslation } from 'react-i18next';
-import { View, Text, StyleSheet, Image, Platform } from 'react-native';
+import { View, StyleSheet, Image, Platform } from 'react-native';
+import { Text } from '@/components/AppText';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { Dua } from '@/lib/data/duas';
