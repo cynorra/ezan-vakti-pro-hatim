@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "礼拝時間の計算とキブラ（礼拝の方向）の表示に位置情報を使用します。",
+    "NSMotionUsageDescription": "キブラコンパスのためにモーションセンサーを使用します。",
+    "NSUserTrackingUsageDescription": "より関連性の高い広告を表示するために使用します。"
+  }
+}

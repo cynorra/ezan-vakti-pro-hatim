@@ -1,16 +1,7 @@
 import { useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import {
-  View,
-  Text,
-  StyleSheet,
-  ScrollView,
-  TouchableOpacity,
-  useColorScheme,
-  Platform,
-  Share,
-  ActivityIndicator,
-} from 'react-native';
+import { View, StyleSheet, ScrollView, TouchableOpacity, useColorScheme, Platform, Share, ActivityIndicator } from 'react-native';
+import { Text } from '@/components/AppText';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { captureRef } from 'react-native-view-shot';
@@ -23,7 +14,6 @@ import { ShareableDuaCard } from '@/components/ShareableDuaCard';
 import { dailyDuas, duaCategories, getDailyDua, localizeDua, Dua } from '@/lib/data/duas';
 import { formatDuaShareMessage } from '@/lib/share';
 import { getHijriDate } from '@/lib/hijri';
-import { InlineBanner } from '@/components/InlineBanner';
 import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
 
 const CATEGORY_ICONS: Record<string, string> = {
@@ -293,8 +283,7 @@ export default function DuaScreen() {
               )}
             </View>
           ))}
-          <View style={{ height: 100 }} />
-          <InlineBanner placement="dua" />
+          <View style={{ height: 24 }} />
         </ScrollView>
 
         {/* Off-screen Image Card for Dynamic Capture */}

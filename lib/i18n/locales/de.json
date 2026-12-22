@@ -117,7 +117,9 @@
       "istanbul": "Istanbul-Adhan",
       "mecca": "Mekka-Adhan",
       "medina": "Medina-Adhan",
-      "egypt": "Ägyptischer Adhan"
+      "egypt": "Ägyptischer Adhan",
+      "soft": "Sanfte Benachrichtigung (empfohlen)",
+      "silent": "Stumm"
     },
     "fasting": "Fasten montags und donnerstags",
     "privacy": "Datenschutzerklärung",
@@ -175,7 +177,9 @@
     "sourceLabel": "Quelle",
     "cardSlogan": "Gebetszeiten & Koran-Tracker",
     "cardFooter": "Kostenlos bei Google Play",
-    "cardFooterIos": "Kostenlos im App Store"
+    "cardFooterIos": "Kostenlos im App Store",
+    "shareImage": "Bild teilen",
+    "shareText": "Text teilen"
   },
   "splash": {
     "subtitle": "Gebetszeiten, Khatm und Dua an einem Ort"
@@ -204,7 +208,10 @@
     "fastingBody": "Fasse die Absicht und verpasse den Sahur für das Montags- und Donnerstagsfasten nicht.",
     "prayerPreReminderTitle": "{{prayer}} in {{minutes}} Min.",
     "prayerPreReminderBody": "Noch {{minutes}} Minuten bis {{prayer}} in {{city}}.",
-    "verseTitle": "Vers des Tages"
+    "verseTitle": "Vers des Tages",
+    "fridayTitle": "🕌 Gesegneter Freitag",
+    "fridayBody": "Einen gesegneten Freitag! Vergiss nicht, heute Sure Al-Kahf zu lesen und Bittgebete zu sprechen ✨",
+    "prayerBodyNext": "{{city}} • Nächstes: {{next}} {{time}}"
   },
   "ramadan": {
     "badge": "RAMADAN",
@@ -250,7 +257,8 @@
   "quickAccess": {
     "mosques": "Moscheen in der Nähe",
     "zekat": "Zakat-Rechner",
-    "abdest": "Wudu-Anleitung"
+    "abdest": "Wudu-Anleitung",
+    "quran": "Koran"
   },
   "location": {
     "selectCity": "Stadt wählen",
@@ -308,7 +316,8 @@
     "reset": "Zurücksetzen",
     "choose": "DHIKR WÄHLEN",
     "setTarget": "Ziel festlegen",
-    "defaultName": "Dhikr"
+    "defaultName": "Dhikr",
+    "target": "ZIEL"
   },
   "checklist": {
     "title": "Tägliche gute Taten",
@@ -332,5 +341,34 @@
     "ramadanIn": "Noch {{days}} Tage bis Ramadan",
     "dua": "O Allah, segne uns im Radschab und Schaban und lass uns den Ramadan erreichen.",
     "zikr": "Dhikr machen"
+  },
+  "reliability": {
+    "exactTitle": "Adhan auf die Minute genau",
+    "exactBody": "Damit der Adhan pünktlich ertönt, erlaube im nächsten Schritt \"Wecker & Erinnerungen\" für diese App.",
+    "batteryTitle": "Adhan zuverlässig halten",
+    "batteryBody": "Manche Telefone verzögern Alarme, um Akku zu sparen. Suche diese App in der Liste und wähle \"Nicht optimieren\" / \"Uneingeschränkt\".",
+    "openSettings": "Einstellungen öffnen",
+    "later": "Später"
+  },
+  "quran": {
+    "title": "Heiliger Koran",
+    "resume": "Weiterlesen, wo du aufgehört hast",
+    "ayah": "Ayah",
+    "surahs": "Suren",
+    "juz": "Dschuz",
+    "juzOne": "Dschuz",
+    "bookmarks": "Lesezeichen",
+    "search": "Sure suchen (Name oder Nummer)",
+    "meccan": "Mekkanisch",
+    "medinan": "Medinisch",
+    "noBookmarks": "Noch keine Lesezeichen. Tippe beim Lesen auf das Lesezeichen-Symbol bei einer Ayah.",
+    "prev": "Vorherige Sure",
+    "next": "Nächste Sure",
+    "smaller": "Kleinerer Text",
+    "larger": "Größerer Text",
+    "translation": "Übersetzung",
+    "share": "Teilen",
+    "bookmark": "Lesezeichen",
+    "credit": "Arabischer Text: Tanzil Project (tanzil.net), Uthmani. Türkische Bedeutung: Elmalili Muhammed Hamdi Yazir."
   }
 }

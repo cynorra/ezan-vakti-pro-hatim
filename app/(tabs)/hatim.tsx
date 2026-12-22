@@ -1,22 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
-import {
-  View,
-  Text,
-  StyleSheet,
-  ScrollView,
-  TouchableOpacity,
-  useColorScheme,
-  Modal,
-  Pressable,
-  SafeAreaView,
-  TextInput,
-  ActivityIndicator,
-  Platform,
-  Share,
-  Alert,
-  Linking,
-} from 'react-native';
+import { View, StyleSheet, ScrollView, TouchableOpacity, useColorScheme, Modal, Pressable, SafeAreaView, TextInput, ActivityIndicator, Platform, Share, Alert, Linking } from 'react-native';
+import { Text } from '@/components/AppText';
 import { useLocalSearchParams } from 'expo-router';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as Haptics from 'expo-haptics';
@@ -28,10 +13,10 @@ import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Colors, Spacing, FontSize, BorderRadius, Shadows, Gradients } from '@/constants/theme';
 import { quranJuzData, Juz } from '@/lib/data/quran-juz';
+import { juzLabel, localizeSurahList } from '@/lib/quran-names';
 import { hatimService, JuzTakenError, SharedHatim, SharedHatimJuz } from '@/lib/services/hatim-service';
 import { STORE_URL } from '@/lib/share';
 import { localWeekStartKey } from '@/lib/date-keys';
-import { InlineBanner } from '@/components/InlineBanner';
 import { showInterstitialIfDue } from '@/lib/ads';
 import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
 import { isObjectionable } from '@/lib/moderation';
@@ -577,8 +562,8 @@ export default function HatimScreen() {
                     <Text style={[styles.juzNum, { color: progress[juz.number] ? '#fff' : colors.primary }]}>
                       {juz.number}
                     </Text>
-                    <Text style={[styles.juzName, { color: progress[juz.number] ? 'rgba(255,255,255,0.7)' : colors.textMuted }]}>
-                      {juz.name.split(' ')[0]}
+                    <Text numberOfLines={1} adjustsFontSizeToFit style={[styles.juzName, { color: progress[juz.number] ? 'rgba(255,255,255,0.7)' : colors.textMuted }]}>
+                      {juzLabel(juz)}
                     </Text>
                     {progress[juz.number] && (
                       <Ionicons name="checkmark-circle" size={14} color={colors.accent} style={styles.checkIcon} />
@@ -690,8 +675,7 @@ export default function HatimScreen() {
             )}
           </View>
         )}
-        <View style={{ height: 120 }} />
-        <InlineBanner placement="hatim" />
+        <View style={{ height: 24 }} />
       </ScrollView>
 
       {/* Jüz Detay Modal */}
@@ -707,7 +691,7 @@ export default function HatimScreen() {
             <View style={styles.modalBody}>
               <View style={styles.detailRow}>
                 <Text style={styles.detailLabel}>{t('hatim.startSurah')}</Text>
-                <Text style={[styles.detailValue, { color: colors.primary }]}>{selectedJuz?.startSurah}</Text>
+                <Text style={[styles.detailValue, { color: colors.primary }]}>{selectedJuz ? localizeSurahList(selectedJuz.startSurah) : ''}</Text>
               </View>
               <View style={styles.detailRow}>
                 <Text style={styles.detailLabel}>{t('hatim.pages')}</Text>
@@ -715,7 +699,7 @@ export default function HatimScreen() {
               </View>
               <View style={styles.detailRow}>
                 <Text style={styles.detailLabel}>{t('hatim.containsSurahs')}</Text>
-                <Text style={[styles.detailValue, { fontSize: 10, flex: 1, textAlign: 'right' }]}>{selectedJuz?.surahs}</Text>
+                <Text style={[styles.detailValue, { fontSize: 10, flex: 1, textAlign: 'right' }]}>{selectedJuz ? localizeSurahList(selectedJuz.surahs) : ''}</Text>
               </View>
             </View>
           </View>

@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "La tua posizione serve a calcolare gli orari di preghiera e a mostrare la direzione della Qibla.",
+    "NSMotionUsageDescription": "Il sensore di movimento serve per la bussola della Qibla.",
+    "NSUserTrackingUsageDescription": "Serve a mostrarti annunci più pertinenti."
+  }
+}

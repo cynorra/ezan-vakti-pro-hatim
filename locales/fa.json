@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "موقعیت مکانی شما برای محاسبه اوقات نماز و نمایش جهت قبله استفاده می‌شود.",
+    "NSMotionUsageDescription": "حسگر حرکت برای قطب‌نمای قبله استفاده می‌شود.",
+    "NSUserTrackingUsageDescription": "برای نمایش تبلیغات مرتبط‌تر به شما استفاده می‌شود."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "Məkanınız namaz vaxtlarını hesablamaq və qibləni göstərmək üçün istifadə olunur.",
+    "NSMotionUsageDescription": "Hərəkət sensoru qiblə kompası üçün istifadə olunur.",
+    "NSUserTrackingUsageDescription": "Sizə daha uyğun reklamlar göstərmək üçün istifadə olunur."
+  }
+}

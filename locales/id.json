@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "Lokasi Anda digunakan untuk menghitung waktu salat dan menampilkan arah kiblat.",
+    "NSMotionUsageDescription": "Sensor gerak digunakan untuk kompas kiblat.",
+    "NSUserTrackingUsageDescription": "Digunakan untuk menampilkan iklan yang lebih relevan bagi Anda."
+  }
+}

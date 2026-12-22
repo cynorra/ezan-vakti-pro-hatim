@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "Namaz vakitlerini hesaplamak ve kıble yönünü göstermek için konumunuz kullanılır.",
+    "NSMotionUsageDescription": "Kıble pusulası için hareket sensörü kullanılır.",
+    "NSUserTrackingUsageDescription": "Size daha ilgili reklamlar gösterebilmek için kullanılır."
+  }
+}

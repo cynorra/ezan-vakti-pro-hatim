@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "기도 시간을 계산하고 키블라 방향을 표시하기 위해 위치 정보를 사용합니다.",
+    "NSMotionUsageDescription": "키블라 나침반을 위해 모션 센서를 사용합니다.",
+    "NSUserTrackingUsageDescription": "더 관련성 높은 광고를 보여 드리기 위해 사용됩니다."
+  }
+}

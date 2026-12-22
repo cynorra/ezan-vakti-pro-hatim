@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "Dein Standort wird verwendet, um die Gebetszeiten zu berechnen und die Gebetsrichtung (Qibla) anzuzeigen.",
+    "NSMotionUsageDescription": "Der Bewegungssensor wird für den Qibla-Kompass verwendet.",
+    "NSUserTrackingUsageDescription": "Wird verwendet, um dir relevantere Werbung anzuzeigen."
+  }
+}

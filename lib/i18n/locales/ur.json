@@ -117,7 +117,9 @@
       "istanbul": "استنبول اذان",
       "mecca": "مکہ اذان",
       "medina": "مدینہ اذان",
-      "egypt": "مصری اذان"
+      "egypt": "مصری اذان",
+      "soft": "نرم نوٹیفکیشن (تجویز کردہ)",
+      "silent": "خاموش"
     },
     "fasting": "پیر اور جمعرات کا روزہ",
     "privacy": "رازداری کی پالیسی",
@@ -175,7 +177,9 @@
     "sourceLabel": "ماخذ",
     "cardSlogan": "نماز کے اوقات اور ختمِ قرآن",
     "cardFooter": "Google Play سے مفت ڈاؤن لوڈ کریں",
-    "cardFooterIos": "App Store پر مفت"
+    "cardFooterIos": "App Store پر مفت",
+    "shareImage": "تصویر شیئر کریں",
+    "shareText": "متن شیئر کریں"
   },
   "splash": {
     "subtitle": "اوقاتِ نماز، ختم اور دعائیں ایک ساتھ"
@@ -204,7 +208,10 @@
     "fastingBody": "پیر اور جمعرات کے روزے کی نیت کریں اور سحری نہ چھوڑیں۔",
     "prayerPreReminderTitle": "{{minutes}} منٹ بعد {{prayer}}",
     "prayerPreReminderBody": "{{city}} میں {{prayer}} میں {{minutes}} منٹ باقی ہیں۔",
-    "verseTitle": "آج کی آیت"
+    "verseTitle": "آج کی آیت",
+    "fridayTitle": "🕌 جمعہ مبارک",
+    "fridayBody": "جمعہ مبارک! آج سورۃ الکہف پڑھنا اور دعا کرنا نہ بھولیں ✨",
+    "prayerBodyNext": "{{city}} • اگلی: {{next}} {{time}}"
   },
   "ramadan": {
     "badge": "رمضان",
@@ -250,7 +257,8 @@
   "quickAccess": {
     "mosques": "قریبی مساجد",
     "zekat": "زکوٰۃ کیلکولیٹر",
-    "abdest": "طریقہ وضو"
+    "abdest": "طریقہ وضو",
+    "quran": "قرآن"
   },
   "location": {
     "selectCity": "شہر منتخب کریں",
@@ -308,7 +316,8 @@
     "reset": "ری سیٹ",
     "choose": "ذکر منتخب کریں",
     "setTarget": "ہدف مقرر کریں",
-    "defaultName": "ذکر"
+    "defaultName": "ذکر",
+    "target": "ہدف"
   },
   "checklist": {
     "title": "روزانہ کے اچھے اعمال",
@@ -332,5 +341,34 @@
     "ramadanIn": "رمضان میں {{days}} دن باقی",
     "dua": "اے اللہ! ہمارے لیے رجب اور شعبان میں برکت دے اور ہمیں رمضان تک پہنچا۔",
     "zikr": "ذکر کریں"
+  },
+  "reliability": {
+    "exactTitle": "عین وقت پر اذان",
+    "exactBody": "نماز کے عین وقت پر اذان کے لیے، اگلی اسکرین پر اس ایپ کے لیے \"الارم اور یاد دہانیاں\" کی اجازت دیں۔",
+    "batteryTitle": "اذان کو باقاعدہ رکھیں",
+    "batteryBody": "کچھ فون بیٹری بچانے کے لیے الارم میں تاخیر کرتے ہیں۔ فہرست میں اس ایپ کو تلاش کریں اور \"بہتر نہ بنائیں\" / \"غیر محدود\" منتخب کریں۔",
+    "openSettings": "سیٹنگز کھولیں",
+    "later": "بعد میں"
+  },
+  "quran": {
+    "title": "قرآن مجید",
+    "resume": "وہیں سے شروع کریں جہاں سے چھوڑا تھا",
+    "ayah": "آیت",
+    "surahs": "سورتیں",
+    "juz": "پارے",
+    "juzOne": "پارہ",
+    "bookmarks": "بک مارکس",
+    "search": "سورت تلاش کریں (نام یا نمبر)",
+    "meccan": "مکی",
+    "medinan": "مدنی",
+    "noBookmarks": "ابھی کوئی بک مارک نہیں ہے۔ پڑھتے وقت کسی آیت پر بک مارک آئیکن پر ٹیپ کریں۔",
+    "prev": "پچھلی سورت",
+    "next": "اگلی سورت",
+    "smaller": "چھوٹا متن",
+    "larger": "بڑا متن",
+    "translation": "ترجمہ",
+    "share": "شیئر کریں",
+    "bookmark": "بک مارک",
+    "credit": "عربی متن: Tanzil Project (tanzil.net)، عثمانی۔ ترکی مفہوم: Elmalili Muhammed Hamdi Yazir۔"
   }
 }

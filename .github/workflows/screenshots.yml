@@ -44,7 +44,7 @@ jobs:
           xcrun simctl status_bar "$UDID" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4
           xcrun simctl location "$UDID" set 41.0082,28.9784
           names=(1-vakitler 2-hatim 3-dua 4-zikirmatik 5-kible 6-kuran)
-          for lang in tr:tr_TR en:en_US; do
+          for lang in en:en_US ar:ar_SA; do
             code=${lang%:*}; mkdir -p shots/$code
             xcrun simctl uninstall "$UDID" com.cynnora.ezanvakti || true
             xcrun simctl install "$UDID" "$APP"

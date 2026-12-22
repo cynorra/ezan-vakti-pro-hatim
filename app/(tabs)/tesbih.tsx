@@ -1,18 +1,6 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
-import {
-  View,
-  Text,
-  StyleSheet,
-  TouchableOpacity,
-  useColorScheme,
-  TextInput,
-  ActivityIndicator,
-  Platform,
-  Dimensions,
-  ScrollView,
-  Modal,
-  Animated,
-} from 'react-native';
+import { View, StyleSheet, TouchableOpacity, useColorScheme, TextInput, ActivityIndicator, Platform, Dimensions, ScrollView, Modal, Animated } from 'react-native';
+import { Text } from '@/components/AppText';
 import Svg, { Circle } from 'react-native-svg';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -25,7 +13,6 @@ import { logTesbihStarted, logEvent } from '@/lib/analytics';
 import { useTranslation } from 'react-i18next';
 import { showInterstitialIfDue } from '@/lib/ads';
 import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
-import { InlineBanner } from '@/components/InlineBanner';
 
 interface Dhikr {
   id: string;
@@ -252,7 +239,7 @@ export default function TesbihScreen() {
                 }}
               >
                 <Text style={[styles.targetText, { color: colors.primary }]}>
-                  HEDEF: {currentDhikr.target} ✎
+                  {t('tesbih.target')}: {currentDhikr.target} ✎
                 </Text>
               </TouchableOpacity>
             </LinearGradient>
@@ -314,8 +301,7 @@ export default function TesbihScreen() {
             ))}
           </ScrollView>
         </View>
-        <InlineBanner placement="tesbih" />
-        <View style={{ height: 100 }} />
+        <View style={{ height: 24 }} />
       </ScrollView>
 
       {/* Hedef Düzenleme Modalı */}

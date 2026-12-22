@@ -1,16 +1,7 @@
 import { useState, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
-import {
-  View,
-  Text,
-  StyleSheet,
-  Modal,
-  TouchableOpacity,
-  TextInput,
-  FlatList,
-  useColorScheme,
-  SafeAreaView,
-} from 'react-native';
+import { View, StyleSheet, Modal, TouchableOpacity, TextInput, FlatList, useColorScheme, SafeAreaView } from 'react-native';
+import { Text } from '@/components/AppText';
 import { Ionicons } from '@expo/vector-icons';
 import { Colors, Spacing, FontSize, BorderRadius } from '@/constants/theme';
 import { turkishCities, City } from '@/lib/data/cities';

@@ -117,7 +117,9 @@
       "istanbul": "Adhan d'Istanbul",
       "mecca": "Adhan de La Mecque",
       "medina": "Adhan de Médine",
-      "egypt": "Adhan égyptien"
+      "egypt": "Adhan égyptien",
+      "soft": "Notification douce (recommandée)",
+      "silent": "Silencieux"
     },
     "fasting": "Jeûne du lundi et du jeudi",
     "privacy": "Politique de confidentialité",
@@ -175,7 +177,9 @@
     "sourceLabel": "Source",
     "cardSlogan": "Horaires de prière & suivi du Coran",
     "cardFooter": "Gratuit sur Google Play",
-    "cardFooterIos": "Gratuit sur l’App Store"
+    "cardFooterIos": "Gratuit sur l’App Store",
+    "shareImage": "Partager l'image",
+    "shareText": "Partager le texte"
   },
   "splash": {
     "subtitle": "Heures de prière, khatm et invocations réunis"
@@ -204,7 +208,10 @@
     "fastingBody": "Formulez l'intention et n'oubliez pas le sahour pour le jeûne du lundi et du jeudi.",
     "prayerPreReminderTitle": "{{prayer}} dans {{minutes}} min",
     "prayerPreReminderBody": "Plus que {{minutes}} minutes avant {{prayer}} à {{city}}.",
-    "verseTitle": "Verset du jour"
+    "verseTitle": "Verset du jour",
+    "fridayTitle": "🕌 Vendredi béni",
+    "fridayBody": "Passez un béni vendredi ! N'oubliez pas de lire la sourate Al-Kahf et de faire des invocations aujourd'hui ✨",
+    "prayerBodyNext": "{{city}} • Prochaine : {{next}} {{time}}"
   },
   "ramadan": {
     "badge": "RAMADAN",
@@ -250,7 +257,8 @@
   "quickAccess": {
     "mosques": "Mosquées à proximité",
     "zekat": "Calculateur de Zakat",
-    "abdest": "Guide des ablutions"
+    "abdest": "Guide des ablutions",
+    "quran": "Coran"
   },
   "location": {
     "selectCity": "Choisir une ville",
@@ -308,7 +316,8 @@
     "reset": "Réinitialiser",
     "choose": "CHOISIR UN DHIKR",
     "setTarget": "Définir un objectif",
-    "defaultName": "Dhikr"
+    "defaultName": "Dhikr",
+    "target": "OBJECTIF"
   },
   "checklist": {
     "title": "Bonnes actions quotidiennes",
@@ -332,5 +341,34 @@
     "ramadanIn": "{{days}} jours avant le Ramadan",
     "dua": "Ô Allah, bénis-nous en Rajab et Chaabane et fais-nous atteindre le Ramadan.",
     "zikr": "Faire le dhikr"
+  },
+  "reliability": {
+    "exactTitle": "Adhan à la minute exacte",
+    "exactBody": "Pour faire retentir l'adhan exactement à l'heure de la prière, autorisez « Alarmes et rappels » pour cette application sur l'écran suivant.",
+    "batteryTitle": "Garder l'adhan fiable",
+    "batteryBody": "Certains téléphones retardent les alarmes pour économiser la batterie. Trouvez cette application dans la liste et choisissez « Non optimisé » / « Non restreint ».",
+    "openSettings": "Ouvrir les paramètres",
+    "later": "Plus tard"
+  },
+  "quran": {
+    "title": "Noble Coran",
+    "resume": "Continuer la lecture",
+    "ayah": "Verset",
+    "surahs": "Sourates",
+    "juz": "Juz",
+    "juzOne": "Juz",
+    "bookmarks": "Marque-pages",
+    "search": "Rechercher une sourate (nom ou numéro)",
+    "meccan": "Mecquoise",
+    "medinan": "Médinoise",
+    "noBookmarks": "Aucun marque-page pour l'instant. Appuyez sur l'icône de marque-page d'un verset pendant la lecture.",
+    "prev": "Sourate précédente",
+    "next": "Sourate suivante",
+    "smaller": "Texte plus petit",
+    "larger": "Texte plus grand",
+    "translation": "Traduction",
+    "share": "Partager",
+    "bookmark": "Marquer",
+    "credit": "Texte arabe : Tanzil Project (tanzil.net), Uthmani. Signification en turc : Elmalili Muhammed Hamdi Yazir."
   }
 }

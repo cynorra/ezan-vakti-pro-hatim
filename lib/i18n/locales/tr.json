@@ -319,7 +319,8 @@
     "reset": "Sıfırla",
     "choose": "ZİKİR SEÇİMİ",
     "setTarget": "Hedef Belirle",
-    "defaultName": "Zikir"
+    "defaultName": "Zikir",
+    "target": "HEDEF"
   },
   "checklist": {
     "title": "Günlük Amel Defteri",

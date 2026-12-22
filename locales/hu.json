@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "A tartózkodási helyed az imaidők kiszámításához és a Kibla irányának megjelenítéséhez szükséges.",
+    "NSMotionUsageDescription": "A mozgásérzékelőt a Kibla iránytű használja.",
+    "NSUserTrackingUsageDescription": "Relevánsabb hirdetések megjelenítésére szolgál."
+  }
+}

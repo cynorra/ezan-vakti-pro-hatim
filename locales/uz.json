@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "Joylashuvingiz namoz vaqtlarini hisoblash va qibla yo'nalishini ko'rsatish uchun ishlatiladi.",
+    "NSMotionUsageDescription": "Harakat sensori qibla kompasi uchun ishlatiladi.",
+    "NSUserTrackingUsageDescription": "Sizga mosroq reklamalarni ko'rsatish uchun ishlatiladi."
+  }
+}

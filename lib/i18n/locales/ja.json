@@ -117,7 +117,9 @@
       "istanbul": "イスタンブールのアザーン",
       "mecca": "メッカのアザーン",
       "medina": "マディーナのアザーン",
-      "egypt": "エジプトのアザーン"
+      "egypt": "エジプトのアザーン",
+      "soft": "控えめな通知（推奨）",
+      "silent": "消音"
     },
     "fasting": "月・木の断食",
     "privacy": "プライバシーポリシー",
@@ -175,7 +177,9 @@
     "sourceLabel": "出典",
     "cardSlogan": "礼拝時刻とクルアーン読誦",
     "cardFooter": "Google Playで無料",
-    "cardFooterIos": "App Storeで無料"
+    "cardFooterIos": "App Storeで無料",
+    "shareImage": "画像を共有",
+    "shareText": "テキストを共有"
   },
   "splash": {
     "subtitle": "礼拝時間、ハトム、ドゥアーをこれひとつで"
@@ -204,7 +208,10 @@
     "fastingBody": "月曜・木曜の断食のために意図を立て、スフールを忘れずに。",
     "prayerPreReminderTitle": "{{prayer}}まであと{{minutes}}分",
     "prayerPreReminderBody": "{{city}}の{{prayer}}まであと{{minutes}}分です。",
-    "verseTitle": "今日の節"
+    "verseTitle": "今日の節",
+    "fridayTitle": "🕌 祝福された金曜日",
+    "fridayBody": "素晴らしい金曜日をお過ごしください！今日アル・ケーフ章を読み、ドゥアーを唱えるのを忘れないでください✨",
+    "prayerBodyNext": "{{city}} • 次: {{next}} {{time}}"
   },
   "ramadan": {
     "badge": "ラマダーン",
@@ -250,7 +257,8 @@
   "quickAccess": {
     "mosques": "近くのモスク",
     "zekat": "ザカート計算機",
-    "abdest": "ウドゥガイド"
+    "abdest": "ウドゥガイド",
+    "quran": "クルアーン"
   },
   "location": {
     "selectCity": "都市を選択",
@@ -308,7 +316,8 @@
     "reset": "リセット",
     "choose": "ズィクルを選択",
     "setTarget": "目標を設定",
-    "defaultName": "ズィクル"
+    "defaultName": "ズィクル",
+    "target": "目標"
   },
   "checklist": {
     "title": "毎日の善行",
@@ -332,5 +341,34 @@
     "ramadanIn": "ラマダンまであと{{days}}日",
     "dua": "アッラーよ、ラジャブ月とシャアバーン月に祝福を与え、ラマダンを迎えさせてください。",
     "zikr": "ズィクルする"
+  },
+  "reliability": {
+    "exactTitle": "正確な時刻にアザーンを通知",
+    "exactBody": "礼拝時間に正確にアザーンを鳴らすため、次の画面でこのアプリの「アラームとリマインダー」を許可してください。",
+    "batteryTitle": "アザーン通知の信頼性を維持",
+    "batteryBody": "一部の端末はバッテリー節約のためアラームを遅らせます。一覧からアプリを探し、「最適化しない」/「制限なし」を選択してください。",
+    "openSettings": "設定を開く",
+    "later": "後で"
+  },
+  "quran": {
+    "title": "聖クルアーン",
+    "resume": "前回の続きから読む",
+    "ayah": "アーヤ",
+    "surahs": "章（スーラ）",
+    "juz": "ジュズウ",
+    "juzOne": "ジュズウ",
+    "bookmarks": "ブックマーク",
+    "search": "スーラを検索（名前または番号）",
+    "meccan": "マッカ啓降",
+    "medinan": "マディーナ啓降",
+    "noBookmarks": "ブックマークはまだありません。読書中にアーヤのブックマークアイコンをタップしてください。",
+    "prev": "前のスーラ",
+    "next": "次のスーラ",
+    "smaller": "文字を小さく",
+    "larger": "文字を大きく",
+    "translation": "翻訳",
+    "share": "共有",
+    "bookmark": "ブックマーク",
+    "credit": "アラビア語原文: Tanzil Project (tanzil.net)、ウスマーニー体。トルコ語訳: Elmalili Muhammed Hamdi Yazir。"
   }
 }

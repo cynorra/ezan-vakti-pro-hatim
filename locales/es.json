@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "Tu ubicación se usa para calcular los horarios de oración y mostrar la dirección de la Qibla.",
+    "NSMotionUsageDescription": "El sensor de movimiento se usa para la brújula de la Qibla.",
+    "NSUserTrackingUsageDescription": "Se usa para mostrarte anuncios más relevantes."
+  }
+}

@@ -117,7 +117,9 @@
       "istanbul": "Istanbuli ezan",
       "mecca": "Mekki ezan",
       "medina": "Medini ezan",
-      "egypt": "Egipatski ezan"
+      "egypt": "Egipatski ezan",
+      "soft": "Blago obavještenje (preporučeno)",
+      "silent": "Nečujno"
     },
     "fasting": "Post ponedjeljkom i četvrtkom",
     "privacy": "Politika privatnosti",
@@ -175,7 +177,9 @@
     "sourceLabel": "Izvor",
     "cardSlogan": "Vaktija i praćenje hatme",
     "cardFooter": "Besplatno na Google Playu",
-    "cardFooterIos": "Besplatno na App Storeu"
+    "cardFooterIos": "Besplatno na App Storeu",
+    "shareImage": "Podijeli karticu",
+    "shareText": "Podijeli tekst"
   },
   "splash": {
     "subtitle": "Vaktija, hatma i dove na jednom mjestu"
@@ -204,7 +208,10 @@
     "fastingBody": "Donesite nijet i ne propustite sehur za post ponedjeljkom i četvrtkom.",
     "prayerPreReminderTitle": "{{prayer}} za {{minutes}} min",
     "prayerPreReminderBody": "Još {{minutes}} minuta do {{prayer}} u mjestu {{city}}.",
-    "verseTitle": "Ajet dana"
+    "verseTitle": "Ajet dana",
+    "fridayTitle": "🕌 Blagoslovljeni petak",
+    "fridayBody": "Ugodan i blagoslovljen petak! Ne zaboravite danas proučiti suru Al-Kahf i učiniti dovu ✨",
+    "prayerBodyNext": "{{city}} • Sljedeći: {{next}} {{time}}"
   },
   "ramadan": {
     "badge": "RAMAZAN",
@@ -250,7 +257,8 @@
   "quickAccess": {
     "mosques": "Obližnje džamije",
     "zekat": "Zekat kalkulator",
-    "abdest": "Vodič za abdest"
+    "abdest": "Vodič za abdest",
+    "quran": "Kur'an"
   },
   "location": {
     "selectCity": "Odaberi grad",
@@ -308,7 +316,8 @@
     "reset": "Resetuj",
     "choose": "IZABERI ZIKR",
     "setTarget": "Postavi cilj",
-    "defaultName": "Zikr"
+    "defaultName": "Zikr",
+    "target": "CILJ"
   },
   "checklist": {
     "title": "Dnevna dobra djela",
@@ -332,5 +341,34 @@
     "ramadanIn": "Do Ramazana {{days}} dana",
     "dua": "Allahu, blagoslovi nam redžeb i ša'ban i dozvoli nam da dočekamo ramazan.",
     "zikr": "Zikr"
+  },
+  "reliability": {
+    "exactTitle": "Ezan u tačnu minutu",
+    "exactBody": "Da bi se ezan oglasio tačno u vrijeme namaza, dozvolite \"Alarmi i podsjetnici\" za ovu aplikaciju na sljedećem ekranu.",
+    "batteryTitle": "Održavajte ezan pouzdanim",
+    "batteryBody": "Neki telefoni odgađaju alarme radi uštede baterije. Pronađite ovu aplikaciju na listi i odaberite \"Ne optimizuj\" / \"Bez ograničenja\".",
+    "openSettings": "Otvori postavke",
+    "later": "Kasnije"
+  },
+  "quran": {
+    "title": "Plemeniti Kur'an",
+    "resume": "Nastavi gdje ste stali",
+    "ayah": "Ajet",
+    "surahs": "Sure",
+    "juz": "Džuzovi",
+    "juzOne": "Džuz",
+    "bookmarks": "Označeno",
+    "search": "Pretraži suru (naziv ili broj)",
+    "meccan": "Mekanska",
+    "medinan": "Medinska",
+    "noBookmarks": "Još nema označenih ajeta. Dodirnite ikonu oznake pored ajeta tokom čitanja.",
+    "prev": "Prethodna sura",
+    "next": "Sljedeća sura",
+    "smaller": "Manji tekst",
+    "larger": "Veći tekst",
+    "translation": "Prijevod",
+    "share": "Podijeli",
+    "bookmark": "Označi",
+    "credit": "Arapski tekst: Tanzil Project (tanzil.net), Uthmani. Turski prijevod: Elmalili Muhammed Hamdi Yazir."
   }
 }

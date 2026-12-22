@@ -117,7 +117,9 @@
       "istanbul": "Adhan ze Stambułu",
       "mecca": "Adhan z Mekki",
       "medina": "Adhan z Medyny",
-      "egypt": "Egipski Adhan"
+      "egypt": "Egipski Adhan",
+      "soft": "Łagodne powiadomienie (zalecane)",
+      "silent": "Cichy"
     },
     "fasting": "Post w poniedziałki i czwartki",
     "privacy": "Polityka prywatności",
@@ -175,7 +177,9 @@
     "sourceLabel": "Źródło",
     "cardSlogan": "Godziny modlitw i Koran",
     "cardFooter": "Za darmo w Google Play",
-    "cardFooterIos": "Za darmo w App Store"
+    "cardFooterIos": "Za darmo w App Store",
+    "shareImage": "Udostępnij grafikę",
+    "shareText": "Udostępnij tekst"
   },
   "splash": {
     "subtitle": "Godziny modlitw, chatm i dua w jednym miejscu"
@@ -204,7 +208,10 @@
     "fastingBody": "Złóż intencję i nie przegap suhuru przed postem w poniedziałek i czwartek.",
     "prayerPreReminderTitle": "{{prayer}} za {{minutes}} min",
     "prayerPreReminderBody": "Do {{prayer}} w {{city}} zostało {{minutes}} minut.",
-    "verseTitle": "Werset dnia"
+    "verseTitle": "Werset dnia",
+    "fridayTitle": "🕌 Błogosławiony Piątek",
+    "fridayBody": "Życzymy błogosławionego piątku! Nie zapomnij przeczytać dziś Sury Al-Kahf i uczynić dua ✨",
+    "prayerBodyNext": "{{city}} • Następna: {{next}} {{time}}"
   },
   "ramadan": {
     "badge": "RAMADAN",
@@ -250,7 +257,8 @@
   "quickAccess": {
     "mosques": "Meczety w pobliżu",
     "zekat": "Kalkulator Zakatu",
-    "abdest": "Przewodnik po Wudu"
+    "abdest": "Przewodnik po Wudu",
+    "quran": "Koran"
   },
   "location": {
     "selectCity": "Wybierz miasto",
@@ -308,7 +316,8 @@
     "reset": "Resetuj",
     "choose": "WYBIERZ DHIKR",
     "setTarget": "Ustaw cel",
-    "defaultName": "Dhikr"
+    "defaultName": "Dhikr",
+    "target": "CEL"
   },
   "checklist": {
     "title": "Codzienne dobre uczynki",
@@ -332,5 +341,34 @@
     "ramadanIn": "Do ramadanu dni: {{days}}",
     "dua": "O Allahu, pobłogosław nas w radżab i szaban i pozwól nam doczekać ramadanu.",
     "zikr": "Odmów zikr"
+  },
+  "reliability": {
+    "exactTitle": "Adzan o dokładnej godzinie",
+    "exactBody": "Aby adzan brzmiał dokładnie w czasie modlitwy, zezwól na „Alarmy i przypomnienia” dla tej aplikacji na następnym ekranie.",
+    "batteryTitle": "Niezawodne powiadomienia o adzanie",
+    "batteryBody": "Niektóre telefony opóźniają alarmy, aby oszczędzać baterię. Znajdź tę aplikację na liście i wybierz „Nie optymalizuj” / „Bez ograniczeń”.",
+    "openSettings": "Otwórz ustawienia",
+    "later": "Później"
+  },
+  "quran": {
+    "title": "Święty Koran",
+    "resume": "Kontynuuj od miejsca, gdzie skończyłeś",
+    "ayah": "Aja",
+    "surahs": "Sury",
+    "juz": "Dżuz",
+    "juzOne": "Dżuz",
+    "bookmarks": "Zakładki",
+    "search": "Szukaj sury (nazwa lub numer)",
+    "meccan": "Mekkańska",
+    "medinan": "Medyńska",
+    "noBookmarks": "Brak zakładek. Stuknij ikonę zakładki przy ai podczas czytania.",
+    "prev": "Poprzednia sura",
+    "next": "Następna sura",
+    "smaller": "Mniejszy tekst",
+    "larger": "Większy tekst",
+    "translation": "Tłumaczenie",
+    "share": "Udostępnij",
+    "bookmark": "Zakładka",
+    "credit": "Tekst arabski: Tanzil Project (tanzil.net), Uthmani. Tłumaczenie tureckie: Elmalili Muhammed Hamdi Yazir."
   }
 }
