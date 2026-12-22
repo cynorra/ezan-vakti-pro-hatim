@@ -17,7 +17,6 @@ import { juzLabel, localizeSurahList } from '@/lib/quran-names';
 import { hatimService, JuzTakenError, SharedHatim, SharedHatimJuz } from '@/lib/services/hatim-service';
 import { STORE_URL } from '@/lib/share';
 import { localWeekStartKey } from '@/lib/date-keys';
-import { InlineBanner } from '@/components/InlineBanner';
 import { showInterstitialIfDue } from '@/lib/ads';
 import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
 import { isObjectionable } from '@/lib/moderation';
@@ -563,7 +562,7 @@ export default function HatimScreen() {
                     <Text style={[styles.juzNum, { color: progress[juz.number] ? '#fff' : colors.primary }]}>
                       {juz.number}
                     </Text>
-                    <Text style={[styles.juzName, { color: progress[juz.number] ? 'rgba(255,255,255,0.7)' : colors.textMuted }]}>
+                    <Text numberOfLines={1} adjustsFontSizeToFit style={[styles.juzName, { color: progress[juz.number] ? 'rgba(255,255,255,0.7)' : colors.textMuted }]}>
                       {juzLabel(juz)}
                     </Text>
                     {progress[juz.number] && (
@@ -676,8 +675,7 @@ export default function HatimScreen() {
             )}
           </View>
         )}
-        <View style={{ height: 120 }} />
-        <InlineBanner placement="hatim" />
+        <View style={{ height: 24 }} />
       </ScrollView>
 
       {/* Jüz Detay Modal */}

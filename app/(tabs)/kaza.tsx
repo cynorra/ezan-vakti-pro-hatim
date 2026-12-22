@@ -11,7 +11,6 @@ import { SEOHead } from '@/components/SEOHead';
 import { useTranslation } from 'react-i18next';
 import { logEvent } from '@/lib/analytics';
 import { STORE_URL } from '@/lib/share';
-import { InlineBanner } from '@/components/InlineBanner';
 import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
 
 interface KazaData {
@@ -230,8 +229,7 @@ export default function KazaScreen() {
           {renderPrayerCard('yatsi', t('kaza.yatsi') || 'Yatsı', 'star-outline')}
           {renderPrayerCard('vitir', t('kaza.vitir') || 'Vitir', 'heart-outline')}
 
-          <InlineBanner placement="kaza" />
-          <View style={{ height: 100 }} />
+          <View style={{ height: 24 }} />
         </ScrollView>
       </View>
     </>

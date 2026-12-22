@@ -70,7 +70,6 @@ import {
   localizeDailyMessage,
   RemoteContentFeed,
 } from '@/lib/services/content-sync';
-import { InlineBanner } from '@/components/InlineBanner';
 
 const NOTIFICATION_PROMPTED_KEY = 'notification_permission_prompted';
 // '0' when the user switched prayer notifications off in Settings.
@@ -548,7 +547,6 @@ export default function HomeScreen() {
           </TouchableOpacity>
         </View>
 
-        <InlineBanner placement="home" />
 
         {/* Religious Days Card */}
         <ReligiousDaysCard />
@@ -775,7 +773,7 @@ export default function HomeScreen() {
         </LinearGradient>
       </View>
 
-      <View style={{ height: 100 }} />
+      <View style={{ height: 24 }} />
 
       <CitySelector
         visible={showCitySelector}

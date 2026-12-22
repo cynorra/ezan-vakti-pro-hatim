@@ -14,7 +14,6 @@ import { ShareableDuaCard } from '@/components/ShareableDuaCard';
 import { dailyDuas, duaCategories, getDailyDua, localizeDua, Dua } from '@/lib/data/duas';
 import { formatDuaShareMessage } from '@/lib/share';
 import { getHijriDate } from '@/lib/hijri';
-import { InlineBanner } from '@/components/InlineBanner';
 import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
 
 const CATEGORY_ICONS: Record<string, string> = {
@@ -284,8 +283,7 @@ export default function DuaScreen() {
               )}
             </View>
           ))}
-          <View style={{ height: 100 }} />
-          <InlineBanner placement="dua" />
+          <View style={{ height: 24 }} />
         </ScrollView>
 
         {/* Off-screen Image Card for Dynamic Capture */}

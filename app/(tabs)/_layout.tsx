@@ -1,10 +1,11 @@
 import { Tabs } from 'expo-router';
-import { useColorScheme, View, Platform } from 'react-native';
+import { BottomTabBar } from '@react-navigation/bottom-tabs';
+import { useColorScheme, View, Platform, Keyboard } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { Colors, Shadows, BorderRadius } from '@/constants/theme';
 import { useTranslation } from 'react-i18next';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { initializeAds } from '@/lib/ads';
 import { BannerAd } from '@/components/BannerAd';
 
@@ -18,12 +19,30 @@ export default function TabLayout() {
     initializeAds();
   }, []);
 
+  // No banner next to an open keyboard: it invites accidental taps.
+  const [keyboardOpen, setKeyboardOpen] = useState(false);
+  useEffect(() => {
+    const show = Keyboard.addListener('keyboardDidShow', () => setKeyboardOpen(true));
+    const hide = Keyboard.addListener('keyboardDidHide', () => setKeyboardOpen(false));
+    return () => {
+      show.remove();
+      hide.remove();
+    };
+  }, []);
+
   const bottomInset = insets.bottom > 0 ? insets.bottom : (Platform.OS === 'ios' ? 24 : 8);
   const tabBarHeight = 62 + bottomInset;
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.background }}>
       <Tabs
+        // The banner sits above the tab bar in the layout, never on top of screen content.
+        tabBar={(props) => (
+          <View style={{ backgroundColor: colors.background }}>
+            {!keyboardOpen && <BannerAd />}
+            <BottomTabBar {...props} />
+          </View>
+        )}
         screenOptions={{
           tabBarActiveTintColor: colors.primary,
           tabBarInactiveTintColor: colors.textMuted,
@@ -107,19 +126,6 @@ export default function TabLayout() {
           }}
         />
       </Tabs>
-      <View
-        pointerEvents="box-none"
-        style={{
-          position: 'absolute',
-          bottom: tabBarHeight,
-          left: 0,
-          right: 0,
-          backgroundColor: 'transparent',
-          zIndex: 10,
-        }}
-      >
-        <BannerAd />
-      </View>
     </View>
   );
 }
