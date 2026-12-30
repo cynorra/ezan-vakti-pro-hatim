@@ -12,6 +12,7 @@ import {
   locationLabel,
   prayerTimesFor,
 } from './location-settings';
+import { updateWidget } from './widget';
 import { configureNotificationChannel, hasNotificationPermission, scheduleAllPrayers } from './notifications';
 
 const REFRESH_TASK = 'refresh-notifications';
@@ -19,13 +20,15 @@ const REFRESH_INTERVAL_MINUTES = 12 * 60;
 
 TaskManager.defineTask(REFRESH_TASK, async () => {
   try {
+    await languageReady;
+    const location = (await loadSavedLocation()) ?? DEFAULT_LOCATION;
+    const method = await loadMethodSetting();
+    const getTimes = (date: Date) => prayerTimesFor(location, method, date);
+    updateWidget(getTimes, locationLabel(location), location.timezone);
     // Same switch as the Settings screen: '0' means the user turned notifications off.
     if ((await AsyncStorage.getItem('notifications_enabled')) !== '0' && (await hasNotificationPermission())) {
-      await languageReady;
       await configureNotificationChannel();
-      const location = (await loadSavedLocation()) ?? DEFAULT_LOCATION;
-      const method = await loadMethodSetting();
-      await scheduleAllPrayers((date) => prayerTimesFor(location, method, date), locationLabel(location), location.timezone);
+      await scheduleAllPrayers(getTimes, locationLabel(location), location.timezone);
     }
     return BackgroundTask.BackgroundTaskResult.Success;
   } catch (error) {

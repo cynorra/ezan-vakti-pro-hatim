@@ -370,5 +370,33 @@
     "share": "شیئر کریں",
     "bookmark": "بک مارک",
     "credit": "عربی متن: Tanzil Project (tanzil.net)، عثمانی۔ ترکی مفہوم: Elmalili Muhammed Hamdi Yazir۔"
+  },
+  "more": {
+    "calendar": "نماز کیلنڈر",
+    "converter": "تاریخ کنورٹر",
+    "cards": "مبارکباد کارڈ",
+    "deeds": "نیکی ڈائری",
+    "gregorian": "عیسوی",
+    "hijri": "ہجری",
+    "cardFriday": "جمعہ مبارک",
+    "cardKandil": "مبارک رات",
+    "cardEid": "عید مبارک",
+    "cardRamadan": "رمضان مبارک",
+    "cardDua": "اللہ آپ کی دعائیں قبول فرمائے",
+    "yourName": "آپ کا نام (اختیاری)",
+    "share": "شیئر کریں",
+    "add": "شامل کریں",
+    "delete": "حذف کریں",
+    "deedsPlaceholder": "آج آپ نے کیا نیکی کی؟",
+    "deedsEmpty": "ابھی کوئی اندراج نہیں۔ آپ کے نوٹس صرف اسی فون میں رہتے ہیں۔",
+    "deedsCount": "اس مہینے: {{count}}",
+    "tahajjud": "تہجد کی یاد دہانی",
+    "tahajjudTitle": "تہجد کا وقت",
+    "tahajjudBody": "رات کا آخری تہائی حصہ شروع ہو گیا ہے۔",
+    "alarmWarnTitle": "اطلاعات دیر سے آ سکتی ہیں",
+    "alarmWarnBody": "اذان وقت پر بجنے کے لیے \"الارم اور یاد دہانیاں\" کی اجازت دیں۔",
+    "exactAlarm": "درست الارم کی اجازت",
+    "battery": "بیٹری پابندی",
+    "notificationsBlocked": "اس ایپ کی اطلاعات بند ہیں۔ فون کی ترتیبات سے آن کریں۔"
   }
 }

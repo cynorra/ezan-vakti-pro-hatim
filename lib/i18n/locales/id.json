@@ -370,5 +370,33 @@
     "share": "Bagikan",
     "bookmark": "Tandai",
     "credit": "Teks Arab: Tanzil Project (tanzil.net), Utsmani. Arti bahasa Turki: Elmalili Muhammed Hamdi Yazir."
+  },
+  "more": {
+    "calendar": "Kalender Salat",
+    "converter": "Konverter Tanggal",
+    "cards": "Kartu Ucapan",
+    "deeds": "Catatan Kebaikan",
+    "gregorian": "Masehi",
+    "hijri": "Hijriah",
+    "cardFriday": "Jumat Berkah",
+    "cardKandil": "Malam Penuh Berkah",
+    "cardEid": "Selamat Idulfitri / Iduladha",
+    "cardRamadan": "Marhaban ya Ramadan",
+    "cardDua": "Semoga Allah menerima doamu",
+    "yourName": "Nama Anda (opsional)",
+    "share": "Bagikan",
+    "add": "Tambah",
+    "delete": "Hapus",
+    "deedsPlaceholder": "Kebaikan apa yang Anda lakukan hari ini?",
+    "deedsEmpty": "Belum ada catatan. Catatan hanya tersimpan di ponsel ini.",
+    "deedsCount": "Bulan ini: {{count}}",
+    "tahajjud": "Pengingat Tahajud",
+    "tahajjudTitle": "Waktu Tahajud",
+    "tahajjudBody": "Sepertiga malam terakhir telah tiba.",
+    "alarmWarnTitle": "Notifikasi bisa terlambat",
+    "alarmWarnBody": "Izinkan \"Alarm & pengingat\" agar azan berbunyi tepat waktu.",
+    "exactAlarm": "Izin alarm tepat waktu",
+    "battery": "Pembatasan baterai",
+    "notificationsBlocked": "Notifikasi aplikasi ini mati. Aktifkan di pengaturan ponsel."
   }
 }

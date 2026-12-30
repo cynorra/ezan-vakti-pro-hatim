@@ -370,5 +370,33 @@
     "share": "Udostępnij",
     "bookmark": "Zakładka",
     "credit": "Tekst arabski: Tanzil Project (tanzil.net), Uthmani. Tłumaczenie tureckie: Elmalili Muhammed Hamdi Yazir."
+  },
+  "more": {
+    "calendar": "Kalendarz modlitw",
+    "converter": "Konwerter dat",
+    "cards": "Kartki z życzeniami",
+    "deeds": "Dobre uczynki",
+    "gregorian": "Gregoriański",
+    "hijri": "Hidżra",
+    "cardFriday": "Błogosławionego piątku",
+    "cardKandil": "Błogosławionej nocy",
+    "cardEid": "Eid Mubarak",
+    "cardRamadan": "Ramadan Mubarak",
+    "cardDua": "Niech Bóg przyjmie twoje modlitwy",
+    "yourName": "Twoje imię (opcjonalnie)",
+    "share": "Udostępnij",
+    "add": "Dodaj",
+    "delete": "Usuń",
+    "deedsPlaceholder": "Co dobrego dziś zrobiłeś?",
+    "deedsEmpty": "Brak wpisów. Notatki zostają tylko na tym telefonie.",
+    "deedsCount": "W tym miesiącu: {{count}}",
+    "tahajjud": "Przypomnienie o tahadżud",
+    "tahajjudTitle": "Czas na tahadżud",
+    "tahajjudBody": "Rozpoczęła się ostatnia trzecia część nocy.",
+    "alarmWarnTitle": "Powiadomienia mogą się opóźniać",
+    "alarmWarnBody": "Zezwól na „Alarmy i przypomnienia”, aby adhan brzmiał na czas.",
+    "exactAlarm": "Zgoda na dokładne alarmy",
+    "battery": "Ograniczenia baterii",
+    "notificationsBlocked": "Powiadomienia aplikacji są wyłączone. Włącz je w ustawieniach telefonu."
   }
 }

@@ -370,5 +370,33 @@
     "share": "Distribuie",
     "bookmark": "Adaugă marcaj",
     "credit": "Text arab: Tanzil Project (tanzil.net), Uthmani. Semnificație în limba turcă: Elmalili Muhammed Hamdi Yazir."
+  },
+  "more": {
+    "calendar": "Calendarul rugăciunilor",
+    "converter": "Convertor de date",
+    "cards": "Felicitări",
+    "deeds": "Fapte bune",
+    "gregorian": "Gregorian",
+    "hijri": "Hijri",
+    "cardFriday": "Vineri binecuvântată",
+    "cardKandil": "Noapte binecuvântată",
+    "cardEid": "Eid Mubarak",
+    "cardRamadan": "Ramadan Mubarak",
+    "cardDua": "Dumnezeu să vă primească rugăciunile",
+    "yourName": "Numele tău (opțional)",
+    "share": "Distribuie",
+    "add": "Adaugă",
+    "delete": "Șterge",
+    "deedsPlaceholder": "Ce faptă bună ai făcut azi?",
+    "deedsEmpty": "Nicio notă încă. Notele rămân doar pe acest telefon.",
+    "deedsCount": "Luna aceasta: {{count}}",
+    "tahajjud": "Memento Tahajjud",
+    "tahajjudTitle": "Timpul pentru Tahajjud",
+    "tahajjudBody": "A început ultima treime a nopții.",
+    "alarmWarnTitle": "Alertele pot întârzia",
+    "alarmWarnBody": "Permite „Alarme și mementouri” ca adhanul să sune la timp.",
+    "exactAlarm": "Permisiune alarme exacte",
+    "battery": "Restricție baterie",
+    "notificationsBlocked": "Notificările aplicației sunt oprite. Activează-le din setările telefonului."
   }
 }

@@ -370,5 +370,33 @@
     "share": "Megosztás",
     "bookmark": "Könyvjelző",
     "credit": "Arab szöveg: Tanzil Project (tanzil.net), Uthmani. Török jelentés: Elmalili Muhammed Hamdi Yazir."
+  },
+  "more": {
+    "calendar": "Imanaptár",
+    "converter": "Dátumátváltó",
+    "cards": "Üdvözlőlapok",
+    "deeds": "Jótettek",
+    "gregorian": "Gergely-naptár",
+    "hijri": "Hidzsra",
+    "cardFriday": "Áldott pénteket",
+    "cardKandil": "Áldott éjszakát",
+    "cardEid": "Eid Mubarak",
+    "cardRamadan": "Ramadan Mubarak",
+    "cardDua": "Isten fogadja el imáidat",
+    "yourName": "Neved (nem kötelező)",
+    "share": "Megosztás",
+    "add": "Hozzáadás",
+    "delete": "Törlés",
+    "deedsPlaceholder": "Mi jót tettél ma?",
+    "deedsEmpty": "Még nincs bejegyzés. A jegyzetek csak ezen a telefonon maradnak.",
+    "deedsCount": "Ebben a hónapban: {{count}}",
+    "tahajjud": "Tahaddzsud emlékeztető",
+    "tahajjudTitle": "A tahaddzsud ideje",
+    "tahajjudBody": "Elkezdődött az éjszaka utolsó harmada.",
+    "alarmWarnTitle": "Az értesítések késhetnek",
+    "alarmWarnBody": "Engedélyezd az „Ébresztések és emlékeztetők” jogot, hogy az ezán időben szóljon.",
+    "exactAlarm": "Pontos ébresztés engedélye",
+    "battery": "Akkumulátorkorlátozás",
+    "notificationsBlocked": "Az alkalmazás értesítései ki vannak kapcsolva. Kapcsold be a telefon beállításaiban."
   }
 }

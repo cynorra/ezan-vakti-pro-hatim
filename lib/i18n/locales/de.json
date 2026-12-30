@@ -370,5 +370,33 @@
     "share": "Teilen",
     "bookmark": "Lesezeichen",
     "credit": "Arabischer Text: Tanzil Project (tanzil.net), Uthmani. Türkische Bedeutung: Elmalili Muhammed Hamdi Yazir."
+  },
+  "more": {
+    "calendar": "Gebetskalender",
+    "converter": "Datumsrechner",
+    "cards": "Grußkarten",
+    "deeds": "Gute Taten",
+    "gregorian": "Gregorianisch",
+    "hijri": "Hidschra",
+    "cardFriday": "Gesegneten Freitag",
+    "cardKandil": "Gesegnete Nacht",
+    "cardEid": "Eid Mubarak",
+    "cardRamadan": "Ramadan Mubarak",
+    "cardDua": "Möge Gott eure Gebete annehmen",
+    "yourName": "Dein Name (optional)",
+    "share": "Teilen",
+    "add": "Hinzufügen",
+    "delete": "Löschen",
+    "deedsPlaceholder": "Was hast du heute Gutes getan?",
+    "deedsEmpty": "Noch keine Einträge. Deine Notizen bleiben nur auf diesem Telefon.",
+    "deedsCount": "Diesen Monat: {{count}}",
+    "tahajjud": "Tahadschud-Erinnerung",
+    "tahajjudTitle": "Zeit für Tahadschud",
+    "tahajjudBody": "Das letzte Drittel der Nacht hat begonnen.",
+    "alarmWarnTitle": "Benachrichtigungen können verspätet kommen",
+    "alarmWarnBody": "Erlaube „Wecker & Erinnerungen“, damit der Adhan pünktlich ertönt.",
+    "exactAlarm": "Berechtigung für exakte Wecker",
+    "battery": "Akku-Einschränkung",
+    "notificationsBlocked": "Benachrichtigungen sind für diese App aus. Aktiviere sie in den Telefoneinstellungen."
   }
 }

@@ -370,5 +370,33 @@
     "share": "Condividi",
     "bookmark": "Segnalibro",
     "credit": "Testo arabo: Tanzil Project (tanzil.net), Uthmani. Traduzione turca: Elmalili Muhammed Hamdi Yazir."
+  },
+  "more": {
+    "calendar": "Calendario delle preghiere",
+    "converter": "Convertitore di date",
+    "cards": "Biglietti di auguri",
+    "deeds": "Opere buone",
+    "gregorian": "Gregoriano",
+    "hijri": "Egiriano",
+    "cardFriday": "Buon venerdì benedetto",
+    "cardKandil": "Notte benedetta",
+    "cardEid": "Eid Mubarak",
+    "cardRamadan": "Ramadan Mubarak",
+    "cardDua": "Che Dio accetti le tue preghiere",
+    "yourName": "Il tuo nome (facoltativo)",
+    "share": "Condividi",
+    "add": "Aggiungi",
+    "delete": "Elimina",
+    "deedsPlaceholder": "Che bene hai fatto oggi?",
+    "deedsEmpty": "Ancora nessuna voce. Le note restano solo su questo telefono.",
+    "deedsCount": "Questo mese: {{count}}",
+    "tahajjud": "Promemoria Tahajjud",
+    "tahajjudTitle": "Ora del Tahajjud",
+    "tahajjudBody": "È iniziato l’ultimo terzo della notte.",
+    "alarmWarnTitle": "Gli avvisi possono arrivare in ritardo",
+    "alarmWarnBody": "Consenti «Sveglie e promemoria» perché l’adhan suoni in orario.",
+    "exactAlarm": "Autorizzazione sveglie esatte",
+    "battery": "Restrizione batteria",
+    "notificationsBlocked": "Le notifiche dell’app sono disattivate. Attivale nelle impostazioni del telefono."
   }
 }

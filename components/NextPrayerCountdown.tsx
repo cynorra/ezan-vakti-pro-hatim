@@ -4,7 +4,6 @@ import { Text } from '@/components/AppText';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Colors, Spacing, FontSize, BorderRadius, Shadows, Gradients } from '@/constants/theme';
 import { PrayerTimes, getNextPrayer } from '@/lib/prayer-times';
-import { updateWidget } from '@/lib/widget';
 import { useTranslation } from 'react-i18next';
 
 // Internal Turkish prayer names (from getNextPrayer) -> prayerTimes.* i18n keys.
@@ -78,7 +77,6 @@ export function NextPrayerCountdown({ prayerTimes }: NextPrayerCountdownProps) {
   }, [isSoon, pulseAnim]);
 
   useEffect(() => {
-    updateWidget(t(`prayerTimes.${PRAYER_I18N_KEY[nextPrayer.name] ?? 'imsak'}`), nextPrayer.time);
     
     const calculateCountdown = () => setCountdown(getCountdown(nextPrayer.time));
 

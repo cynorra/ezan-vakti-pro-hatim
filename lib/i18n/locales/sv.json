@@ -370,5 +370,33 @@
     "share": "Dela",
     "bookmark": "Bokmärke",
     "credit": "Arabisk text: Tanzil Project (tanzil.net), Uthmani. Turkisk mening: Elmalili Muhammed Hamdi Yazir."
+  },
+  "more": {
+    "calendar": "Bönekalender",
+    "converter": "Datumomvandlare",
+    "cards": "Gratulationskort",
+    "deeds": "Goda gärningar",
+    "gregorian": "Gregoriansk",
+    "hijri": "Hijri",
+    "cardFriday": "Välsignad fredag",
+    "cardKandil": "Välsignad natt",
+    "cardEid": "Eid Mubarak",
+    "cardRamadan": "Ramadan Mubarak",
+    "cardDua": "Må Gud acceptera dina böner",
+    "yourName": "Ditt namn (valfritt)",
+    "share": "Dela",
+    "add": "Lägg till",
+    "delete": "Ta bort",
+    "deedsPlaceholder": "Vilken god gärning gjorde du idag?",
+    "deedsEmpty": "Inga anteckningar än. De sparas bara i den här telefonen.",
+    "deedsCount": "Denna månad: {{count}}",
+    "tahajjud": "Tahajjud-påminnelse",
+    "tahajjudTitle": "Dags för Tahajjud",
+    "tahajjudBody": "Nattens sista tredjedel har börjat.",
+    "alarmWarnTitle": "Aviseringar kan bli försenade",
+    "alarmWarnBody": "Tillåt ”Alarm och påminnelser” så att adhan ljuder i tid.",
+    "exactAlarm": "Behörighet för exakta alarm",
+    "battery": "Batteribegränsning",
+    "notificationsBlocked": "Aviseringar är avstängda för appen. Slå på dem i telefonens inställningar."
   }
 }

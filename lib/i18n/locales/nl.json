@@ -370,5 +370,33 @@
     "share": "Delen",
     "bookmark": "Bladwijzer",
     "credit": "Arabische tekst: Tanzil Project (tanzil.net), Uthmani. Turkse vertaling: Elmalili Muhammed Hamdi Yazir."
+  },
+  "more": {
+    "calendar": "Gebedskalender",
+    "converter": "Datumconverter",
+    "cards": "Wenskaarten",
+    "deeds": "Goede daden",
+    "gregorian": "Gregoriaans",
+    "hijri": "Hidjri",
+    "cardFriday": "Gezegende vrijdag",
+    "cardKandil": "Gezegende nacht",
+    "cardEid": "Eid Mubarak",
+    "cardRamadan": "Ramadan Mubarak",
+    "cardDua": "Moge God je gebeden aanvaarden",
+    "yourName": "Je naam (optioneel)",
+    "share": "Delen",
+    "add": "Toevoegen",
+    "delete": "Verwijderen",
+    "deedsPlaceholder": "Welk goeds heb je vandaag gedaan?",
+    "deedsEmpty": "Nog geen notities. Ze blijven alleen op deze telefoon.",
+    "deedsCount": "Deze maand: {{count}}",
+    "tahajjud": "Tahajjud-herinnering",
+    "tahajjudTitle": "Tijd voor Tahajjud",
+    "tahajjudBody": "Het laatste derde van de nacht is begonnen.",
+    "alarmWarnTitle": "Meldingen kunnen te laat komen",
+    "alarmWarnBody": "Sta ‘Wekkers en herinneringen’ toe zodat de adhan op tijd klinkt.",
+    "exactAlarm": "Toestemming voor exacte wekkers",
+    "battery": "Batterijbeperking",
+    "notificationsBlocked": "Meldingen voor deze app staan uit. Zet ze aan in de telefooninstellingen."
   }
 }

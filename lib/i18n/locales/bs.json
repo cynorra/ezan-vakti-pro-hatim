@@ -370,5 +370,33 @@
     "share": "Podijeli",
     "bookmark": "Označi",
     "credit": "Arapski tekst: Tanzil Project (tanzil.net), Uthmani. Turski prijevod: Elmalili Muhammed Hamdi Yazir."
+  },
+  "more": {
+    "calendar": "Kalendar namaza",
+    "converter": "Pretvarač datuma",
+    "cards": "Čestitke",
+    "deeds": "Dobra djela",
+    "gregorian": "Gregorijanski",
+    "hijri": "Hidžretski",
+    "cardFriday": "Mubarek džuma",
+    "cardKandil": "Mubarek noć",
+    "cardEid": "Bajram šerif mubarek olsun",
+    "cardRamadan": "Ramazan mubarek",
+    "cardDua": "Neka Allah primi vaše dove",
+    "yourName": "Vaše ime (neobavezno)",
+    "share": "Podijeli",
+    "add": "Dodaj",
+    "delete": "Obriši",
+    "deedsPlaceholder": "Koje ste dobro djelo danas učinili?",
+    "deedsEmpty": "Još nema zapisa. Bilješke ostaju samo na ovom telefonu.",
+    "deedsCount": "Ovog mjeseca: {{count}}",
+    "tahajjud": "Podsjetnik za tehedžud",
+    "tahajjudTitle": "Vrijeme je za tehedžud",
+    "tahajjudBody": "Počela je posljednja trećina noći.",
+    "alarmWarnTitle": "Obavijesti mogu kasniti",
+    "alarmWarnBody": "Dozvolite „Alarmi i podsjetnici“ kako bi ezan proučio na vrijeme.",
+    "exactAlarm": "Dozvola za tačne alarme",
+    "battery": "Ograničenje baterije",
+    "notificationsBlocked": "Obavijesti za aplikaciju su isključene. Uključite ih u postavkama telefona."
   }
 }

@@ -223,14 +223,17 @@ async function getReminderMinutes(): Promise<number> {
 /** Sanitizes notification content so Android's native bundle serializer won't throw NotSerializableException */
 function buildNotificationInput(request: Notifications.NotificationRequestInput): Notifications.NotificationRequestInput {
   const content = { ...request.content };
+  let trigger = request.trigger;
 
   if (Platform.OS === 'android') {
     // Android controls sound via Notification Channels; boolean `sound: true` or custom sounds inside content
     // crash with NotSerializableException: org.json.JSONObject on various Android versions.
     delete (content as any).sound;
-    if (!(content as any).channelId) {
-      (content as any).channelId = 'default';
-    }
+    // expo-notifications reads the channel from the trigger only; a channel left in
+    // `content` is ignored and the alert lands on the silent-ish fallback channel.
+    const channelId: string = (content as any).channelId ?? 'default';
+    delete (content as any).channelId;
+    trigger = { ...(trigger as object | null), channelId } as Notifications.NotificationTriggerInput;
   }
 
   if (Platform.OS === 'ios') {
@@ -258,6 +261,7 @@ function buildNotificationInput(request: Notifications.NotificationRequestInput)
   return {
     ...request,
     content,
+    trigger,
   };
 }
 
@@ -292,7 +296,8 @@ async function schedulePrayerNotification(
   sound: string | true,
   selectedEzanName?: string,
   next?: { name: string; time: string }
-) {
+): Promise<Notifications.NotificationRequestInput[]> {
+  const planned: Notifications.NotificationRequestInput[] = [];
   const i18nKey = PRAYER_NAME_TO_I18N_KEY[prayerName];
   const displayName = i18nKey ? i18n.t(`prayerTimes.${i18nKey}`) : prayerName;
   const dayKey = `${at.getFullYear()}-${at.getMonth() + 1}-${at.getDate()}`;
@@ -307,7 +312,7 @@ async function schedulePrayerNotification(
   const reminderConfig = selectedConfig.id === 'prayer-silent' ? selectedConfig : REMINDER_CHANNEL;
 
   if (at.getTime() > now) {
-    await safeSchedule({
+    planned.push({
       identifier: `${PRAYER_PREFIX}${dayKey}-${prayerName}`,
       content: {
         title: i18n.t('notifications.prayerTitle', { prayer: displayName }),
@@ -330,7 +335,7 @@ async function schedulePrayerNotification(
 
   const reminderAt = new Date(at.getTime() - reminderMins * 60_000);
   if (reminderMins > 0 && reminderAt.getTime() > now) {
-    await safeSchedule({
+    planned.push({
       identifier: `${PRAYER_PREFIX}pre-${dayKey}-${prayerName}`,
       content: {
         title: i18n.t('notifications.prayerPreReminderTitle', { prayer: displayName, minutes: reminderMins }),
@@ -342,21 +347,23 @@ async function schedulePrayerNotification(
       trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date: reminderAt },
     });
   }
+  return planned;
 }
 
-export async function cancelAllNotifications() {
-  if (Platform.OS === 'web') return;
-  await Notifications.cancelAllScheduledNotificationsAsync();
+// Scheduling and cancelling run one at a time. Overlapping runs (saved location, then the
+// GPS fix, then a settings change) used to cancel each other's alerts or leave old times behind.
+let queue: Promise<unknown> = Promise.resolve();
+function enqueue<T>(job: () => Promise<T>): Promise<T> {
+  const run = queue.then(job);
+  queue = run.catch(() => {});
+  return run;
 }
 
-async function cancelPrayerNotifications() {
-  if (Platform.OS === 'web') return;
-  const scheduled = await Notifications.getAllScheduledNotificationsAsync();
-  await Promise.all(
-    scheduled
-      .filter((n) => n.identifier.startsWith(PRAYER_PREFIX))
-      .map((n) => Notifications.cancelScheduledNotificationAsync(n.identifier))
-  );
+export function cancelAllNotifications() {
+  return enqueue(async () => {
+    if (Platform.OS === 'web') return;
+    await Notifications.cancelAllScheduledNotificationsAsync();
+  });
 }
 
 // Dua, verse and evening reminders repeat weekly with a different text per weekday, so
@@ -537,6 +544,39 @@ export async function scheduleReligiousDayReminders() {
   }
 }
 
+export const TAHAJJUD_REMINDER_KEY = 'tahajjud_reminder';
+
+/** Opt-in: when the last third of each night (Maghrib to Fajr) begins. */
+function tahajjudAlerts(
+  getTimes: (date: Date) => PrayerTimes,
+  days: number,
+  timezone?: number
+): Notifications.NotificationRequestInput[] {
+  const today = new Date();
+  const alerts: Notifications.NotificationRequestInput[] = [];
+  for (let offset = 0; offset < days; offset++) {
+    const day = new Date(today.getFullYear(), today.getMonth(), today.getDate() + offset);
+    const eve = new Date(day.getFullYear(), day.getMonth(), day.getDate() - 1);
+    const maghrib = prayerDate(eve, getTimes(eve).maghrib, timezone);
+    const fajr = prayerDate(day, getTimes(day).fajr, timezone);
+    if (!maghrib || !fajr) continue;
+    const at = new Date(fajr.getTime() - (fajr.getTime() - maghrib.getTime()) / 3);
+    if (at.getTime() <= today.getTime()) continue;
+    alerts.push({
+      identifier: `${PRAYER_PREFIX}tahajjud-${day.getFullYear()}-${day.getMonth() + 1}-${day.getDate()}`,
+      content: {
+        title: i18n.t('more.tahajjudTitle'),
+        body: i18n.t('more.tahajjudBody'),
+        sound: REMINDER_CHANNEL.sound,
+        channelId: REMINDER_CHANNEL.id,
+        data: { screen: 'home' },
+      } as any,
+      trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date: at },
+    });
+  }
+  return alerts;
+}
+
 export const FASTING_REMINDER_KEY = 'fasting_reminder';
 const FASTING_PREFIX = 'fasting-';
 
@@ -570,14 +610,21 @@ export async function scheduleFastingReminders() {
 const PRAYER_DAYS_AHEAD = Platform.OS === 'ios' ? 5 : 21;
 const PRE_REMINDER_DAYS = Platform.OS === 'ios' ? 3 : PRAYER_DAYS_AHEAD;
 
-export async function scheduleAllPrayers(
+export function scheduleAllPrayers(
+  getTimes: (date: Date) => PrayerTimes,
+  city: string,
+  timezone?: number
+) {
+  return enqueue(() => applySchedule(getTimes, city, timezone));
+}
+
+async function applySchedule(
   getTimes: (date: Date) => PrayerTimes,
   city: string,
   timezone?: number
 ) {
   if (Platform.OS === 'web') return;
 
-  await cancelPrayerNotifications();
   // Reminders only older versions scheduled.
   await Notifications.cancelScheduledNotificationAsync('midday-inspiration-reminder').catch(() => {});
 
@@ -586,6 +633,11 @@ export async function scheduleAllPrayers(
   const selectedEzan = await getSelectedEzanSound();
   const sound = await getPrayerNotificationSound();
   const today = new Date();
+  const planned: Notifications.NotificationRequestInput[] = [];
+  const tahajjud = (await AsyncStorage.getItem(TAHAJJUD_REMINDER_KEY)) === '1';
+  // iOS has no room to spare: the night reminder takes the place of one day of pre-reminders.
+  const preReminderDays = Platform.OS === 'ios' && tahajjud ? PRE_REMINDER_DAYS - 1 : PRE_REMINDER_DAYS;
+  if (tahajjud) planned.push(...tahajjudAlerts(getTimes, preReminderDays, timezone));
 
   for (let offset = 0; offset < PRAYER_DAYS_AHEAD; offset++) {
     const day = new Date(today.getFullYear(), today.getMonth(), today.getDate() + offset);
@@ -606,15 +658,15 @@ export async function scheduleAllPrayers(
       const settingsKey = PRAYER_NAME_TO_SETTINGS_KEY[prayer.name];
       const isEnabled = !enabledPrayers || enabledPrayers[settingsKey] !== false;
       const at = prayerDate(day, prayer.time, timezone);
-      const preMins = offset < PRE_REMINDER_DAYS ? reminderMins : 0;
-      if (isEnabled && at) await schedulePrayerNotification(prayer.name, at, city, preMins, sound, selectedEzan, next);
+      const preMins = offset < preReminderDays ? reminderMins : 0;
+      if (isEnabled && at) planned.push(...(await schedulePrayerNotification(prayer.name, at, city, preMins, sound, selectedEzan, next)));
     }
   }
 
   // iOS cannot plan further ahead, so ask the user to come back before the alerts run out.
   const anyPrayerEnabled = !enabledPrayers || Object.values(enabledPrayers).some(Boolean);
   if (Platform.OS === 'ios' && anyPrayerEnabled) {
-    await safeSchedule({
+    planned.push({
       identifier: `${PRAYER_PREFIX}refresh`,
       content: {
         title: i18n.t('notifications.refreshTitle'),
@@ -627,6 +679,17 @@ export async function scheduleAllPrayers(
       },
     });
   }
+
+  // Only remove alerts that are no longer wanted; the rest are replaced in place (same
+  // identifier), so closing the app half-way never leaves the phone without alerts.
+  const keep = new Set(planned.map((request) => request.identifier));
+  const scheduled = await Notifications.getAllScheduledNotificationsAsync();
+  await Promise.all(
+    scheduled
+      .filter((n) => n.identifier.startsWith(PRAYER_PREFIX) && !keep.has(n.identifier))
+      .map((n) => Notifications.cancelScheduledNotificationAsync(n.identifier))
+  );
+  for (const request of planned) await safeSchedule(request);
 
   for (const schedule of [
     scheduleDailyDuaReminders,

@@ -370,5 +370,33 @@
     "share": "共有",
     "bookmark": "ブックマーク",
     "credit": "アラビア語原文: Tanzil Project (tanzil.net)、ウスマーニー体。トルコ語訳: Elmalili Muhammed Hamdi Yazir。"
+  },
+  "more": {
+    "calendar": "礼拝カレンダー",
+    "converter": "日付変換",
+    "cards": "グリーティングカード",
+    "deeds": "善行ノート",
+    "gregorian": "西暦",
+    "hijri": "ヒジュラ暦",
+    "cardFriday": "祝福された金曜日",
+    "cardKandil": "祝福された夜",
+    "cardEid": "イード・ムバラク",
+    "cardRamadan": "ラマダン・ムバラク",
+    "cardDua": "あなたの祈りが受け入れられますように",
+    "yourName": "お名前（任意）",
+    "share": "共有",
+    "add": "追加",
+    "delete": "削除",
+    "deedsPlaceholder": "今日はどんな善いことをしましたか？",
+    "deedsEmpty": "まだ記録はありません。メモはこの端末にのみ保存されます。",
+    "deedsCount": "今月: {{count}}",
+    "tahajjud": "タハッジュドのリマインダー",
+    "tahajjudTitle": "タハッジュドの時間",
+    "tahajjudBody": "夜の最後の3分の1が始まりました。",
+    "alarmWarnTitle": "通知が遅れる可能性があります",
+    "alarmWarnBody": "アザーンを定刻に鳴らすには「アラームとリマインダー」を許可してください。",
+    "exactAlarm": "正確なアラームの権限",
+    "battery": "バッテリー制限",
+    "notificationsBlocked": "このアプリの通知はオフです。端末の設定でオンにしてください。"
   }
 }

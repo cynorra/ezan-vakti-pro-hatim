@@ -10,7 +10,8 @@ import Constants from 'expo-constants';
 import { STORE_URL } from '@/lib/share';
 import { openPlayStoreReview } from '@/lib/reviewPrompt';
 import { CALCULATION_METHODS, CALCULATION_METHOD_IDS, CalculationMethodId } from '@/lib/prayer-times';
-import { playTestEzanSound, FASTING_REMINDER_KEY, SOUND_OPTIONS } from '@/lib/notifications';
+import { playTestEzanSound, FASTING_REMINDER_KEY, TAHAJJUD_REMINDER_KEY, SOUND_OPTIONS } from '@/lib/notifications';
+import { openExactAlarmSettings, openBatteryOptimizationSettings } from '@/lib/reliability';
 import {
   getLocationPermissionState,
   openAppSettings,
@@ -102,6 +103,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
   });
 
   const [fasting, setFasting] = useState(false);
+  const [tahajjud, setTahajjud] = useState(false);
 
   useEffect(() => {
     loadSettings();
@@ -114,6 +116,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
       const prayers = await AsyncStorage.getItem('prayer_notifications');
       if (sound && SOUND_OPTIONS.includes(sound)) setEzanSound(sound);
       setFasting((await AsyncStorage.getItem(FASTING_REMINDER_KEY)) === '1');
+      setTahajjud((await AsyncStorage.getItem(TAHAJJUD_REMINDER_KEY)) === '1');
       if (reminder) setReminderTime(reminder);
       if (prayers) setPrayerNotifications(JSON.parse(prayers));
     } catch (e) {
@@ -299,6 +302,21 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                     saveSetting(FASTING_REMINDER_KEY, fasting ? '0' : '1');
                   }}
                 />
+                <SettingRow
+                  icon="cloudy-night-outline"
+                  label={t('more.tahajjud')}
+                  value={tahajjud ? t('settings.permissionOn') : t('settings.permissionOff')}
+                  onPress={() => {
+                    setTahajjud(!tahajjud);
+                    saveSetting(TAHAJJUD_REMINDER_KEY, tahajjud ? '0' : '1');
+                  }}
+                />
+                {Platform.OS === 'android' && (
+                  <>
+                    <SettingRow icon="alarm-outline" label={t('more.exactAlarm')} onPress={() => openExactAlarmSettings().catch(openAppSettings)} />
+                    <SettingRow icon="battery-charging-outline" label={t('more.battery')} onPress={() => openBatteryOptimizationSettings().catch(openAppSettings)} />
+                  </>
+                )}
                 <SettingRow
                   icon="color-palette-outline"
                   label={t('settings.theme')}

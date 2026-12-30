@@ -370,5 +370,33 @@
     "share": "Kongsi",
     "bookmark": "Penanda buku",
     "credit": "Teks Bahasa Arab: Tanzil Project (tanzil.net), Uthmani. Terjemahan Bahasa Turki: Elmalili Muhammed Hamdi Yazir."
+  },
+  "more": {
+    "calendar": "Kalendar Solat",
+    "converter": "Penukar Tarikh",
+    "cards": "Kad Ucapan",
+    "deeds": "Catatan Amal",
+    "gregorian": "Masihi",
+    "hijri": "Hijrah",
+    "cardFriday": "Jumaat Mubarak",
+    "cardKandil": "Malam Yang Diberkati",
+    "cardEid": "Selamat Hari Raya",
+    "cardRamadan": "Ramadan Mubarak",
+    "cardDua": "Semoga Allah menerima doa anda",
+    "yourName": "Nama anda (pilihan)",
+    "share": "Kongsi",
+    "add": "Tambah",
+    "delete": "Padam",
+    "deedsPlaceholder": "Apakah kebaikan anda hari ini?",
+    "deedsEmpty": "Belum ada catatan. Nota hanya disimpan dalam telefon ini.",
+    "deedsCount": "Bulan ini: {{count}}",
+    "tahajjud": "Peringatan Tahajud",
+    "tahajjudTitle": "Waktu Tahajud",
+    "tahajjudBody": "Sepertiga malam terakhir telah bermula.",
+    "alarmWarnTitle": "Pemberitahuan mungkin lewat",
+    "alarmWarnBody": "Benarkan \"Penggera & peringatan\" supaya azan berbunyi tepat pada waktunya.",
+    "exactAlarm": "Kebenaran penggera tepat",
+    "battery": "Sekatan bateri",
+    "notificationsBlocked": "Pemberitahuan aplikasi ini dimatikan. Hidupkan dalam tetapan telefon."
   }
 }

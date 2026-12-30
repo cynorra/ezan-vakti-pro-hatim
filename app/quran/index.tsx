@@ -119,6 +119,17 @@ export default function QuranIndexScreen() {
             keyExtractor={(s) => String(s.n)}
             contentContainerStyle={styles.list}
             initialNumToRender={20}
+            ListHeaderComponent={
+              query ? null : (
+                <View style={styles.popular}>
+                  {[36, 67, 55, 56, 78, 18, 48].map((n) => (
+                    <TouchableOpacity key={n} onPress={() => open(n)} style={[styles.chip, { borderColor: colors.accent }]}>
+                      <Text style={{ color: colors.primary, fontSize: FontSize.sm, fontWeight: '700' }}>{surahName(getSurah(n)!)}</Text>
+                    </TouchableOpacity>
+                  ))}
+                </View>
+              )
+            }
             ListFooterComponent={<InlineBanner />}
             ItemSeparatorComponent={({ leadingItem }: any) => (Number(leadingItem?.n) % 10 === 0 ? <InlineBanner /> : null)}
             renderItem={({ item: s }) => (
@@ -215,6 +226,8 @@ const styles = StyleSheet.create({
   tabText: { fontSize: FontSize.sm, fontWeight: '600' },
   search: { flexDirection: 'row', alignItems: 'center', marginHorizontal: Spacing.md, paddingHorizontal: Spacing.md, borderRadius: BorderRadius.lg, borderWidth: 1 },
   searchInput: { flex: 1, paddingVertical: Spacing.sm, paddingHorizontal: Spacing.sm, fontSize: FontSize.md },
+  popular: { flexDirection: 'row', flexWrap: 'wrap', gap: Spacing.sm, marginBottom: Spacing.md },
+  chip: { borderWidth: 1, borderRadius: 16, paddingHorizontal: 12, paddingVertical: 6 },
   list: { padding: Spacing.md, paddingBottom: Spacing.xxl },
   row: { flexDirection: 'row', alignItems: 'center', padding: Spacing.md, marginBottom: Spacing.sm, borderRadius: BorderRadius.lg, borderWidth: 1 },
   badge: { width: 38, height: 38, borderRadius: 19, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center', marginRight: Spacing.md },

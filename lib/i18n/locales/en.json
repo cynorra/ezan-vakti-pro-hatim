@@ -370,5 +370,33 @@
     "ramadanIn": "{{days}} days until Ramadan",
     "dua": "O Allah, bless us in Rajab and Sha'ban and let us reach Ramadan.",
     "zikr": "Do dhikr"
+  },
+  "more": {
+    "calendar": "Prayer Calendar",
+    "converter": "Date Converter",
+    "cards": "Greeting Cards",
+    "deeds": "Good Deeds",
+    "gregorian": "Gregorian",
+    "hijri": "Hijri",
+    "cardFriday": "Blessed Friday",
+    "cardKandil": "Blessed Holy Night",
+    "cardEid": "Eid Mubarak",
+    "cardRamadan": "Ramadan Mubarak",
+    "cardDua": "May God accept your prayers",
+    "yourName": "Your name (optional)",
+    "share": "Share",
+    "add": "Add",
+    "delete": "Delete",
+    "deedsPlaceholder": "What good did you do today?",
+    "deedsEmpty": "No entries yet. Your notes stay only on this phone.",
+    "deedsCount": "This month: {{count}}",
+    "tahajjud": "Tahajjud reminder",
+    "tahajjudTitle": "Time for Tahajjud",
+    "tahajjudBody": "The last third of the night has begun.",
+    "alarmWarnTitle": "Alerts may arrive late",
+    "alarmWarnBody": "Allow \"Alarms & reminders\" so the adhan sounds on time.",
+    "exactAlarm": "Exact alarm permission",
+    "battery": "Battery restriction",
+    "notificationsBlocked": "Notifications are turned off for this app. Turn them on in the phone settings."
   }
 }

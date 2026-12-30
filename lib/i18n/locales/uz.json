@@ -370,5 +370,33 @@
     "share": "Ulashish",
     "bookmark": "Xatcho'p",
     "credit": "Arabcha matn: Tanzil Project (tanzil.net), Uthmani. Turkcha ma'nosi: Elmalili Muhammed Hamdi Yazir."
+  },
+  "more": {
+    "calendar": "Namoz taqvimi",
+    "converter": "Sana konvertori",
+    "cards": "Tabrik kartalari",
+    "deeds": "Xayrli ishlar",
+    "gregorian": "Milodiy",
+    "hijri": "Hijriy",
+    "cardFriday": "Juma muborak",
+    "cardKandil": "Muborak kecha",
+    "cardEid": "Hayit muborak",
+    "cardRamadan": "Ramazon muborak",
+    "cardDua": "Alloh duolaringizni qabul qilsin",
+    "yourName": "Ismingiz (ixtiyoriy)",
+    "share": "Ulashish",
+    "add": "Qo‘shish",
+    "delete": "O‘chirish",
+    "deedsPlaceholder": "Bugun qanday xayrli ish qildingiz?",
+    "deedsEmpty": "Hali yozuv yo‘q. Qaydlar faqat shu telefonda qoladi.",
+    "deedsCount": "Bu oy: {{count}}",
+    "tahajjud": "Tahajjud eslatmasi",
+    "tahajjudTitle": "Tahajjud vaqti",
+    "tahajjudBody": "Tunning oxirgi uchdan bir qismi boshlandi.",
+    "alarmWarnTitle": "Bildirishnomalar kechikishi mumkin",
+    "alarmWarnBody": "Azon vaqtida yangrashi uchun \"Budilnik va eslatmalar\"ga ruxsat bering.",
+    "exactAlarm": "Aniq budilnik ruxsati",
+    "battery": "Batareya cheklovi",
+    "notificationsBlocked": "Ilova bildirishnomalari o‘chirilgan. Telefon sozlamalaridan yoqing."
   }
 }

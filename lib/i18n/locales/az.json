@@ -370,5 +370,33 @@
     "share": "Paylaş",
     "bookmark": "Əlfəcin et",
     "credit": "Ərəb mətni: Tanzil Layihəsi (tanzil.net), Osmanı. Türkcə mənası: Elmalılı Muhammed Hamdi Yazır."
+  },
+  "more": {
+    "calendar": "Namaz təqvimi",
+    "converter": "Tarix çevirici",
+    "cards": "Təbrik kartları",
+    "deeds": "Xeyir dəftəri",
+    "gregorian": "Miladi",
+    "hijri": "Hicri",
+    "cardFriday": "Cümə mübarək",
+    "cardKandil": "Gecəniz mübarək",
+    "cardEid": "Bayramınız mübarək",
+    "cardRamadan": "Ramazan mübarək",
+    "cardDua": "Allah dualarınızı qəbul etsin",
+    "yourName": "Adınız (istəyə bağlı)",
+    "share": "Paylaş",
+    "add": "Əlavə et",
+    "delete": "Sil",
+    "deedsPlaceholder": "Bu gün hansı xeyirli işi gördün?",
+    "deedsEmpty": "Hələ qeyd yoxdur. Qeydlər yalnız bu telefonda qalır.",
+    "deedsCount": "Bu ay: {{count}}",
+    "tahajjud": "Təhəccüd xatırladıcısı",
+    "tahajjudTitle": "Təhəccüd vaxtı",
+    "tahajjudBody": "Gecənin son üçdə biri başladı.",
+    "alarmWarnTitle": "Bildirişlər gecikə bilər",
+    "alarmWarnBody": "Azanın vaxtında oxunması üçün \"Siqnallar və xatırlatmalar\" icazəsini açın.",
+    "exactAlarm": "Dəqiq siqnal icazəsi",
+    "battery": "Batareya məhdudiyyəti",
+    "notificationsBlocked": "Tətbiqin bildirişləri bağlıdır. Telefon ayarlarından açın."
   }
 }

@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
-import { View, ScrollView, StyleSheet, TouchableOpacity, useColorScheme, RefreshControl, Platform, Share, Alert } from 'react-native';
+import { View, ScrollView, StyleSheet, TouchableOpacity, useColorScheme, RefreshControl, Platform, Share, Alert, AppState } from 'react-native';
 import { Text } from '@/components/AppText';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -48,7 +48,8 @@ import {
   configureNotificationChannel,
   cancelAllNotifications,
 } from '@/lib/notifications';
-import { promptPrayerAlertReliability } from '@/lib/reliability';
+import { promptPrayerAlertReliability, openExactAlarmSettings } from '@/lib/reliability';
+import { getAlarmStatus, updateWidget } from '@/lib/widget';
 import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
 import { getHijriDate } from '@/lib/hijri';
 import { SettingsModal } from '@/components/SettingsModal';
@@ -227,6 +228,30 @@ export default function HomeScreen() {
   const [notificationSettingsVersion, setNotificationSettingsVersion] = useState(0);
   const cityLabel = locationLabel(location);
 
+  // Back from the system settings (or a new day): check the permissions and plan again.
+  const [alertsMayBeLate, setAlertsMayBeLate] = useState(false);
+  useEffect(() => {
+    const check = () => getAlarmStatus().then((status) => setAlertsMayBeLate(!status.exact));
+    check();
+    const sub = AppState.addEventListener('change', (state) => {
+      if (state !== 'active') return;
+      check();
+      setCurrentDate(new Date());
+      hasNotificationPermission()
+        .then(async (granted) => {
+          const stored = await AsyncStorage.getItem(NOTIFICATIONS_ENABLED_KEY);
+          setNotificationsEnabled(granted && stored !== '0');
+          setNotificationSettingsVersion((v) => v + 1);
+        })
+        .catch(() => {});
+    });
+    return () => sub.remove();
+  }, []);
+
+  useEffect(() => {
+    updateWidget(getTimesForDate, cityLabel, location.timezone);
+  }, [getTimesForDate, cityLabel, location.timezone, i18n.language]);
+
   useEffect(() => {
     if (!notificationsEnabled) return;
     scheduleAllPrayers(getTimesForDate, cityLabel, location.timezone).catch((error) =>
@@ -396,6 +421,12 @@ export default function HomeScreen() {
         setNotificationsEnabled(true);
         // Strong engagement signal; used as the Google Ads in-app conversion.
         logEvent('prayer_notifications_enabled', { source: 'settings', country: location.countryCode });
+      } else {
+        // Android stops showing the dialog after a refusal; only the system settings help then.
+        Alert.alert(t('settings.notifications'), t('more.notificationsBlocked'), [
+          { text: t('common.cancel'), style: 'cancel' },
+          { text: t('location.openSettings'), onPress: openAppSettings },
+        ]);
       }
     } else {
       await AsyncStorage.setItem(NOTIFICATIONS_ENABLED_KEY, '0');
@@ -511,6 +542,21 @@ export default function HomeScreen() {
         {/* Next Prayer Countdown */}
         {prayerTimes && <NextPrayerCountdown prayerTimes={prayerTimes} />}
 
+        {notificationsEnabled && alertsMayBeLate && (
+          <TouchableOpacity
+            onPress={() => openExactAlarmSettings().catch(openAppSettings)}
+            style={[styles.alarmWarning, { backgroundColor: colors.surface, borderColor: colors.accent }]}
+            accessibilityRole="button"
+          >
+            <Ionicons name="alarm-outline" size={24} color={colors.accent} />
+            <View style={{ flex: 1 }}>
+              <Text style={{ color: colors.text, fontWeight: '700' }}>{t('more.alarmWarnTitle')}</Text>
+              <Text style={{ color: colors.textSecondary, fontSize: FontSize.xs, marginTop: 2 }}>{t('more.alarmWarnBody')}</Text>
+            </View>
+            <Ionicons name="chevron-forward" size={18} color={colors.textMuted} />
+          </TouchableOpacity>
+        )}
+
         {/* Prayer Times Card */}
         {prayerTimes && <PrayerTimesCard prayerTimes={prayerTimes} onShare={handleSharePrayerTimes} />}
 
@@ -547,6 +593,27 @@ export default function HomeScreen() {
           </TouchableOpacity>
         </View>
 
+
+        <View style={styles.quickAccessRow}>
+          {(
+            [
+              ['/calendar', 'calendar', 'more.calendar'],
+              ['/converter', 'swap-horizontal', 'more.converter'],
+              ['/cards', 'gift', 'more.cards'],
+              ['/deeds', 'heart', 'more.deeds'],
+            ] as const
+          ).map(([route, icon, label]) => (
+            <TouchableOpacity
+              key={route}
+              style={[styles.quickAccessItem, { backgroundColor: colors.surface }, Shadows.light]}
+              onPress={() => router.push(route)}
+              accessibilityRole="button"
+            >
+              <Ionicons name={icon} size={22} color={colors.primary} />
+              <Text style={[styles.quickAccessLabel, { color: colors.text }]}>{t(label)}</Text>
+            </TouchableOpacity>
+          ))}
+        </View>
 
         {/* Religious Days Card */}
         <ReligiousDaysCard />
@@ -809,6 +876,7 @@ export default function HomeScreen() {
 }
 
 const styles = StyleSheet.create({
+  alarmWarning: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: Spacing.md, borderWidth: 1.5, borderRadius: BorderRadius.lg, marginBottom: Spacing.md },
   container: {
     flex: 1,
   },

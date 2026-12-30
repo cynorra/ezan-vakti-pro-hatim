@@ -370,5 +370,33 @@
     "share": "分享",
     "bookmark": "书签",
     "credit": "阿拉伯语文本：Tanzil Project (tanzil.net)，奥斯曼体。土耳其语译意：Elmalili Muhammed Hamdi Yazir。"
+  },
+  "more": {
+    "calendar": "礼拜时间表",
+    "converter": "日期换算",
+    "cards": "祝福卡片",
+    "deeds": "善行记录",
+    "gregorian": "公历",
+    "hijri": "回历",
+    "cardFriday": "主麻吉庆",
+    "cardKandil": "吉庆之夜",
+    "cardEid": "开斋节快乐",
+    "cardRamadan": "斋月吉庆",
+    "cardDua": "愿真主接纳你的祈祷",
+    "yourName": "你的名字（可选）",
+    "share": "分享",
+    "add": "添加",
+    "delete": "删除",
+    "deedsPlaceholder": "今天做了什么善事？",
+    "deedsEmpty": "还没有记录。笔记只保存在本机。",
+    "deedsCount": "本月：{{count}}",
+    "tahajjud": "夜间拜提醒",
+    "tahajjudTitle": "夜间拜时间",
+    "tahajjudBody": "夜晚最后三分之一已开始。",
+    "alarmWarnTitle": "提醒可能延迟",
+    "alarmWarnBody": "请开启“闹钟和提醒”，让宣礼准时响起。",
+    "exactAlarm": "精确闹钟权限",
+    "battery": "电池限制",
+    "notificationsBlocked": "此应用的通知已关闭，请在手机设置中开启。"
   }
 }

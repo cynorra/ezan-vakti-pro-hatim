@@ -370,5 +370,33 @@
     "share": "Compartilhar",
     "bookmark": "Salvar favorito",
     "credit": "Texto em árabe: Tanzil Project (tanzil.net), Uthmani. Significado em turco: Elmalili Muhammed Hamdi Yazir."
+  },
+  "more": {
+    "calendar": "Calendário de orações",
+    "converter": "Conversor de datas",
+    "cards": "Cartões de felicitações",
+    "deeds": "Boas ações",
+    "gregorian": "Gregoriano",
+    "hijri": "Hégira",
+    "cardFriday": "Sexta-feira abençoada",
+    "cardKandil": "Noite abençoada",
+    "cardEid": "Eid Mubarak",
+    "cardRamadan": "Ramadã Mubarak",
+    "cardDua": "Que Deus aceite suas orações",
+    "yourName": "Seu nome (opcional)",
+    "share": "Compartilhar",
+    "add": "Adicionar",
+    "delete": "Excluir",
+    "deedsPlaceholder": "Que bem você fez hoje?",
+    "deedsEmpty": "Ainda sem registros. Suas notas ficam apenas neste telefone.",
+    "deedsCount": "Este mês: {{count}}",
+    "tahajjud": "Lembrete de Tahajjud",
+    "tahajjudTitle": "Hora do Tahajjud",
+    "tahajjudBody": "Começou o último terço da noite.",
+    "alarmWarnTitle": "Os alertas podem atrasar",
+    "alarmWarnBody": "Permita “Alarmes e lembretes” para o adhan tocar na hora.",
+    "exactAlarm": "Permissão de alarme exato",
+    "battery": "Restrição de bateria",
+    "notificationsBlocked": "As notificações do app estão desativadas. Ative-as nas configurações do telefone."
   }
 }

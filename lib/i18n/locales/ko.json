@@ -370,5 +370,33 @@
     "share": "공유",
     "bookmark": "북마크",
     "credit": "아랍어 텍스트: Tanzil Project (tanzil.net), Uthmani. 터키어 번역: Elmalili Muhammed Hamdi Yazir."
+  },
+  "more": {
+    "calendar": "예배 시간 달력",
+    "converter": "날짜 변환기",
+    "cards": "축하 카드",
+    "deeds": "선행 기록",
+    "gregorian": "양력",
+    "hijri": "히즈라력",
+    "cardFriday": "축복받은 금요일",
+    "cardKandil": "축복받은 밤",
+    "cardEid": "이드 무바라크",
+    "cardRamadan": "라마단 무바라크",
+    "cardDua": "하나님께서 기도를 받아주시기를",
+    "yourName": "이름 (선택)",
+    "share": "공유",
+    "add": "추가",
+    "delete": "삭제",
+    "deedsPlaceholder": "오늘 어떤 선행을 했나요?",
+    "deedsEmpty": "아직 기록이 없습니다. 메모는 이 휴대폰에만 저장됩니다.",
+    "deedsCount": "이번 달: {{count}}",
+    "tahajjud": "타하주드 알림",
+    "tahajjudTitle": "타하주드 시간",
+    "tahajjudBody": "밤의 마지막 3분의 1이 시작되었습니다.",
+    "alarmWarnTitle": "알림이 늦게 올 수 있습니다",
+    "alarmWarnBody": "아잔이 제시간에 울리도록 '알람 및 리마인더'를 허용하세요.",
+    "exactAlarm": "정확한 알람 권한",
+    "battery": "배터리 제한",
+    "notificationsBlocked": "이 앱의 알림이 꺼져 있습니다. 휴대폰 설정에서 켜 주세요."
   }
 }
