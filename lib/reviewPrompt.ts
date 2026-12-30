@@ -8,7 +8,7 @@ const STORAGE_KEY = 'app_review_prompt_state_v1';
 const PACKAGE_ID = 'com.cynnora.ezanvakti';
 const PLAY_STORE_WEB_URL = `https://play.google.com/store/apps/details?id=${PACKAGE_ID}`;
 const MIN_LAUNCHES = 2;
-const MAX_PROMPTS = 3;
+const MIN_LAUNCHES_FOR_CARD = 3;
 const COOLDOWN_MS = 14 * 24 * 60 * 60 * 1000; // 14 days
 const ACTIVITY_DELAY_MS = 1200;
 
@@ -23,6 +23,7 @@ interface ReviewState {
   neverAsk: boolean;
   promptCount: number;
   lastPromptAt: number;
+  cardDismissedAt: number;
 }
 
 const DEFAULT_STATE: ReviewState = {
@@ -31,6 +32,7 @@ const DEFAULT_STATE: ReviewState = {
   neverAsk: false,
   promptCount: 0,
   lastPromptAt: 0,
+  cardDismissedAt: 0,
 };
 
 async function loadState(): Promise<ReviewState> {
@@ -54,7 +56,6 @@ async function saveState(state: ReviewState): Promise<void> {
 
 function isStateEligible(state: ReviewState): boolean {
   if (state.hasRated || state.neverAsk) return false;
-  if (state.promptCount >= MAX_PROMPTS) return false;
   if (state.lastPromptAt > 0 && Date.now() - state.lastPromptAt < COOLDOWN_MS) {
     return false;
   }
@@ -108,6 +109,26 @@ export function triggerReviewAfterActivity(source: string, delayMs: number = ACT
     pendingActivityTimer = null;
     requestInAppReview(source);
   }, delayMs);
+}
+
+/**
+ * The home screen's "rate us" card, for people who have not opened the store page from the
+ * app yet. The system sheet above may silently show nothing, the card always works.
+ */
+export async function shouldShowRateCard(): Promise<boolean> {
+  const state = await loadState();
+  return (
+    !state.hasRated &&
+    !state.neverAsk &&
+    state.launchCount >= MIN_LAUNCHES_FOR_CARD &&
+    Date.now() - state.cardDismissedAt >= COOLDOWN_MS
+  );
+}
+
+export async function dismissRateCard(): Promise<void> {
+  const state = await loadState();
+  state.cardDismissedAt = Date.now();
+  await saveState(state);
 }
 
 // For the explicit "Rate" button in Settings: Play advises against using the in-app sheet from a button.

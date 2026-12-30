@@ -50,7 +50,8 @@ import {
 } from '@/lib/notifications';
 import { promptPrayerAlertReliability, openExactAlarmSettings } from '@/lib/reliability';
 import { getAlarmStatus, updateWidget } from '@/lib/widget';
-import { triggerReviewAfterActivity } from '@/lib/reviewPrompt';
+import { triggerReviewAfterActivity, shouldShowRateCard, dismissRateCard, openPlayStoreReview } from '@/lib/reviewPrompt';
+import { SCREENSHOT_MODE } from '@/lib/screenshot';
 import { getHijriDate } from '@/lib/hijri';
 import { SettingsModal } from '@/components/SettingsModal';
 import { DailyChecklist } from '@/components/DailyChecklist';
@@ -115,6 +116,10 @@ export default function HomeScreen() {
   const dailyHadith = feed?.verifiedHadith ? localizeVerifiedHadith(feed.verifiedHadith, i18n.language) : null;
   const dailyMessage = localizeDailyMessage(feed?.dailyMessage, i18n.language);
   const [streak, setStreak] = useState(0);
+  const [showRateCard, setShowRateCard] = useState(false);
+  useEffect(() => {
+    if (!SCREENSHOT_MODE) shouldShowRateCard().then(setShowRateCard);
+  }, []);
 
   useEffect(() => {
     syncRemoteContent()
@@ -615,6 +620,35 @@ export default function HomeScreen() {
           ))}
         </View>
 
+        {showRateCard && (
+          <View style={[styles.rateCard, { backgroundColor: colors.surface }, Shadows.medium]}>
+            <Text style={[styles.rateStars, { color: colors.accent }]}>★★★★★</Text>
+            <Text style={{ color: colors.text, fontWeight: '700', textAlign: 'center' }}>{t('more.rateTitle')}</Text>
+            <Text style={{ color: colors.textSecondary, fontSize: FontSize.sm, textAlign: 'center' }}>{t('more.rateBody')}</Text>
+            <View style={styles.rateActions}>
+              <TouchableOpacity
+                onPress={() => {
+                  setShowRateCard(false);
+                  dismissRateCard();
+                }}
+                style={styles.rateButton}
+              >
+                <Text style={{ color: colors.textSecondary, fontWeight: '700' }}>{t('reliability.later')}</Text>
+              </TouchableOpacity>
+              <TouchableOpacity
+                onPress={() => {
+                  setShowRateCard(false);
+                  logEvent('rate_card_tapped');
+                  openPlayStoreReview();
+                }}
+                style={[styles.rateButton, { backgroundColor: colors.primary }]}
+              >
+                <Text style={{ color: '#fff', fontWeight: '700' }}>{t('settings.rateApp')}</Text>
+              </TouchableOpacity>
+            </View>
+          </View>
+        )}
+
         {/* Religious Days Card */}
         <ReligiousDaysCard />
 
@@ -876,6 +910,10 @@ export default function HomeScreen() {
 }
 
 const styles = StyleSheet.create({
+  rateCard: { borderRadius: BorderRadius.lg, padding: Spacing.md, marginBottom: Spacing.md, gap: 6, alignItems: 'center' },
+  rateStars: { fontSize: 24, letterSpacing: 4 },
+  rateActions: { flexDirection: 'row', gap: Spacing.sm, marginTop: 6 },
+  rateButton: { paddingHorizontal: Spacing.lg, paddingVertical: Spacing.sm, borderRadius: BorderRadius.md },
   alarmWarning: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: Spacing.md, borderWidth: 1.5, borderRadius: BorderRadius.lg, marginBottom: Spacing.md },
   container: {
     flex: 1,
