@@ -114,6 +114,8 @@
     "reminderOff": "Ανενεργό",
     "reminderMinutes": "{{minutes}} λεπτά πριν",
     "sounds": {
+      "adhan": "Αζάν {{n}}",
+      "credits": "Ηχογραφήσεις αζάν",
       "istanbul": "Adhan Κωνσταντινούπολης",
       "mecca": "Adhan Μέκκας",
       "medina": "Adhan Μεδίνας",

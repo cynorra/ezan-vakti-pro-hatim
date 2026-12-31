@@ -40,8 +40,8 @@ jobs:
       - name: Convert notification sounds to CAF (iOS cannot play mp3 notification sounds)
         run: |
           set -e
-          # Adhan recordings stay out of the iOS app (no documented licence).
-          for f in assets/sounds/prayer_reminder.mp3; do
+          # Only the openly licensed adhan_* clips go into the iOS app; ezan_* have no documented licence.
+          for f in assets/sounds/prayer_reminder.mp3 assets/sounds/adhan_*.mp3; do
             afconvert -f caff -d ima4 -c 1 "$f" "${f%.mp3}.caf"
           done
           node -e '

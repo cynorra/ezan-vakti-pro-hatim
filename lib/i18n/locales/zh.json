@@ -114,6 +114,8 @@
     "reminderOff": "关闭",
     "reminderMinutes": "提前 {{minutes}} 分钟",
     "sounds": {
+      "adhan": "宣礼 {{n}}",
+      "credits": "宣礼录音来源",
       "istanbul": "伊斯坦布尔宣礼",
       "mecca": "麦加宣礼",
       "medina": "麦地那宣礼",

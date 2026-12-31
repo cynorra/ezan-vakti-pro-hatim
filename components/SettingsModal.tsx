@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { getCountdown, setCountdown } from '@/lib/widget';
-import { Modal, View, StyleSheet, TouchableOpacity, ScrollView, Pressable, useColorScheme, Switch, FlatList, AppState, Linking, Share, Platform } from 'react-native';
+import { Modal, View, StyleSheet, TouchableOpacity, ScrollView, Pressable, useColorScheme, Switch, FlatList, AppState, Linking, Share, Platform, Alert } from 'react-native';
 import { Text } from '@/components/AppText';
 import { useTranslation } from 'react-i18next';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -11,7 +11,7 @@ import Constants from 'expo-constants';
 import { STORE_URL } from '@/lib/share';
 import { openPlayStoreReview } from '@/lib/reviewPrompt';
 import { CALCULATION_METHODS, CALCULATION_METHOD_IDS, CalculationMethodId } from '@/lib/prayer-times';
-import { playTestEzanSound, FASTING_REMINDER_KEY, TAHAJJUD_REMINDER_KEY, SOUND_OPTIONS } from '@/lib/notifications';
+import { playTestEzanSound, FASTING_REMINDER_KEY, TAHAJJUD_REMINDER_KEY, ADHAN_CREDITS, SOUND_OPTIONS } from '@/lib/notifications';
 import { openExactAlarmSettings, openBatteryOptimizationSettings } from '@/lib/reliability';
 import {
   getLocationPermissionState,
@@ -170,6 +170,10 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
     'Medine Ezanı': 'settings.sounds.medina',
     'Mısır Ezanı': 'settings.sounds.egypt',
   };
+  const soundLabel = (value: string) => {
+    const n = value.match(/^Ezan (\d)$/)?.[1];
+    return n ? t('settings.sounds.adhan', { n }) : t(SOUND_LABEL_KEYS[value] ?? 'settings.sounds.soft');
+  };
   const reminderLabel = (value: string) => {
     const minutes = value.match(/\d+/)?.[0];
     return minutes ? t('settings.reminderMinutes', { minutes }) : t('settings.reminderOff');
@@ -271,7 +275,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                 <SettingRow
                   icon="volume-high-outline"
                   label={t(Platform.OS === 'ios' ? 'settings.notificationSound' : 'settings.sound')}
-                  value={t(SOUND_LABEL_KEYS[ezanSound] ?? 'settings.sounds.soft')}
+                  value={soundLabel(ezanSound)}
                   onPress={() => {
                     const nextIndex = (SOUND_OPTIONS.indexOf(ezanSound) + 1) % SOUND_OPTIONS.length;
                     setEzanSound(SOUND_OPTIONS[nextIndex]);
@@ -354,6 +358,11 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                 <SettingRow icon="star-outline" label={t('settings.rateApp')} onPress={handleRateApp} />
                 <SettingRow icon="mail-outline" label={t('settings.feedback')} onPress={handleFeedback} />
                 <SettingRow icon="shield-checkmark-outline" label={t('settings.privacy')} onPress={() => Linking.openURL(PRIVACY_URL).catch(() => {})} />
+                <SettingRow
+                  icon="musical-notes-outline"
+                  label={t('settings.sounds.credits')}
+                  onPress={() => Alert.alert(t('settings.sounds.credits'), ADHAN_CREDITS)}
+                />
                 <SettingRow icon="information-circle-outline" label={t('settings.about')} value={`v${Constants.expoConfig?.version ?? ''}`} />
               </View>
 

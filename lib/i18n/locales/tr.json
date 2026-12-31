@@ -132,6 +132,8 @@
     "reminderOff": "Kapalı",
     "reminderMinutes": "{{minutes}} dk önce",
     "sounds": {
+      "adhan": "Ezan {{n}}",
+      "credits": "Ezan kayıtları",
       "istanbul": "İstanbul Ezanı",
       "mecca": "Mekke Ezanı",
       "medina": "Medine Ezanı",

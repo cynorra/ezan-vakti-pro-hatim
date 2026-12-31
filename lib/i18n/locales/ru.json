@@ -114,6 +114,8 @@
     "reminderOff": "Выкл",
     "reminderMinutes": "За {{minutes}} мин до",
     "sounds": {
+      "adhan": "Азан {{n}}",
+      "credits": "Записи азана",
       "istanbul": "Стамбульский азан",
       "mecca": "Мекканский азан",
       "medina": "Мединский азан",

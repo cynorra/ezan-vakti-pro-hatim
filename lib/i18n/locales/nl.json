@@ -114,6 +114,8 @@
     "reminderOff": "Uit",
     "reminderMinutes": "{{minutes}} min van tevoren",
     "sounds": {
+      "adhan": "Adhan {{n}}",
+      "credits": "Adhan-opnames",
       "istanbul": "Istanbul Adhan",
       "mecca": "Mekka Adhan",
       "medina": "Medina Adhan",

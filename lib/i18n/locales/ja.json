@@ -114,6 +114,8 @@
     "reminderOff": "オフ",
     "reminderMinutes": "{{minutes}}分前",
     "sounds": {
+      "adhan": "アザーン {{n}}",
+      "credits": "アザーンの音源",
       "istanbul": "イスタンブールのアザーン",
       "mecca": "メッカのアザーン",
       "medina": "マディーナのアザーン",

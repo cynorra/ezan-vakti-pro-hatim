@@ -131,6 +131,8 @@
     "reminderOff": "Off",
     "reminderMinutes": "{{minutes}} min before",
     "sounds": {
+      "adhan": "Adhan {{n}}",
+      "credits": "Adhan recordings",
       "istanbul": "Istanbul Adhan",
       "mecca": "Makkah Adhan",
       "medina": "Madinah Adhan",

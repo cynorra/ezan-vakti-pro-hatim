@@ -131,6 +131,8 @@
     "reminderOff": "إيقاف",
     "reminderMinutes": "قبل {{minutes}} دقيقة",
     "sounds": {
+      "adhan": "الأذان {{n}}",
+      "credits": "تسجيلات الأذان",
       "istanbul": "أذان إسطنبول",
       "mecca": "أذان مكة",
       "medina": "أذان المدينة",

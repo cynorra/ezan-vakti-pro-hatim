@@ -51,11 +51,24 @@ export const SOFT_SOUND = 'Hafif Bildirim';
 export const SILENT_SOUND = 'Sessiz';
 export const DEFAULT_EZAN_SOUND = SOFT_SOUND;
 
-// The adhan recordings have no documented licence, so the iOS app neither ships nor offers them.
+// 'Ezan 1'-'4' are openly licensed (see ADHAN_CREDITS). The four older recordings have no
+// documented licence, so the iOS app neither ships nor offers them.
+const LICENSED_ADHANS = ['Ezan 1', 'Ezan 2', 'Ezan 3', 'Ezan 4'];
 export const SOUND_OPTIONS =
   Platform.OS === 'ios'
-    ? [SOFT_SOUND, SILENT_SOUND]
-    : [SOFT_SOUND, SILENT_SOUND, 'İstanbul Ezanı', 'Mekke Ezanı', 'Medine Ezanı', 'Mısır Ezanı'];
+    ? [SOFT_SOUND, SILENT_SOUND, ...LICENSED_ADHANS]
+    : [SOFT_SOUND, SILENT_SOUND, ...LICENSED_ADHANS, 'İstanbul Ezanı', 'Mekke Ezanı', 'Medine Ezanı', 'Mısır Ezanı'];
+
+// CC BY and CC BY-SA require the credit; the clips are shortened and volume-levelled.
+export const ADHAN_CREDITS = [
+  'Ezan 1: Atcovi (Aaqib Azeez), CC0',
+  'Ezan 2: ejaz215, CC BY 3.0',
+  'Ezan 3: daSupremo, CC BY-SA 4.0',
+  'Ezan 4: daSupremo, CC BY-SA 4.0',
+  '',
+  'Wikimedia Commons. Shortened and volume-levelled; Ezan 3 and 4 remain CC BY-SA 4.0.',
+  'creativecommons.org/licenses/by/3.0 · creativecommons.org/licenses/by-sa/4.0',
+].join('\n');
 
 export interface EzanChannelConfig {
   id: string;
@@ -64,11 +77,18 @@ export interface EzanChannelConfig {
 }
 
 // Calm chime for the "X minutes before the prayer" reminder (synthesised, no licensing issue).
-export const REMINDER_CHANNEL = { id: 'prayer-reminder', name: 'Vakit Öncesi Hatırlatma', sound: 'prayer_reminder.mp3' };
+// The iOS build ships CAF copies (iOS cannot play mp3 notification sounds).
+const soundFile = (name: string) => (Platform.OS === 'ios' ? `${name}.caf` : `${name}.mp3`);
+
+export const REMINDER_CHANNEL = { id: 'prayer-reminder', name: 'Vakit Öncesi Hatırlatma', sound: soundFile('prayer_reminder') };
 
 export const EZAN_CHANNELS: Record<string, EzanChannelConfig> = {
   [SOFT_SOUND]: { id: 'prayer-soft', name: 'Hafif Bildirim', sound: 'default' },
   [SILENT_SOUND]: { id: 'prayer-silent', name: 'Sessiz', sound: '' },
+  'Ezan 1': { id: 'adhan-1', name: 'Ezan 1', sound: soundFile('adhan_1') },
+  'Ezan 2': { id: 'adhan-2', name: 'Ezan 2', sound: soundFile('adhan_2') },
+  'Ezan 3': { id: 'adhan-3', name: 'Ezan 3', sound: soundFile('adhan_3') },
+  'Ezan 4': { id: 'adhan-4', name: 'Ezan 4', sound: soundFile('adhan_4') },
   'İstanbul Ezanı': { id: 'ezan-istanbul', name: 'İstanbul Ezanı', sound: 'ezan_istanbul.mp3' },
   'Mekke Ezanı': { id: 'ezan-mekke', name: 'Mekke Ezanı', sound: 'ezan_mekke.mp3' },
   'Medine Ezanı': { id: 'ezan-medine', name: 'Medine Ezanı', sound: 'ezan_medine.mp3' },

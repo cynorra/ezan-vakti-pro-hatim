@@ -114,6 +114,8 @@
     "reminderOff": "Disattivato",
     "reminderMinutes": "{{minutes}} min prima",
     "sounds": {
+      "adhan": "Adhan {{n}}",
+      "credits": "Registrazioni dell’adhan",
       "istanbul": "Adhan di Istanbul",
       "mecca": "Adhan della Mecca",
       "medina": "Adhan di Medina",

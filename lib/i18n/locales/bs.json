@@ -114,6 +114,8 @@
     "reminderOff": "Isključeno",
     "reminderMinutes": "{{minutes}} min prije",
     "sounds": {
+      "adhan": "Ezan {{n}}",
+      "credits": "Snimci ezana",
       "istanbul": "Istanbuli ezan",
       "mecca": "Mekki ezan",
       "medina": "Medini ezan",

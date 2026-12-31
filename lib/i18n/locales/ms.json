@@ -114,6 +114,8 @@
     "reminderOff": "Tutup",
     "reminderMinutes": "{{minutes}} minit sebelum",
     "sounds": {
+      "adhan": "Azan {{n}}",
+      "credits": "Rakaman azan",
       "istanbul": "Azan Istanbul",
       "mecca": "Azan Makkah",
       "medina": "Azan Madinah",

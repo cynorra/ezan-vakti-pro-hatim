@@ -114,6 +114,8 @@
     "reminderOff": "Av",
     "reminderMinutes": "{{minutes}} min innan",
     "sounds": {
+      "adhan": "Böneutrop {{n}}",
+      "credits": "Inspelningar av böneutrop",
       "istanbul": "Istanbul Adhan",
       "mecca": "Mekka Adhan",
       "medina": "Medina Adhan",

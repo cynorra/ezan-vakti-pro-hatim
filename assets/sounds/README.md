@@ -38,3 +38,9 @@ temin edip buraya koyman gerekiyor.
 
 Bu adımlar tamamlanmadan önce uygulama sessizce varsayılan bildirim sesine düşer
 (hata vermez, çökmez) — `lib/notifications.ts` bunu zaten güvenli şekilde ele alıyor.
+
+## Openly licensed adhan clips (downloaded 2026-12-31 from Wikimedia Commons, trimmed to under 30 s, volume-levelled)
+- adhan_1: "The Adhan - Muslim Call to Prayer - Aaqib Azeez.mp3", Atcovi, CC0
+- adhan_2: "33937 ejaz215 call-to-prayer-from-the-prophet-s-mo.ogg", ejaz215 (freesound), CC BY 3.0
+- adhan_3: "Athan in Ramadan.wav", daSupremo, CC BY-SA 4.0
+- adhan_4: "Athan during Ramadan 2.wav", daSupremo, CC BY-SA 4.0

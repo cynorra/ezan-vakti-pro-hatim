@@ -114,6 +114,8 @@
     "reminderOff": "Aus",
     "reminderMinutes": "{{minutes}} Min. vorher",
     "sounds": {
+      "adhan": "Gebetsruf {{n}}",
+      "credits": "Gebetsruf-Aufnahmen",
       "istanbul": "Istanbul-Adhan",
       "mecca": "Mekka-Adhan",
       "medina": "Medina-Adhan",

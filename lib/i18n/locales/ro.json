@@ -114,6 +114,8 @@
     "reminderOff": "Oprit",
     "reminderMinutes": "Cu {{minutes}} min înainte",
     "sounds": {
+      "adhan": "Ezan {{n}}",
+      "credits": "Înregistrări ezan",
       "istanbul": "Adhan din Istanbul",
       "mecca": "Adhan din Meca",
       "medina": "Adhan din Medina",

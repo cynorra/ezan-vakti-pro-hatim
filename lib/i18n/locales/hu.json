@@ -114,6 +114,8 @@
     "reminderOff": "Ki",
     "reminderMinutes": "{{minutes}} perccel ezelőtt",
     "sounds": {
+      "adhan": "Adzán {{n}}",
+      "credits": "Adzán felvételek",
       "istanbul": "Isztambuli Adhan",
       "mecca": "Mekkai Adhan",
       "medina": "Medinai Adhan",

@@ -114,6 +114,8 @@
     "reminderOff": "Bağlı",
     "reminderMinutes": "{{minutes}} dəq əvvəl",
     "sounds": {
+      "adhan": "Azan {{n}}",
+      "credits": "Azan yazıları",
       "istanbul": "İstanbul azanı",
       "mecca": "Məkkə azanı",
       "medina": "Mədinə azanı",

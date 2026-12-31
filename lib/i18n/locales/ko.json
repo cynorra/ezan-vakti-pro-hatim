@@ -114,6 +114,8 @@
     "reminderOff": "꺼짐",
     "reminderMinutes": "{{minutes}}분 전",
     "sounds": {
+      "adhan": "아잔 {{n}}",
+      "credits": "아잔 음원 정보",
       "istanbul": "이스탄불 아잔",
       "mecca": "메카 아잔",
       "medina": "메디나 아잔",

@@ -114,6 +114,8 @@
     "reminderOff": "বন্ধ",
     "reminderMinutes": "{{minutes}} মিনিট আগে",
     "sounds": {
+      "adhan": "আযান {{n}}",
+      "credits": "আযানের রেকর্ডিং",
       "istanbul": "ইস্তাম্বুলের আজান",
       "mecca": "মক্কার আজান",
       "medina": "মদিনার আজান",

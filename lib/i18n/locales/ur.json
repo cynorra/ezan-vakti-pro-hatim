@@ -114,6 +114,8 @@
     "reminderOff": "بند",
     "reminderMinutes": "{{minutes}} منٹ پہلے",
     "sounds": {
+      "adhan": "اذان {{n}}",
+      "credits": "اذان کی ریکارڈنگز",
       "istanbul": "استنبول اذان",
       "mecca": "مکہ اذان",
       "medina": "مدینہ اذان",

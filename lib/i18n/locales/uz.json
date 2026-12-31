@@ -114,6 +114,8 @@
     "reminderOff": "O'chiq",
     "reminderMinutes": "{{minutes}} daqiqa oldin",
     "sounds": {
+      "adhan": "Azon {{n}}",
+      "credits": "Azon yozuvlari",
       "istanbul": "Istanbul azon",
       "mecca": "Makka azon",
       "medina": "Madina azon",
