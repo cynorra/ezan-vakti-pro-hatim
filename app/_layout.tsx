@@ -1,10 +1,10 @@
 import { useState, useEffect } from 'react';
 import { Stack, useRouter } from 'expo-router';
 import { Colors } from '@/constants/theme';
-import { useColorScheme, Text } from 'react-native';
+import { useColorScheme, Text, Platform } from 'react-native';
 import * as Notifications from 'expo-notifications';
 import { AnimatedSplash } from '@/components/AnimatedSplash';
-import { recordLaunchAndShouldPrompt, markPopupShown } from '@/lib/reviewPrompt';
+import { recordLaunchAndShouldPrompt, markPopupShown, requestInAppReview } from '@/lib/reviewPrompt';
 import { RatePrompt } from '@/components/RatePrompt';
 import '@/lib/i18n';
 import { SCREENSHOT_MODE } from '@/lib/screenshot';
@@ -45,6 +45,11 @@ export default function RootLayout() {
     recordLaunchAndShouldPrompt().then((shouldAsk) => {
       if (cancelled || !shouldAsk) return;
       timer = setTimeout(() => {
+        // App Store guideline 5.6.1: iOS may only ask through Apple's own rating sheet.
+        if (Platform.OS === 'ios') {
+          requestInAppReview('launch');
+          return;
+        }
         markPopupShown();
         setShowRate(true);
       }, 4000);
