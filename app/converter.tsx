@@ -75,7 +75,7 @@ export default function ConverterScreen() {
   const monthName =
     mode === 'hijri'
       ? t(`hijriMonths.${parts.month}`)
-      : new Date(2000, parts.month - 1, 1).toLocaleDateString(i18n.language, { month: 'long' });
+      : new Date(2000, parts.month - 1, 15).toLocaleDateString(i18n.language, { month: 'long' });
 
   return (
     <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={styles.content}>

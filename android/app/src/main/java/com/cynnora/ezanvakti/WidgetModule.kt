@@ -29,6 +29,20 @@ class WidgetModule(reactContext: ReactApplicationContext) : ReactContextBaseJava
     }
 
     @ReactMethod
+    fun getCountdown(promise: Promise) {
+        val prefs = reactApplicationContext.getSharedPreferences("widget_prefs", Context.MODE_PRIVATE)
+        promise.resolve(prefs.getBoolean(PrayerWidgetProvider.ONGOING_KEY, true))
+    }
+
+    @ReactMethod
+    fun setCountdown(enabled: Boolean) {
+        val context = reactApplicationContext
+        context.getSharedPreferences("widget_prefs", Context.MODE_PRIVATE).edit()
+            .putBoolean(PrayerWidgetProvider.ONGOING_KEY, enabled).apply()
+        PrayerWidgetProvider.refresh(context)
+    }
+
+    @ReactMethod
     fun setSchedule(json: String) {
         val context = reactApplicationContext
         context.getSharedPreferences("widget_prefs", Context.MODE_PRIVATE).edit().putString("schedule", json).apply()

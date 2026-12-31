@@ -393,6 +393,7 @@
     "deedsEmpty": "まだ記録はありません。メモはこの端末にのみ保存されます。",
     "deedsCount": "今月: {{count}}",
     "tahajjud": "タハッジュドのリマインダー",
+    "countdown": "次の礼拝までのカウントダウン",
     "tahajjudTitle": "タハッジュドの時間",
     "tahajjudBody": "夜の最後の3分の1が始まりました。",
     "alarmWarnTitle": "通知が遅れる可能性があります",

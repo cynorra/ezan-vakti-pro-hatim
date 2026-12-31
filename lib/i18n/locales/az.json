@@ -393,6 +393,7 @@
     "deedsEmpty": "Hələ qeyd yoxdur. Qeydlər yalnız bu telefonda qalır.",
     "deedsCount": "Bu ay: {{count}}",
     "tahajjud": "Təhəccüd xatırladıcısı",
+    "countdown": "Növbəti vaxta geri sayım bildirişi",
     "tahajjudTitle": "Təhəccüd vaxtı",
     "tahajjudBody": "Gecənin son üçdə biri başladı.",
     "alarmWarnTitle": "Bildirişlər gecikə bilər",

@@ -488,6 +488,8 @@ export default function HomeScreen() {
           }
         ]}
       />
+      {/* Keeps scrolled content from running under the clock and battery. */}
+      <View style={{ position: 'absolute', top: 0, left: 0, right: 0, height: insets.top, backgroundColor: Gradients.premium[0], zIndex: 10 }} />
       <ScrollView
         style={[styles.container, { backgroundColor: colors.background }]}
         contentContainerStyle={styles.contentContainer}

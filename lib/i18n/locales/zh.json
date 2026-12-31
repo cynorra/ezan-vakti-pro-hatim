@@ -393,6 +393,7 @@
     "deedsEmpty": "还没有记录。笔记只保存在本机。",
     "deedsCount": "本月：{{count}}",
     "tahajjud": "夜间拜提醒",
+    "countdown": "距下次礼拜倒计时",
     "tahajjudTitle": "夜间拜时间",
     "tahajjudBody": "夜晚最后三分之一已开始。",
     "alarmWarnTitle": "提醒可能延迟",

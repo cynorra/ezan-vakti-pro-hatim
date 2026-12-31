@@ -4,7 +4,8 @@ import { Colors } from '@/constants/theme';
 import { useColorScheme, Text } from 'react-native';
 import * as Notifications from 'expo-notifications';
 import { AnimatedSplash } from '@/components/AnimatedSplash';
-import { recordLaunchAndShouldPrompt, requestInAppReview } from '@/lib/reviewPrompt';
+import { recordLaunchAndShouldPrompt, markPopupShown } from '@/lib/reviewPrompt';
+import { RatePrompt } from '@/components/RatePrompt';
 import '@/lib/i18n';
 import { SCREENSHOT_MODE } from '@/lib/screenshot';
 
@@ -18,6 +19,7 @@ export default function RootLayout() {
   const colorScheme = useColorScheme() ?? 'light';
   const colors = Colors[colorScheme];
   const [showSplash, setShowSplash] = useState(true);
+  const [showRate, setShowRate] = useState(false);
   const router = useRouter();
 
   // Safety fallback: ensure splash overlay is always unmounted even if animation is interrupted
@@ -35,13 +37,17 @@ export default function RootLayout() {
     return () => timers.forEach(clearTimeout);
   }, [router]);
 
-  // Ask for a Play rating a few seconds after the splash, from the 2nd launch on.
+  // Ask for a store rating a few seconds after the splash, from the 2nd launch on.
   useEffect(() => {
     if (showSplash || SCREENSHOT_MODE) return;
     let cancelled = false;
     let timer: ReturnType<typeof setTimeout> | null = null;
     recordLaunchAndShouldPrompt().then((shouldAsk) => {
-      if (!cancelled && shouldAsk) timer = setTimeout(() => requestInAppReview('launch'), 6000);
+      if (cancelled || !shouldAsk) return;
+      timer = setTimeout(() => {
+        markPopupShown();
+        setShowRate(true);
+      }, 4000);
     });
     return () => {
       cancelled = true;
@@ -96,7 +102,9 @@ export default function RootLayout() {
       >
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
       </Stack>
-      {showSplash && <AnimatedSplash onFinish={() => setShowSplash(false)} />}    </>
+      {showSplash && <AnimatedSplash onFinish={() => setShowSplash(false)} />}
+      <RatePrompt visible={showRate} onClose={() => setShowRate(false)} />
+    </>
   );
 }
 

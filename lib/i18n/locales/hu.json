@@ -393,6 +393,7 @@
     "deedsEmpty": "Még nincs bejegyzés. A jegyzetek csak ezen a telefonon maradnak.",
     "deedsCount": "Ebben a hónapban: {{count}}",
     "tahajjud": "Tahaddzsud emlékeztető",
+    "countdown": "Visszaszámlálás a következő imáig",
     "tahajjudTitle": "A tahaddzsud ideje",
     "tahajjudBody": "Elkezdődött az éjszaka utolsó harmada.",
     "alarmWarnTitle": "Az értesítések késhetnek",

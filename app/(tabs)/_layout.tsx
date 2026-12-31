@@ -62,12 +62,13 @@ export default function TabLayout() {
           tabBarItemStyle: {
             paddingVertical: 2,
           },
+          tabBarAllowFontScaling: false,
           tabBarLabelStyle: {
-            fontSize: 10,
+            fontSize: 9,
             fontWeight: '700',
             marginTop: 2,
             textTransform: 'uppercase',
-            letterSpacing: /^(ar|fa|ur|hi|bn)/.test(i18n.language) ? 0 : 0.4,
+            letterSpacing: /^(ar|fa|ur|hi|bn)/.test(i18n.language) ? 0 : 0.2,
           },
         }}
       >

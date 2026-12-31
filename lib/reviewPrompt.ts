@@ -10,6 +10,7 @@ const PLAY_STORE_WEB_URL = `https://play.google.com/store/apps/details?id=${PACK
 const MIN_LAUNCHES = 2;
 const MIN_LAUNCHES_FOR_CARD = 3;
 const COOLDOWN_MS = 14 * 24 * 60 * 60 * 1000; // 14 days
+const POPUP_COOLDOWN_MS = 3 * 24 * 60 * 60 * 1000; // 3 days
 const ACTIVITY_DELAY_MS = 1200;
 
 let sessionPrompted = false;
@@ -24,6 +25,7 @@ interface ReviewState {
   promptCount: number;
   lastPromptAt: number;
   cardDismissedAt: number;
+  popupShownAt: number;
 }
 
 const DEFAULT_STATE: ReviewState = {
@@ -33,6 +35,7 @@ const DEFAULT_STATE: ReviewState = {
   promptCount: 0,
   lastPromptAt: 0,
   cardDismissedAt: 0,
+  popupShownAt: 0,
 };
 
 async function loadState(): Promise<ReviewState> {
@@ -62,14 +65,23 @@ function isStateEligible(state: ReviewState): boolean {
   return true;
 }
 
+/** Counts the launch and says whether the "rate us" pop-up is due. */
 export async function recordLaunchAndShouldPrompt(): Promise<boolean> {
   const state = await loadState();
   state.launchCount += 1;
   await saveState(state);
 
   if (sessionPrompted || requestInFlight) return false;
-  if (state.launchCount < MIN_LAUNCHES) return false;
-  return isStateEligible(state);
+  if (state.launchCount < MIN_LAUNCHES || state.hasRated || state.neverAsk) return false;
+  return Date.now() - state.popupShownAt >= POPUP_COOLDOWN_MS;
+}
+
+/** The pop-up is on screen: no system rating sheet on top of it in this session. */
+export async function markPopupShown(): Promise<void> {
+  sessionPrompted = true;
+  const state = await loadState();
+  state.popupShownAt = Date.now();
+  await saveState(state);
 }
 
 /**

@@ -42,7 +42,17 @@ export function updateWidget(getTimes: (date: Date) => PrayerTimes, city: string
     );
   }
   const names = KEYS.map(([, name]) => i18n.t(`prayerTimes.${name}`));
-  WidgetModule.setSchedule(JSON.stringify({ city, names, days }));
+  WidgetModule.setSchedule(JSON.stringify({ city, names, days, label: i18n.t('more.countdown') }));
+}
+
+/** Android only: the permanent notification counting down to the next prayer. */
+export async function getCountdown(): Promise<boolean> {
+  if (Platform.OS !== 'android' || !WidgetModule?.getCountdown) return false;
+  return WidgetModule.getCountdown();
+}
+
+export function setCountdown(enabled: boolean) {
+  if (Platform.OS === 'android') WidgetModule?.setCountdown?.(enabled);
 }
 
 export interface AlarmStatus {

@@ -393,6 +393,7 @@
     "deedsEmpty": "Hali yozuv yo‘q. Qaydlar faqat shu telefonda qoladi.",
     "deedsCount": "Bu oy: {{count}}",
     "tahajjud": "Tahajjud eslatmasi",
+    "countdown": "Keyingi namozgacha sanoq",
     "tahajjudTitle": "Tahajjud vaqti",
     "tahajjudBody": "Tunning oxirgi uchdan bir qismi boshlandi.",
     "alarmWarnTitle": "Bildirishnomalar kechikishi mumkin",

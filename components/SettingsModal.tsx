@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { getCountdown, setCountdown } from '@/lib/widget';
 import { Modal, View, StyleSheet, TouchableOpacity, ScrollView, Pressable, useColorScheme, Switch, FlatList, AppState, Linking, Share, Platform } from 'react-native';
 import { Text } from '@/components/AppText';
 import { useTranslation } from 'react-i18next';
@@ -104,6 +105,11 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
 
   const [fasting, setFasting] = useState(false);
   const [tahajjud, setTahajjud] = useState(false);
+  const [countdown, setCountdownState] = useState(false);
+
+  useEffect(() => {
+    getCountdown().then(setCountdownState);
+  }, []);
 
   useEffect(() => {
     loadSettings();
@@ -302,6 +308,18 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                     saveSetting(FASTING_REMINDER_KEY, fasting ? '0' : '1');
                   }}
                 />
+                {Platform.OS === 'android' && (
+                  <SettingRow
+                    icon="timer-outline"
+                    label={t('more.countdown')}
+                    type="switch"
+                    value={countdown}
+                    onPress={() => {
+                      setCountdownState(!countdown);
+                      setCountdown(!countdown);
+                    }}
+                  />
+                )}
                 <SettingRow
                   icon="cloudy-night-outline"
                   label={t('more.tahajjud')}

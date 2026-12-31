@@ -393,6 +393,7 @@
     "deedsEmpty": "Aún no hay registros. Tus notas se quedan solo en este teléfono.",
     "deedsCount": "Este mes: {{count}}",
     "tahajjud": "Recordatorio de Tahajjud",
+    "countdown": "Cuenta atrás hasta la próxima oración",
     "tahajjudTitle": "Hora del Tahajjud",
     "tahajjudBody": "Ha comenzado el último tercio de la noche.",
     "alarmWarnTitle": "Los avisos pueden llegar tarde",
