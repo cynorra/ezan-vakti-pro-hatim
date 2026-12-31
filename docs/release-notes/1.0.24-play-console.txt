@@ -1,0 +1,522 @@
+<en-US>
+• More reliable prayer notifications and adhan sound
+• Four new adhan sounds
+• New: prayer calendar, date converter, greeting cards, good deeds book, tahajjud reminder
+• Countdown to the next prayer and a widget with all prayer times
+</en-US>
+<af>
+• Betroubaarder gebedskennisgewings en adhan-klank
+• Vier nuwe adhan-klanke
+• Nuut: gebedskalender, datumomskakelaar, groetekaartjies, boek van goeie dade, tahajjud-herinnering
+• Aftelling na die volgende gebed en 'n legstuk met alle gebedstye
+</af>
+<am>
+• ይበልጥ አስተማማኝ የሶላት ማሳወቂያዎችና የአዛን ድምፅ
+• አራት አዳዲስ የአዛን ድምፆች
+• አዲስ፦ የሶላት ቀን መቁጠሪያ፣ ቀን መቀየሪያ፣ የእንኳን አደረሳችሁ ካርዶች፣ የመልካም ሥራ መዝገብ፣ የተሀጁድ ማስታወሻ
+• ለቀጣዩ ሶላት ቆጠራ እና ሁሉንም የሶላት ወቅቶች የሚያሳይ ዊጅት
+</am>
+<ar>
+• إشعارات الصلاة وصوت الأذان أكثر موثوقية
+• أربعة أصوات أذان جديدة
+• جديد: تقويم الصلاة، محوّل التاريخ، بطاقات التهنئة، دفتر الأعمال الصالحة، تذكير التهجد
+• عدّ تنازلي للصلاة التالية وأداة تعرض كل مواقيت الصلاة
+</ar>
+<az-AZ>
+• Namaz bildirişləri və azan səsi daha etibarlıdır
+• Dörd yeni azan səsi
+• Yeni: namaz təqvimi, tarix çevirici, təbrik kartları, yaxşılıq dəftəri, təhəccüd xatırlatması
+• Növbəti namaza geri sayım və bütün namaz vaxtlarını göstərən vidcet
+</az-AZ>
+<be>
+• Больш надзейныя апавяшчэнні пра намаз і гук азана
+• Чатыры новыя гукі азана
+• Новае: каляндар намазаў, канвертар дат, віншавальныя паштоўкі, кніга добрых спраў, напамін пра тахаджуд
+• Адлік да наступнага намазу і віджэт з усімі часамі намазаў
+</be>
+<bg>
+• По-надеждни известия за молитва и звук на азана
+• Четири нови звука на азана
+• Ново: молитвен календар, преобразуване на дати, поздравителни картички, книга на добрите дела, напомняне за тахаджуд
+• Отброяване до следващата молитва и джаджа с всички молитвени часове
+</bg>
+<bn-BD>
+• আরও নির্ভরযোগ্য নামাজের নোটিফিকেশন ও আজানের ধ্বনি
+• চারটি নতুন আজানের ধ্বনি
+• নতুন: নামাজের ক্যালেন্ডার, তারিখ রূপান্তরকারী, শুভেচ্ছা কার্ড, নেক আমলের খাতা, তাহাজ্জুদ রিমাইন্ডার
+• পরবর্তী নামাজের কাউন্টডাউন ও সব ওয়াক্তের উইজেট
+</bn-BD>
+<ca>
+• Notificacions d'oració i so de l'adhan més fiables
+• Quatre sons d'adhan nous
+• Novetats: calendari d'oració, conversor de dates, targetes de felicitació, llibre de bones obres, recordatori de tahajjud
+• Compte enrere per a la pròxima oració i giny amb tots els horaris
+</ca>
+<cs-CZ>
+• Spolehlivější upozornění na modlitbu a zvuk adhanu
+• Čtyři nové zvuky adhanu
+• Novinky: modlitební kalendář, převodník dat, blahopřání, kniha dobrých skutků, připomínka tahadždžudu
+• Odpočet do další modlitby a widget se všemi časy modliteb
+</cs-CZ>
+<da-DK>
+• Mere pålidelige bønnepåmindelser og adhan-lyd
+• Fire nye adhan-lyde
+• Nyt: bønnekalender, datoomregner, lykønskningskort, bog over gode gerninger, tahajjud-påmindelse
+• Nedtælling til næste bøn og widget med alle bønnetider
+</da-DK>
+<de-DE>
+• Zuverlässigere Gebetsbenachrichtigungen und Adhan-Ton
+• Vier neue Adhan-Töne
+• Neu: Gebetskalender, Datumsumrechner, Grußkarten, Buch der guten Taten, Tahajjud-Erinnerung
+• Countdown zum nächsten Gebet und Widget mit allen Gebetszeiten
+</de-DE>
+<el-GR>
+• Πιο αξιόπιστες ειδοποιήσεις προσευχής και ήχος αντάν
+• Τέσσερις νέοι ήχοι αντάν
+• Νέα: ημερολόγιο προσευχής, μετατροπέας ημερομηνιών, ευχετήριες κάρτες, βιβλίο καλών πράξεων, υπενθύμιση ταχατζούντ
+• Αντίστροφη μέτρηση ως την επόμενη προσευχή και γραφικό στοιχείο με όλες τις ώρες
+</el-GR>
+<en-AU>
+• More reliable prayer notifications and adhan sound
+• Four new adhan sounds
+• New: prayer calendar, date converter, greeting cards, good deeds book, tahajjud reminder
+• Countdown to the next prayer and a widget with all prayer times
+</en-AU>
+<en-CA>
+• More reliable prayer notifications and adhan sound
+• Four new adhan sounds
+• New: prayer calendar, date converter, greeting cards, good deeds book, tahajjud reminder
+• Countdown to the next prayer and a widget with all prayer times
+</en-CA>
+<en-GB>
+• More reliable prayer notifications and adhan sound
+• Four new adhan sounds
+• New: prayer calendar, date converter, greeting cards, good deeds book, tahajjud reminder
+• Countdown to the next prayer and a widget with all prayer times
+</en-GB>
+<en-IN>
+• More reliable prayer notifications and adhan sound
+• Four new adhan sounds
+• New: prayer calendar, date converter, greeting cards, good deeds book, tahajjud reminder
+• Countdown to the next prayer and a widget with all prayer times
+</en-IN>
+<en-SG>
+• More reliable prayer notifications and adhan sound
+• Four new adhan sounds
+• New: prayer calendar, date converter, greeting cards, good deeds book, tahajjud reminder
+• Countdown to the next prayer and a widget with all prayer times
+</en-SG>
+<en-ZA>
+• More reliable prayer notifications and adhan sound
+• Four new adhan sounds
+• New: prayer calendar, date converter, greeting cards, good deeds book, tahajjud reminder
+• Countdown to the next prayer and a widget with all prayer times
+</en-ZA>
+<es-419>
+• Notificaciones de oración y sonido del adhan más fiables
+• Cuatro nuevos sonidos de adhan
+• Novedades: calendario de oración, conversor de fechas, tarjetas de felicitación, libro de buenas obras, recordatorio de tahajjud
+• Cuenta atrás hasta la próxima oración y widget con todos los horarios
+</es-419>
+<es-ES>
+• Notificaciones de oración y sonido del adhan más fiables
+• Cuatro nuevos sonidos de adhan
+• Novedades: calendario de oración, conversor de fechas, tarjetas de felicitación, libro de buenas obras, recordatorio de tahajjud
+• Cuenta atrás hasta la próxima oración y widget con todos los horarios
+</es-ES>
+<es-US>
+• Notificaciones de oración y sonido del adhan más fiables
+• Cuatro nuevos sonidos de adhan
+• Novedades: calendario de oración, conversor de fechas, tarjetas de felicitación, libro de buenas obras, recordatorio de tahajjud
+• Cuenta atrás hasta la próxima oración y widget con todos los horarios
+</es-US>
+<et>
+• Töökindlamad palveteavitused ja adhaani heli
+• Neli uut adhaani heli
+• Uus: palvekalender, kuupäevateisendaja, õnnitluskaardid, heategude raamat, tahadžudi meeldetuletus
+• Loendur järgmise palveni ja vidin kõigi palveaegadega
+</et>
+<eu-ES>
+• Otoitz-jakinarazpen eta adhan soinu fidagarriagoak
+• Lau adhan soinu berri
+• Berria: otoitz-egutegia, data-bihurgailua, zorion-txartelak, egintza onen liburua, tahajjud gogorarazpena
+• Hurrengo otoitzerako atzerako kontaketa eta ordutegi guztien widgeta
+</eu-ES>
+<fa>
+• اعلان‌های نماز و صدای اذان مطمئن‌تر شد
+• چهار صدای اذان جدید
+• جدید: تقویم نماز، تبدیل تاریخ، کارت‌های تبریک، دفتر کارهای نیک، یادآور نماز شب
+• شمارش معکوس تا نماز بعدی و ویجت با همه اوقات شرعی
+</fa>
+<fa-AE>
+• اعلان‌های نماز و صدای اذان مطمئن‌تر شد
+• چهار صدای اذان جدید
+• جدید: تقویم نماز، تبدیل تاریخ، کارت‌های تبریک، دفتر کارهای نیک، یادآور نماز شب
+• شمارش معکوس تا نماز بعدی و ویجت با همه اوقات شرعی
+</fa-AE>
+<fa-AF>
+• اعلان‌های نماز و صدای اذان مطمئن‌تر شد
+• چهار صدای اذان جدید
+• جدید: تقویم نماز، تبدیل تاریخ، کارت‌های تبریک، دفتر کارهای نیک، یادآور نماز شب
+• شمارش معکوس تا نماز بعدی و ویجت با همه اوقات شرعی
+</fa-AF>
+<fa-IR>
+• اعلان‌های نماز و صدای اذان مطمئن‌تر شد
+• چهار صدای اذان جدید
+• جدید: تقویم نماز، تبدیل تاریخ، کارت‌های تبریک، دفتر کارهای نیک، یادآور نماز شب
+• شمارش معکوس تا نماز بعدی و ویجت با همه اوقات شرعی
+</fa-IR>
+<fi-FI>
+• Luotettavammat rukousilmoitukset ja adhan-ääni
+• Neljä uutta adhan-ääntä
+• Uutta: rukouskalenteri, päivämäärämuunnin, onnittelukortit, hyvien tekojen kirja, tahajjud-muistutus
+• Lähtölaskenta seuraavaan rukoukseen ja widget kaikilla rukousajoilla
+</fi-FI>
+<fil>
+• Mas maaasahang abiso sa pagdarasal at tunog ng adhan
+• Apat na bagong tunog ng adhan
+• Bago: kalendaryo ng dasal, pang-convert ng petsa, mga greeting card, talaan ng mabubuting gawa, paalala sa tahajjud
+• Countdown sa susunod na dasal at widget na may lahat ng oras
+</fil>
+<fr-CA>
+• Notifications de prière et son de l'adhan plus fiables
+• Quatre nouveaux sons d'adhan
+• Nouveau : calendrier des prières, convertisseur de dates, cartes de vœux, carnet des bonnes actions, rappel tahajjud
+• Compte à rebours jusqu'à la prochaine prière et widget avec tous les horaires
+</fr-CA>
+<fr-FR>
+• Notifications de prière et son de l'adhan plus fiables
+• Quatre nouveaux sons d'adhan
+• Nouveau : calendrier des prières, convertisseur de dates, cartes de vœux, carnet des bonnes actions, rappel tahajjud
+• Compte à rebours jusqu'à la prochaine prière et widget avec tous les horaires
+</fr-FR>
+<gl-ES>
+• Notificacións de oración e son do adhan máis fiables
+• Catro sons de adhan novos
+• Novidades: calendario de oración, conversor de datas, tarxetas de felicitación, libro de boas obras, recordatorio de tahajjud
+• Conta atrás para a próxima oración e widget con todos os horarios
+</gl-ES>
+<gu>
+• વધુ ભરોસાપાત્ર નમાઝ સૂચનાઓ અને અઝાનનો અવાજ
+• અઝાનના ચાર નવા અવાજ
+• નવું: નમાઝ કેલેન્ડર, તારીખ કન્વર્ટર, શુભેચ્છા કાર્ડ, નેક કાર્યોની નોંધ, તહજ્જુદ રિમાઇન્ડર
+• આગલી નમાઝનું કાઉન્ટડાઉન અને બધા સમય દર્શાવતું વિજેટ
+</gu>
+<hi-IN>
+• नमाज़ की सूचनाएँ और अज़ान की आवाज़ अब अधिक भरोसेमंद
+• अज़ान की चार नई आवाज़ें
+• नया: नमाज़ कैलेंडर, तारीख परिवर्तक, बधाई कार्ड, नेक कामों की डायरी, तहज्जुद रिमाइंडर
+• अगली नमाज़ का काउंटडाउन और सभी वक़्तों वाला विजेट
+</hi-IN>
+<hr>
+• Pouzdanije obavijesti o namazu i zvuk ezana
+• Četiri nova zvuka ezana
+• Novo: kalendar namaza, pretvarač datuma, čestitke, knjiga dobrih djela, podsjetnik za tahadžud
+• Odbrojavanje do sljedećeg namaza i widget sa svim vaktovima
+</hr>
+<hu-HU>
+• Megbízhatóbb imaértesítések és adhán hang
+• Négy új adhán hang
+• Újdonság: imanaptár, dátumátváltó, üdvözlőlapok, jótettek könyve, tahadzsud emlékeztető
+• Visszaszámlálás a következő imáig és widget az összes imaidővel
+</hu-HU>
+<hy-AM>
+• Աղոթքի ծանուցումներն ու ազանի ձայնն ավելի հուսալի են
+• Ազանի չորս նոր ձայն
+• Նոր՝ աղոթքի օրացույց, ամսաթվի փոխարկիչ, շնորհավորական բացիկներ, բարի գործերի մատյան, թահաջուդի հիշեցում
+• Հետհաշվարկ մինչև հաջորդ աղոթքը և վիջեթ բոլոր ժամերով
+</hy-AM>
+<id>
+• Notifikasi salat dan suara azan lebih andal
+• Empat suara azan baru
+• Baru: kalender salat, konverter tanggal, kartu ucapan, buku amal baik, pengingat tahajud
+• Hitung mundur ke salat berikutnya dan widget semua waktu salat
+</id>
+<is-IS>
+• Áreiðanlegri bænatilkynningar og adhan-hljóð
+• Fjögur ný adhan-hljóð
+• Nýtt: bænadagatal, dagsetningabreytir, kveðjukort, bók góðverka, tahajjud-áminning
+• Niðurtalning að næstu bæn og græja með öllum bænatímum
+</is-IS>
+<it-IT>
+• Notifiche di preghiera e suono dell'adhan più affidabili
+• Quattro nuovi suoni di adhan
+• Novità: calendario delle preghiere, convertitore di date, biglietti di auguri, libro delle buone azioni, promemoria tahajjud
+• Conto alla rovescia per la prossima preghiera e widget con tutti gli orari
+</it-IT>
+<iw-IL>
+• התראות תפילה וצליל אדאן אמינים יותר
+• ארבעה צלילי אדאן חדשים
+• חדש: לוח תפילות, ממיר תאריכים, כרטיסי ברכה, ספר מעשים טובים, תזכורת תהג'וד
+• ספירה לאחור לתפילה הבאה ווידג'ט עם כל זמני התפילה
+</iw-IL>
+<ja-JP>
+• 礼拝の通知とアザーン音声の動作を改善
+• アザーン音声を4種類追加
+• 新機能：礼拝カレンダー、日付変換、グリーティングカード、善行ノート、タハッジュドのリマインダー
+• 次の礼拝までのカウントダウンと全礼拝時刻のウィジェット
+</ja-JP>
+<ka-GE>
+• ლოცვის შეტყობინებები და აზანის ხმა უფრო საიმედოა
+• აზანის ოთხი ახალი ხმა
+• ახალი: ლოცვის კალენდარი, თარიღის გადამყვანი, მისალოცი ბარათები, კეთილი საქმეების წიგნი, თაჰაჯუდის შეხსენება
+• ათვლა შემდეგ ლოცვამდე და ვიჯეტი ყველა დროით
+</ka-GE>
+<kk>
+• Намаз хабарландырулары мен азан дыбысы сенімдірек болды
+• Азанның төрт жаңа дыбысы
+• Жаңа: намаз күнтізбесі, күн түрлендіргіш, құттықтау карталары, ізгі амалдар дәптері, таһажжуд еске салғышы
+• Келесі намазға кері санақ және барлық уақыты бар виджет
+</kk>
+<km-KH>
+• ការជូនដំណឹងសឡាត និងសំឡេងអាហ្សានកាន់តែអាចទុកចិត្តបាន
+• សំឡេងអាហ្សានថ្មីបួន
+• ថ្មី៖ ប្រតិទិនសឡាត កម្មវិធីបំប្លែងកាលបរិច្ឆេទ កាតជូនពរ សៀវភៅអំពើល្អ ការរំលឹកតាហាជូដ
+• ការរាប់ថយក្រោយទៅសឡាតបន្ទាប់ និងវិដជិតបង្ហាញម៉ោងទាំងអស់
+</km-KH>
+<kn-IN>
+• ಹೆಚ್ಚು ವಿಶ್ವಾಸಾರ್ಹ ನಮಾಜ್ ಅಧಿಸೂಚನೆಗಳು ಮತ್ತು ಅಜಾನ್ ಧ್ವನಿ
+• ನಾಲ್ಕು ಹೊಸ ಅಜಾನ್ ಧ್ವನಿಗಳು
+• ಹೊಸದು: ನಮಾಜ್ ಕ್ಯಾಲೆಂಡರ್, ದಿನಾಂಕ ಪರಿವರ್ತಕ, ಶುಭಾಶಯ ಕಾರ್ಡ್‌ಗಳು, ಸತ್ಕಾರ್ಯಗಳ ಪುಸ್ತಕ, ತಹಜ್ಜುದ್ ಜ್ಞಾಪನೆ
+• ಮುಂದಿನ ನಮಾಜ್‌ಗೆ ಕ್ಷಣಗಣನೆ ಮತ್ತು ಎಲ್ಲಾ ಸಮಯಗಳ ವಿಜೆಟ್
+</kn-IN>
+<ko-KR>
+• 기도 알림과 아잔 소리의 안정성 향상
+• 새 아잔 소리 4종
+• 새 기능: 기도 달력, 날짜 변환, 축하 카드, 선행 기록장, 타하주드 알림
+• 다음 기도까지 카운트다운과 모든 기도 시간 위젯
+</ko-KR>
+<ky-KG>
+• Намаз билдирмелери жана азан үнү ишенимдүүрөөк болду
+• Азандын төрт жаңы үнү
+• Жаңы: намаз жылнаамасы, дата которгуч, куттуктоо карталары, жакшы амалдар дептери, тахажжуд эскертмеси
+• Кийинки намазга чейин кери саноо жана бардык убакыттары бар виджет
+</ky-KG>
+<lo-LA>
+• ການແຈ້ງເຕືອນລະໝາດ ແລະ ສຽງອາຊານເຊື່ອຖືໄດ້ຫຼາຍຂຶ້ນ
+• ສຽງອາຊານໃໝ່ສີ່ແບບ
+• ໃໝ່: ປະຕິທິນລະໝາດ, ຕົວແປງວັນທີ, ບັດອວຍພອນ, ປຶ້ມຄວາມດີ, ການເຕືອນຕາຮັດຈຸດ
+• ນັບຖອຍຫຼັງສູ່ລະໝາດຕໍ່ໄປ ແລະ ວິດເຈັດທີ່ມີທຸກເວລາ
+</lo-LA>
+<lt>
+• Patikimesni maldos pranešimai ir adhano garsas
+• Keturi nauji adhano garsai
+• Nauja: maldų kalendorius, datų keitiklis, sveikinimo atvirukai, gerų darbų knyga, tahadžudo priminimas
+• Atgalinis skaičiavimas iki kitos maldos ir valdiklis su visais laikais
+</lt>
+<lv>
+• Uzticamāki lūgšanu paziņojumi un adhāna skaņa
+• Četras jaunas adhāna skaņas
+• Jaunums: lūgšanu kalendārs, datumu pārveidotājs, apsveikuma kartītes, labo darbu grāmata, tahadžuda atgādinājums
+• Atskaite līdz nākamajai lūgšanai un logrīks ar visiem laikiem
+</lv>
+<mk-MK>
+• Посигурни известувања за намаз и звук на езан
+• Четири нови звуци на езан
+• Ново: календар на намази, претворувач на датуми, честитки, книга на добри дела, потсетник за тахаџуд
+• Одбројување до следниот намаз и виџет со сите времиња
+</mk-MK>
+<ml-IN>
+• നമസ്കാര അറിയിപ്പുകളും ബാങ്ക് ശബ്ദവും കൂടുതൽ വിശ്വസനീയം
+• നാല് പുതിയ ബാങ്ക് ശബ്ദങ്ങൾ
+• പുതിയത്: നമസ്കാര കലണ്ടർ, തീയതി കൺവെർട്ടർ, ആശംസാ കാർഡുകൾ, സൽകർമ്മ പുസ്തകം, തഹജ്ജുദ് ഓർമ്മപ്പെടുത്തൽ
+• അടുത്ത നമസ്കാരത്തിലേക്കുള്ള കൗണ്ട്ഡൗണും എല്ലാ സമയങ്ങളുമുള്ള വിജറ്റും
+</ml-IN>
+<mn-MN>
+• Мөргөлийн мэдэгдэл, азаны дуу илүү найдвартай боллоо
+• Азаны дөрвөн шинэ дуу
+• Шинэ: мөргөлийн хуанли, огноо хөрвүүлэгч, мэндчилгээний карт, сайн үйлийн дэвтэр, тахажжуд сануулга
+• Дараагийн мөргөл хүртэлх тоолуур ба бүх цагийг харуулах виджет
+</mn-MN>
+<mr-IN>
+• नमाज सूचना आणि अजान आवाज आता अधिक विश्वासार्ह
+• अजानचे चार नवे आवाज
+• नवीन: नमाज कॅलेंडर, तारीख रूपांतरक, शुभेच्छा कार्ड, सत्कर्म नोंदवही, तहज्जुद स्मरणपत्र
+• पुढील नमाजचे काउंटडाउन आणि सर्व वेळांचे विजेट
+</mr-IN>
+<ms>
+• Pemberitahuan solat dan bunyi azan lebih boleh dipercayai
+• Empat bunyi azan baharu
+• Baharu: kalendar solat, penukar tarikh, kad ucapan, buku amal baik, peringatan tahajud
+• Kira detik ke solat seterusnya dan widget semua waktu solat
+</ms>
+<ms-MY>
+• Pemberitahuan solat dan bunyi azan lebih boleh dipercayai
+• Empat bunyi azan baharu
+• Baharu: kalendar solat, penukar tarikh, kad ucapan, buku amal baik, peringatan tahajud
+• Kira detik ke solat seterusnya dan widget semua waktu solat
+</ms-MY>
+<my-MM>
+• နမာဇ် အသိပေးချက်နှင့် အဇာန်အသံ ပိုမိုစိတ်ချရလာသည်
+• အဇာန်အသံသစ် လေးမျိုး
+• အသစ်- နမာဇ်ပြက္ခဒိန်၊ ရက်စွဲပြောင်းကိရိယာ၊ ဆုတောင်းကတ်များ၊ ကောင်းမှုမှတ်တမ်း၊ တဟဂျုဒ် သတိပေးချက်
+• နောက်နမာဇ်အထိ နောက်ပြန်ရေတွက်ခြင်းနှင့် အချိန်အားလုံးပါ ဝစ်ဂျက်
+</my-MM>
+<ne-NP>
+• नमाज सूचना र अजानको आवाज अझ भरपर्दो
+• अजानका चार नयाँ आवाज
+• नयाँ: नमाज पात्रो, मिति रूपान्तरण, शुभकामना कार्ड, असल कर्मको पुस्तिका, तहज्जुद स्मरण
+• अर्को नमाजसम्मको काउन्टडाउन र सबै समय भएको विजेट
+</ne-NP>
+<nl-NL>
+• Betrouwbaardere gebedsmeldingen en adhan-geluid
+• Vier nieuwe adhan-geluiden
+• Nieuw: gebedskalender, datumomzetter, wenskaarten, boek met goede daden, tahajjud-herinnering
+• Aftellen tot het volgende gebed en een widget met alle gebedstijden
+</nl-NL>
+<no-NO>
+• Mer pålitelige bønnevarsler og adhan-lyd
+• Fire nye adhan-lyder
+• Nytt: bønnekalender, datokonverterer, hilsningskort, bok over gode gjerninger, tahajjud-påminnelse
+• Nedtelling til neste bønn og widget med alle bønnetider
+</no-NO>
+<pa>
+• ਨਮਾਜ਼ ਸੂਚਨਾਵਾਂ ਅਤੇ ਅਜ਼ਾਨ ਦੀ ਆਵਾਜ਼ ਹੋਰ ਭਰੋਸੇਯੋਗ
+• ਅਜ਼ਾਨ ਦੀਆਂ ਚਾਰ ਨਵੀਆਂ ਆਵਾਜ਼ਾਂ
+• ਨਵਾਂ: ਨਮਾਜ਼ ਕੈਲੰਡਰ, ਤਾਰੀਖ ਬਦਲਣ ਵਾਲਾ, ਵਧਾਈ ਕਾਰਡ, ਨੇਕ ਕੰਮਾਂ ਦੀ ਡਾਇਰੀ, ਤਹੱਜੁਦ ਰੀਮਾਈਂਡਰ
+• ਅਗਲੀ ਨਮਾਜ਼ ਤੱਕ ਕਾਊਂਟਡਾਊਨ ਅਤੇ ਸਾਰੇ ਸਮਿਆਂ ਵਾਲਾ ਵਿਜੇਟ
+</pa>
+<pl-PL>
+• Bardziej niezawodne powiadomienia o modlitwie i dźwięk adhanu
+• Cztery nowe dźwięki adhanu
+• Nowości: kalendarz modlitw, przelicznik dat, kartki z życzeniami, księga dobrych uczynków, przypomnienie tahadżudu
+• Odliczanie do następnej modlitwy i widżet ze wszystkimi porami
+</pl-PL>
+<pt-BR>
+• Notificações de oração e som do adhan mais confiáveis
+• Quatro novos sons de adhan
+• Novidades: calendário de orações, conversor de datas, cartões de felicitação, livro de boas ações, lembrete de tahajjud
+• Contagem regressiva para a próxima oração e widget com todos os horários
+</pt-BR>
+<pt-PT>
+• Notificações de oração e som do adhan mais fiáveis
+• Quatro novos sons de adhan
+• Novidades: calendário de orações, conversor de datas, postais de felicitações, livro de boas ações, lembrete de tahajjud
+• Contagem decrescente para a próxima oração e widget com todos os horários
+</pt-PT>
+<rm>
+• Avisaziuns d'uraziun e tun da l'adhan pli fidaivels
+• Quatter tuns d'adhan novs
+• Nov: chalender d'uraziun, convertider da datas, cartas da gratulaziun, cudesch da bunas ovras, regurdientscha da tahajjud
+• Quintar enavos fin a la proxima uraziun e widget cun tut ils temps
+</rm>
+<ro>
+• Notificări de rugăciune și sunet adhan mai fiabile
+• Patru sunete adhan noi
+• Nou: calendar de rugăciune, convertor de date, felicitări, cartea faptelor bune, memento tahajjud
+• Numărătoare inversă până la următoarea rugăciune și widget cu toate orele
+</ro>
+<ru-RU>
+• Более надёжные уведомления о намазе и звук азана
+• Четыре новых звука азана
+• Новое: календарь намазов, конвертер дат, поздравительные открытки, книга добрых дел, напоминание о тахаджуде
+• Отсчёт до следующего намаза и виджет со всеми временами намаза
+</ru-RU>
+<si-LK>
+• වඩාත් විශ්වාසදායක සලාතය දැනුම්දීම් සහ අදාන් හඬ
+• නව අදාන් හඬවල් හතරක්
+• අලුත්: සලාත් දින දර්ශනය, දින පරිවර්තකය, සුබපැතුම් කාඩ්, යහ ක්‍රියා පොත, තහජ්ජුද් මතක් කිරීම
+• ඊළඟ සලාතයට ගණන් කිරීම සහ සියලු වේලාවන් සහිත විජට්
+</si-LK>
+<sk>
+• Spoľahlivejšie upozornenia na modlitbu a zvuk adhanu
+• Štyri nové zvuky adhanu
+• Novinky: modlitebný kalendár, prevodník dátumov, blahoželania, kniha dobrých skutkov, pripomienka tahadždžudu
+• Odpočet do ďalšej modlitby a widget so všetkými časmi
+</sk>
+<sl>
+• Zanesljivejša obvestila o molitvi in zvok adhana
+• Štirje novi zvoki adhana
+• Novo: molitveni koledar, pretvornik datumov, voščilnice, knjiga dobrih del, opomnik za tahadžud
+• Odštevanje do naslednje molitve in gradnik z vsemi časi
+</sl>
+<sq>
+• Njoftime namazi dhe zë ezani më të besueshëm
+• Katër zëra të rinj ezani
+• E re: kalendari i namazit, konvertuesi i datës, kartolina urimi, libri i veprave të mira, kujtesa për tehexhud
+• Numërim mbrapsht deri te namazi tjetër dhe widget me të gjitha kohët
+</sq>
+<sr>
+• Поузданија обавештења о намазу и звук езана
+• Четири нова звука езана
+• Ново: календар намаза, претварач датума, честитке, књига добрих дела, подсетник за тахаџуд
+• Одбројавање до следећег намаза и виџет са свим временима
+</sr>
+<sv-SE>
+• Pålitligare bönenotiser och adhan-ljud
+• Fyra nya adhan-ljud
+• Nytt: bönekalender, datumomvandlare, gratulationskort, bok för goda gärningar, tahajjud-påminnelse
+• Nedräkning till nästa bön och widget med alla bönetider
+</sv-SE>
+<sw>
+• Arifa za swala na sauti ya adhana za kuaminika zaidi
+• Sauti nne mpya za adhana
+• Mpya: kalenda ya swala, kigeuzi cha tarehe, kadi za salamu, daftari la mema, kikumbusho cha tahajudi
+• Hesabu ya muda hadi swala ijayo na wijeti ya nyakati zote
+</sw>
+<ta-IN>
+• தொழுகை அறிவிப்புகளும் பாங்கு ஒலியும் மேலும் நம்பகமானவை
+• நான்கு புதிய பாங்கு ஒலிகள்
+• புதியவை: தொழுகை நாட்காட்டி, தேதி மாற்றி, வாழ்த்து அட்டைகள், நற்செயல் பதிவேடு, தஹஜ்ஜுத் நினைவூட்டல்
+• அடுத்த தொழுகைக்கான கவுண்ட்டவுன், அனைத்து நேரங்களுக்கான விட்ஜெட்
+</ta-IN>
+<te-IN>
+• మరింత విశ్వసనీయమైన నమాజ్ నోటిఫికేషన్లు, అజాన్ ధ్వని
+• నాలుగు కొత్త అజాన్ ధ్వనులు
+• కొత్తవి: నమాజ్ క్యాలెండర్, తేదీ మార్పిడి, శుభాకాంక్ష కార్డులు, సత్కార్యాల పుస్తకం, తహజ్జుద్ రిమైండర్
+• తదుపరి నమాజ్ కౌంట్‌డౌన్, అన్ని సమయాలతో విడ్జెట్
+</te-IN>
+<th>
+• การแจ้งเตือนละหมาดและเสียงอะซานเชื่อถือได้มากขึ้น
+• เสียงอะซานใหม่สี่แบบ
+• ใหม่: ปฏิทินละหมาด ตัวแปลงวันที่ การ์ดอวยพร สมุดความดี การเตือนตะฮัจญุด
+• นับถอยหลังสู่ละหมาดถัดไป และวิดเจ็ตแสดงเวลาละหมาดทั้งหมด
+</th>
+<tr-TR>
+• Namaz bildirimleri ve ezan sesi daha güvenilir
+• Dört yeni ezan sesi
+• Yeni: namaz takvimi, tarih dönüştürücü, tebrik kartları, iyilik defteri, teheccüd hatırlatması
+• Sonraki vakte geri sayım bildirimi ve tüm vakitleri gösteren widget
+</tr-TR>
+<uk>
+• Надійніші сповіщення про намаз і звук азану
+• Чотири нові звуки азану
+• Нове: календар намазів, конвертер дат, вітальні листівки, книга добрих справ, нагадування про тахаджуд
+• Відлік до наступного намазу та віджет з усіма часами
+</uk>
+<ur>
+• نماز کی اطلاعات اور اذان کی آواز اب زیادہ قابلِ اعتماد
+• اذان کی چار نئی آوازیں
+• نیا: نماز کیلنڈر، تاریخ کنورٹر، مبارکباد کارڈ، نیکیوں کی ڈائری، تہجد یاد دہانی
+• اگلی نماز کا کاؤنٹ ڈاؤن اور تمام اوقات والا ویجیٹ
+</ur>
+<vi>
+• Thông báo cầu nguyện và âm thanh adhan ổn định hơn
+• Bốn âm thanh adhan mới
+• Mới: lịch cầu nguyện, đổi ngày, thiệp chúc mừng, sổ việc thiện, nhắc tahajjud
+• Đếm ngược đến giờ cầu nguyện tiếp theo và tiện ích hiển thị mọi giờ
+</vi>
+<zh-CN>
+• 礼拜通知和宣礼声更可靠
+• 新增四种宣礼声
+• 新功能：礼拜日历、日期转换、祝福卡片、善行记录、夜间拜提醒
+• 下一次礼拜倒计时及显示全部时间的小组件
+</zh-CN>
+<zh-HK>
+• 禮拜通知和宣禮聲更可靠
+• 新增四種宣禮聲
+• 新功能：禮拜日曆、日期轉換、祝福卡片、善行記錄、夜間拜提醒
+• 下一次禮拜倒數及顯示全部時間的小工具
+</zh-HK>
+<zh-TW>
+• 禮拜通知和宣禮聲更可靠
+• 新增四種宣禮聲
+• 新功能：禮拜日曆、日期轉換、祝福卡片、善行記錄、夜間拜提醒
+• 下一次禮拜倒數及顯示全部時間的小工具
+</zh-TW>
+<zu>
+• Izaziso zomthandazo nomsindo we-adhan kuthembeke kakhudlwana
+• Imisindo emine emisha ye-adhan
+• Okusha: ikhalenda lomthandazo, isiguquli sosuku, amakhadi okubingelela, incwadi yezenzo ezinhle, isikhumbuzi se-tahajjud
+• Ukubala okuya emthandazweni olandelayo newijethi enazo zonke izikhathi
+</zu>

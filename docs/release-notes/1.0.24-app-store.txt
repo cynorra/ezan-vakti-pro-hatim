@@ -1,0 +1,233 @@
+=== en-US ===
+• More reliable prayer notifications and adhan sound
+• Four new adhan sounds
+• New: prayer calendar, date converter, greeting cards, good deeds book, tahajjud reminder
+• Improved translations, including surah and juz names
+• Better display of Arabic and other joined scripts
+• Ad banner no longer covers content
+• Bug fixes
+
+=== tr ===
+• Namaz bildirimleri ve ezan sesi daha güvenilir
+• Dört yeni ezan sesi
+• Yeni: namaz takvimi, tarih dönüştürücü, tebrik kartları, iyilik defteri, teheccüd hatırlatması
+• Sure ve cüz adları dahil çeviriler iyileştirildi
+• Arapça ve diğer bitişik yazılar daha düzgün görünüyor
+• Reklam alanı artık içeriğin üstünü kapatmıyor
+• Hata düzeltmeleri
+
+=== ar-SA ===
+• إشعارات الصلاة وصوت الأذان أكثر موثوقية
+• أربعة أصوات أذان جديدة
+• جديد: تقويم الصلاة، محوّل التاريخ، بطاقات التهنئة، دفتر الأعمال الصالحة، تذكير التهجد
+• ترجمات محسّنة، تشمل أسماء السور والأجزاء
+• عرض أفضل للخط العربي والخطوط المتصلة
+• لم يعد شريط الإعلانات يغطي المحتوى
+• إصلاح أخطاء
+
+=== bn-BD ===
+• আরও নির্ভরযোগ্য নামাজের নোটিফিকেশন ও আজানের ধ্বনি
+• চারটি নতুন আজানের ধ্বনি
+• নতুন: নামাজের ক্যালেন্ডার, তারিখ রূপান্তরকারী, শুভেচ্ছা কার্ড, নেক আমলের খাতা, তাহাজ্জুদ রিমাইন্ডার
+• সূরা ও পারার নামসহ উন্নত অনুবাদ
+• আরবি ও অন্যান্য যুক্ত লিপি আরও ভালোভাবে দেখায়
+• বিজ্ঞাপন ব্যানার আর কনটেন্ট ঢেকে রাখে না
+• ত্রুটি সংশোধন
+
+=== de-DE ===
+• Zuverlässigere Gebetsbenachrichtigungen und Adhan-Ton
+• Vier neue Adhan-Töne
+• Neu: Gebetskalender, Datumsumrechner, Grußkarten, Buch der guten Taten, Tahajjud-Erinnerung
+• Bessere Übersetzungen, auch für Suren- und Juz-Namen
+• Bessere Darstellung von Arabisch und anderen verbundenen Schriften
+• Werbebanner verdeckt keine Inhalte mehr
+• Fehlerbehebungen
+
+=== el ===
+• Πιο αξιόπιστες ειδοποιήσεις προσευχής και ήχος αντάν
+• Τέσσερις νέοι ήχοι αντάν
+• Νέα: ημερολόγιο προσευχής, μετατροπέας ημερομηνιών, ευχετήριες κάρτες, βιβλίο καλών πράξεων, υπενθύμιση ταχατζούντ
+• Βελτιωμένες μεταφράσεις, και στα ονόματα σουρών και τζουζ
+• Καλύτερη εμφάνιση αραβικών και άλλων ενωμένων γραφών
+• Το διαφημιστικό πλαίσιο δεν καλύπτει πλέον το περιεχόμενο
+• Διορθώσεις σφαλμάτων
+
+=== es-ES ===
+• Notificaciones de oración y sonido del adhan más fiables
+• Cuatro nuevos sonidos de adhan
+• Novedades: calendario de oración, conversor de fechas, tarjetas de felicitación, libro de buenas obras, recordatorio de tahajjud
+• Traducciones mejoradas, incluidos los nombres de suras y yuz
+• Mejor visualización del árabe y otras escrituras enlazadas
+• El banner publicitario ya no tapa el contenido
+• Corrección de errores
+
+=== es-MX ===
+• Notificaciones de oración y sonido del adhan más fiables
+• Cuatro nuevos sonidos de adhan
+• Novedades: calendario de oración, conversor de fechas, tarjetas de felicitación, libro de buenas obras, recordatorio de tahajjud
+• Mejores traducciones, incluidos los nombres de suras y yuz
+• Mejor visualización del árabe y otras escrituras enlazadas
+• El banner publicitario ya no tapa el contenido
+• Corrección de errores
+
+=== fr-FR ===
+• Notifications de prière et son de l'adhan plus fiables
+• Quatre nouveaux sons d'adhan
+• Nouveau : calendrier des prières, convertisseur de dates, cartes de vœux, carnet des bonnes actions, rappel tahajjud
+• Traductions améliorées, dont les noms des sourates et des juz
+• Meilleur affichage de l'arabe et des autres écritures liées
+• La bannière publicitaire ne masque plus le contenu
+• Corrections de bugs
+
+=== hi ===
+• नमाज़ की सूचनाएँ और अज़ान की आवाज़ अब अधिक भरोसेमंद
+• अज़ान की चार नई आवाज़ें
+• नया: नमाज़ कैलेंडर, तारीख परिवर्तक, बधाई कार्ड, नेक कामों की डायरी, तहज्जुद रिमाइंडर
+• सूरह और पारा के नामों सहित बेहतर अनुवाद
+• अरबी और अन्य जुड़ी लिपियों का बेहतर प्रदर्शन
+• विज्ञापन बैनर अब सामग्री को नहीं ढकता
+• बग सुधार
+
+=== hu ===
+• Megbízhatóbb imaértesítések és adhán hang
+• Négy új adhán hang
+• Újdonság: imanaptár, dátumátváltó, üdvözlőlapok, jótettek könyve, tahadzsud emlékeztető
+• Jobb fordítások, a szúrák és dzsuzok neveinél is
+• Az arab és más folyóírások jobb megjelenítése
+• A hirdetési sáv már nem takarja el a tartalmat
+• Hibajavítások
+
+=== id ===
+• Notifikasi salat dan suara azan lebih andal
+• Empat suara azan baru
+• Baru: kalender salat, konverter tanggal, kartu ucapan, buku amal baik, pengingat tahajud
+• Terjemahan lebih baik, termasuk nama surah dan juz
+• Tampilan huruf Arab dan aksara bersambung lebih baik
+• Banner iklan tidak lagi menutupi konten
+• Perbaikan bug
+
+=== it ===
+• Notifiche di preghiera e suono dell'adhan più affidabili
+• Quattro nuovi suoni di adhan
+• Novità: calendario delle preghiere, convertitore di date, biglietti di auguri, libro delle buone azioni, promemoria tahajjud
+• Traduzioni migliorate, compresi i nomi di sure e juz
+• Migliore resa dell'arabo e delle altre scritture legate
+• Il banner pubblicitario non copre più i contenuti
+• Correzione di bug
+
+=== ja ===
+• 礼拝の通知とアザーン音声の動作を改善
+• アザーン音声を4種類追加
+• 新機能：礼拝カレンダー、日付変換、グリーティングカード、善行ノート、タハッジュドのリマインダー
+• スーラ名・ジュズ名を含む翻訳を改善
+• アラビア文字などの連結文字の表示を改善
+• 広告バナーがコンテンツに重ならないよう修正
+• 不具合の修正
+
+=== ko ===
+• 기도 알림과 아잔 소리의 안정성 향상
+• 새 아잔 소리 4종
+• 새 기능: 기도 달력, 날짜 변환, 축하 카드, 선행 기록장, 타하주드 알림
+• 수라·주즈 이름을 포함한 번역 개선
+• 아랍어 등 이어 쓰는 문자의 표시 개선
+• 광고 배너가 콘텐츠를 가리지 않도록 수정
+• 버그 수정
+
+=== ms ===
+• Pemberitahuan solat dan bunyi azan lebih boleh dipercayai
+• Empat bunyi azan baharu
+• Baharu: kalendar solat, penukar tarikh, kad ucapan, buku amal baik, peringatan tahajud
+• Terjemahan lebih baik, termasuk nama surah dan juzuk
+• Paparan tulisan Arab dan tulisan bersambung lebih baik
+• Sepanduk iklan tidak lagi menutup kandungan
+• Pembetulan pepijat
+
+=== nl-NL ===
+• Betrouwbaardere gebedsmeldingen en adhan-geluid
+• Vier nieuwe adhan-geluiden
+• Nieuw: gebedskalender, datumomzetter, wenskaarten, boek met goede daden, tahajjud-herinnering
+• Betere vertalingen, ook van soera- en juz-namen
+• Betere weergave van Arabisch en andere verbonden schriften
+• Advertentiebanner bedekt geen inhoud meer
+• Bugfixes
+
+=== pl ===
+• Bardziej niezawodne powiadomienia o modlitwie i dźwięk adhanu
+• Cztery nowe dźwięki adhanu
+• Nowości: kalendarz modlitw, przelicznik dat, kartki z życzeniami, księga dobrych uczynków, przypomnienie tahadżudu
+• Lepsze tłumaczenia, w tym nazwy sur i dżuzów
+• Lepsze wyświetlanie pisma arabskiego i innych pism łączonych
+• Baner reklamowy nie zasłania już treści
+• Poprawki błędów
+
+=== pt-BR ===
+• Notificações de oração e som do adhan mais confiáveis
+• Quatro novos sons de adhan
+• Novidades: calendário de orações, conversor de datas, cartões de felicitação, livro de boas ações, lembrete de tahajjud
+• Traduções melhores, incluindo nomes das suratas e juz
+• Melhor exibição do árabe e de outras escritas ligadas
+• O banner de anúncio não cobre mais o conteúdo
+• Correções de erros
+
+=== pt-PT ===
+• Notificações de oração e som do adhan mais fiáveis
+• Quatro novos sons de adhan
+• Novidades: calendário de orações, conversor de datas, postais de felicitações, livro de boas ações, lembrete de tahajjud
+• Traduções melhoradas, incluindo os nomes das suras e juz
+• Melhor apresentação do árabe e de outras escritas ligadas
+• O banner publicitário já não tapa o conteúdo
+• Correções de erros
+
+=== ro ===
+• Notificări de rugăciune și sunet adhan mai fiabile
+• Patru sunete adhan noi
+• Nou: calendar de rugăciune, convertor de date, felicitări, cartea faptelor bune, memento tahajjud
+• Traduceri îmbunătățite, inclusiv numele surelor și juz-urilor
+• Afișare mai bună a scrierii arabe și a altor scrieri legate
+• Bannerul publicitar nu mai acoperă conținutul
+• Remedieri de erori
+
+=== ru ===
+• Более надёжные уведомления о намазе и звук азана
+• Четыре новых звука азана
+• Новое: календарь намазов, конвертер дат, поздравительные открытки, книга добрых дел, напоминание о тахаджуде
+• Улучшенные переводы, включая названия сур и джузов
+• Арабское и другое слитное письмо отображается лучше
+• Рекламный баннер больше не перекрывает содержимое
+• Исправления ошибок
+
+=== sv ===
+• Pålitligare bönenotiser och adhan-ljud
+• Fyra nya adhan-ljud
+• Nytt: bönekalender, datumomvandlare, gratulationskort, bok för goda gärningar, tahajjud-påminnelse
+• Bättre översättningar, även av sura- och juz-namn
+• Bättre visning av arabiska och andra sammanhängande skrifter
+• Annonsbannern täcker inte längre innehållet
+• Buggfixar
+
+=== uk ===
+• Надійніші сповіщення про намаз і звук азану
+• Чотири нові звуки азану
+• Нове: календар намазів, конвертер дат, вітальні листівки, книга добрих справ, нагадування про тахаджуд
+• Покращені переклади, зокрема назви сур і джузів
+• Краще відображення арабського та іншого злитого письма
+• Рекламний банер більше не закриває вміст
+• Виправлення помилок
+
+=== ur-PK ===
+• نماز کی اطلاعات اور اذان کی آواز اب زیادہ قابلِ اعتماد
+• اذان کی چار نئی آوازیں
+• نیا: نماز کیلنڈر، تاریخ کنورٹر، مبارکباد کارڈ، نیکیوں کی ڈائری، تہجد یاد دہانی
+• سورتوں اور پاروں کے ناموں سمیت بہتر تراجم
+• عربی اور دیگر جڑے ہوئے رسم الخط بہتر دکھائی دیتے ہیں
+• اشتہاری بینر اب مواد کو نہیں ڈھانپتا
+• خرابیوں کی اصلاح
+
+=== zh-Hans ===
+• 礼拜通知和宣礼声更可靠
+• 新增四种宣礼声
+• 新功能：礼拜日历、日期转换、祝福卡片、善行记录、夜间拜提醒
+• 改进翻译，包括章节和卷的名称
+• 优化阿拉伯文等连写文字的显示
+• 广告横幅不再遮挡内容
+• 修复问题

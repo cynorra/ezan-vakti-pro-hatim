@@ -1,0 +1,155 @@
+=== en-US ===
+• Improved translations, including surah and juz names
+• Better display of Arabic and other joined scripts
+• Ad banner no longer covers content
+• Bug fixes
+
+=== tr ===
+• Sure ve cüz adları dahil çeviriler iyileştirildi
+• Arapça ve diğer bitişik yazılar daha düzgün görünüyor
+• Reklam alanı artık içeriğin üstünü kapatmıyor
+• Hata düzeltmeleri
+
+=== ar-SA ===
+• ترجمات محسّنة، تشمل أسماء السور والأجزاء
+• عرض أفضل للخط العربي والخطوط المتصلة
+• لم يعد شريط الإعلانات يغطي المحتوى
+• إصلاح أخطاء
+
+=== bn-BD ===
+• সূরা ও পারার নামসহ উন্নত অনুবাদ
+• আরবি ও অন্যান্য যুক্ত লিপি আরও ভালোভাবে দেখায়
+• বিজ্ঞাপন ব্যানার আর কনটেন্ট ঢেকে রাখে না
+• ত্রুটি সংশোধন
+
+=== de-DE ===
+• Bessere Übersetzungen, auch für Suren- und Juz-Namen
+• Bessere Darstellung von Arabisch und anderen verbundenen Schriften
+• Werbebanner verdeckt keine Inhalte mehr
+• Fehlerbehebungen
+
+=== el ===
+• Βελτιωμένες μεταφράσεις, και στα ονόματα σουρών και τζουζ
+• Καλύτερη εμφάνιση αραβικών και άλλων ενωμένων γραφών
+• Το διαφημιστικό πλαίσιο δεν καλύπτει πλέον το περιεχόμενο
+• Διορθώσεις σφαλμάτων
+
+=== es-ES ===
+• Traducciones mejoradas, incluidos los nombres de suras y yuz
+• Mejor visualización del árabe y otras escrituras enlazadas
+• El banner publicitario ya no tapa el contenido
+• Corrección de errores
+
+=== es-MX ===
+• Mejores traducciones, incluidos los nombres de suras y yuz
+• Mejor visualización del árabe y otras escrituras enlazadas
+• El banner publicitario ya no tapa el contenido
+• Corrección de errores
+
+=== fr-FR ===
+• Traductions améliorées, dont les noms des sourates et des juz
+• Meilleur affichage de l'arabe et des autres écritures liées
+• La bannière publicitaire ne masque plus le contenu
+• Corrections de bugs
+
+=== hi ===
+• सूरह और पारा के नामों सहित बेहतर अनुवाद
+• अरबी और अन्य जुड़ी लिपियों का बेहतर प्रदर्शन
+• विज्ञापन बैनर अब सामग्री को नहीं ढकता
+• बग सुधार
+
+=== hu ===
+• Jobb fordítások, a szúrák és dzsuzok neveinél is
+• Az arab és más folyóírások jobb megjelenítése
+• A hirdetési sáv már nem takarja el a tartalmat
+• Hibajavítások
+
+=== id ===
+• Terjemahan lebih baik, termasuk nama surah dan juz
+• Tampilan huruf Arab dan aksara bersambung lebih baik
+• Banner iklan tidak lagi menutupi konten
+• Perbaikan bug
+
+=== it ===
+• Traduzioni migliorate, compresi i nomi di sure e juz
+• Migliore resa dell'arabo e delle altre scritture legate
+• Il banner pubblicitario non copre più i contenuti
+• Correzione di bug
+
+=== ja ===
+• スーラ名・ジュズ名を含む翻訳を改善
+• アラビア文字などの連結文字の表示を改善
+• 広告バナーがコンテンツに重ならないよう修正
+• 不具合の修正
+
+=== ko ===
+• 수라·주즈 이름을 포함한 번역 개선
+• 아랍어 등 이어 쓰는 문자의 표시 개선
+• 광고 배너가 콘텐츠를 가리지 않도록 수정
+• 버그 수정
+
+=== ms ===
+• Terjemahan lebih baik, termasuk nama surah dan juzuk
+• Paparan tulisan Arab dan tulisan bersambung lebih baik
+• Sepanduk iklan tidak lagi menutup kandungan
+• Pembetulan pepijat
+
+=== nl-NL ===
+• Betere vertalingen, ook van soera- en juz-namen
+• Betere weergave van Arabisch en andere verbonden schriften
+• Advertentiebanner bedekt geen inhoud meer
+• Bugfixes
+
+=== pl ===
+• Lepsze tłumaczenia, w tym nazwy sur i dżuzów
+• Lepsze wyświetlanie pisma arabskiego i innych pism łączonych
+• Baner reklamowy nie zasłania już treści
+• Poprawki błędów
+
+=== pt-BR ===
+• Traduções melhores, incluindo nomes das suratas e juz
+• Melhor exibição do árabe e de outras escritas ligadas
+• O banner de anúncio não cobre mais o conteúdo
+• Correções de erros
+
+=== pt-PT ===
+• Traduções melhoradas, incluindo os nomes das suras e juz
+• Melhor apresentação do árabe e de outras escritas ligadas
+• O banner publicitário já não tapa o conteúdo
+• Correções de erros
+
+=== ro ===
+• Traduceri îmbunătățite, inclusiv numele surelor și juz-urilor
+• Afișare mai bună a scrierii arabe și a altor scrieri legate
+• Bannerul publicitar nu mai acoperă conținutul
+• Remedieri de erori
+
+=== ru ===
+• Улучшенные переводы, включая названия сур и джузов
+• Арабское и другое слитное письмо отображается лучше
+• Рекламный баннер больше не перекрывает содержимое
+• Исправления ошибок
+
+=== sv ===
+• Bättre översättningar, även av sura- och juz-namn
+• Bättre visning av arabiska och andra sammanhängande skrifter
+• Annonsbannern täcker inte längre innehållet
+• Buggfixar
+
+=== uk ===
+• Покращені переклади, зокрема назви сур і джузів
+• Краще відображення арабського та іншого злитого письма
+• Рекламний банер більше не закриває вміст
+• Виправлення помилок
+
+=== ur-PK ===
+• سورتوں اور پاروں کے ناموں سمیت بہتر تراجم
+• عربی اور دیگر جڑے ہوئے رسم الخط بہتر دکھائی دیتے ہیں
+• اشتہاری بینر اب مواد کو نہیں ڈھانپتا
+• خرابیوں کی اصلاح
+
+=== zh-Hans ===
+• 改进翻译，包括章节和卷的名称
+• 优化阿拉伯文等连写文字的显示
+• 广告横幅不再遮挡内容
+• 修复问题

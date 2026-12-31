@@ -1,0 +1,609 @@
+<en-US>
+• Shared Khatm: content filter, report and block participants, sharing rules
+• Improved translations, including surah and juz names
+• Better display of Arabic and other joined scripts
+• Ad banner no longer covers content
+• Bug fixes
+</en-US>
+<af>
+• Gedeelde Khatm: inhoudfilter, rapporteer en blokkeer deelnemers, deelreëls
+• Beter vertalings, insluitend soera- en juz-name
+• Beter vertoning van Arabiese en ander verbinde skrifte
+• Advertensiebalk bedek nie meer inhoud nie
+• Foutregstellings
+</af>
+<am>
+• የጋራ ኸትም፦ የይዘት ማጣሪያ፣ ተሳታፊዎችን ሪፖርት ማድረግና ማገድ፣ የማጋራት ደንቦች
+• የሱራ እና የጁዝ ስሞችን ጨምሮ የተሻሻሉ ትርጉሞች
+• የዓረብኛና ሌሎች ተያያዥ ፊደላት የተሻለ አሳይ
+• የማስታወቂያ ሰንደቅ ከእንግዲህ ይዘቱን አይሸፍንም
+• የስህተት ማስተካከያዎች
+</am>
+<ar>
+• الختمة المشتركة: مرشّح للمحتوى، والإبلاغ عن المشاركين وحظرهم، وقواعد للمشاركة
+• ترجمات محسّنة، تشمل أسماء السور والأجزاء
+• عرض أفضل للخط العربي والخطوط المتصلة
+• لم يعد شريط الإعلانات يغطي المحتوى
+• إصلاح أخطاء
+</ar>
+<az-AZ>
+• Ortaq Xətm: məzmun filtri, iştirakçılardan şikayət və bloklama, paylaşım qaydaları
+• Surə və cüz adları daxil olmaqla təkmilləşdirilmiş tərcümələr
+• Ərəb və digər birləşik yazıların daha yaxşı görünüşü
+• Reklam zolağı artıq məzmunu örtmür
+• Xətaların düzəlişi
+</az-AZ>
+<be>
+• Сумесны хатм: фільтр змесціва, скаргі і блакіроўка ўдзельнікаў, правілы абагульвання
+• Палепшаныя пераклады, у тым ліку назвы сур і джузаў
+• Лепшае адлюстраванне арабскага і іншага злітнага пісьма
+• Рэкламны банер больш не закрывае змесціва
+• Выпраўленне памылак
+</be>
+<bg>
+• Споделен хатм: филтър на съдържание, докладване и блокиране на участници, правила за споделяне
+• Подобрени преводи, включително имената на сурите и джузовете
+• По-добро показване на арабско и друго свързано писмо
+• Рекламният банер вече не закрива съдържанието
+• Поправки на грешки
+</bg>
+<bn-BD>
+• শেয়ার্ড খতম: কনটেন্ট ফিল্টার, অংশগ্রহণকারীকে রিপোর্ট ও ব্লক, শেয়ারের নিয়ম
+• সূরা ও পারার নামসহ উন্নত অনুবাদ
+• আরবি ও অন্যান্য যুক্ত লিপি আরও ভালোভাবে দেখায়
+• বিজ্ঞাপন ব্যানার আর কনটেন্ট ঢেকে রাখে না
+• ত্রুটি সংশোধন
+</bn-BD>
+<ca>
+• Khatm compartit: filtre de contingut, denúncia i bloqueig de participants, normes per compartir
+• Traduccions millorades, inclosos els noms de sures i juz
+• Millor visualització de l'àrab i altres escriptures lligades
+• El bàner publicitari ja no tapa el contingut
+• Correccions d'errors
+</ca>
+<cs-CZ>
+• Společný chatm: filtr obsahu, nahlášení a blokování účastníků, pravidla sdílení
+• Lepší překlady včetně názvů súr a džuzů
+• Lepší zobrazení arabského a dalšího spojitého písma
+• Reklamní banner už nezakrývá obsah
+• Opravy chyb
+</cs-CZ>
+<da-DK>
+• Fælles Khatm: indholdsfilter, anmeld og bloker deltagere, regler for deling
+• Bedre oversættelser, også af sura- og juz-navne
+• Bedre visning af arabisk og anden sammenhængende skrift
+• Annoncebanneret dækker ikke længere indholdet
+• Fejlrettelser
+</da-DK>
+<de-DE>
+• Gemeinsame Khatm: Inhaltsfilter, Teilnehmer melden und blockieren, Regeln zum Teilen
+• Bessere Übersetzungen, auch für Suren- und Juz-Namen
+• Bessere Darstellung von Arabisch und anderen verbundenen Schriften
+• Werbebanner verdeckt keine Inhalte mehr
+• Fehlerbehebungen
+</de-DE>
+<el-GR>
+• Κοινό Χατμ: φίλτρο περιεχομένου, αναφορά και αποκλεισμός συμμετεχόντων, κανόνες κοινοποίησης
+• Βελτιωμένες μεταφράσεις, και στα ονόματα σουρών και τζουζ
+• Καλύτερη εμφάνιση αραβικών και άλλων ενωμένων γραφών
+• Το διαφημιστικό πλαίσιο δεν καλύπτει πλέον το περιεχόμενο
+• Διορθώσεις σφαλμάτων
+</el-GR>
+<en-AU>
+• Shared Khatm: content filter, report and block participants, sharing rules
+• Improved translations, including surah and juz names
+• Better display of Arabic and other joined scripts
+• Ad banner no longer covers content
+• Bug fixes
+</en-AU>
+<en-CA>
+• Shared Khatm: content filter, report and block participants, sharing rules
+• Improved translations, including surah and juz names
+• Better display of Arabic and other joined scripts
+• Ad banner no longer covers content
+• Bug fixes
+</en-CA>
+<en-GB>
+• Shared Khatm: content filter, report and block participants, sharing rules
+• Improved translations, including surah and juz names
+• Better display of Arabic and other joined scripts
+• Ad banner no longer covers content
+• Bug fixes
+</en-GB>
+<en-IN>
+• Shared Khatm: content filter, report and block participants, sharing rules
+• Improved translations, including surah and juz names
+• Better display of Arabic and other joined scripts
+• Ad banner no longer covers content
+• Bug fixes
+</en-IN>
+<en-SG>
+• Shared Khatm: content filter, report and block participants, sharing rules
+• Improved translations, including surah and juz names
+• Better display of Arabic and other joined scripts
+• Ad banner no longer covers content
+• Bug fixes
+</en-SG>
+<en-ZA>
+• Shared Khatm: content filter, report and block participants, sharing rules
+• Improved translations, including surah and juz names
+• Better display of Arabic and other joined scripts
+• Ad banner no longer covers content
+• Bug fixes
+</en-ZA>
+<es-419>
+• Jatm compartido: filtro de contenido, denunciar y bloquear participantes, reglas para compartir
+• Mejores traducciones, incluidos los nombres de suras y yuz
+• Mejor visualización del árabe y otras escrituras enlazadas
+• El banner publicitario ya no tapa el contenido
+• Corrección de errores
+</es-419>
+<es-ES>
+• Jatm compartido: filtro de contenido, denunciar y bloquear participantes, normas para compartir
+• Traducciones mejoradas, incluidos los nombres de suras y yuz
+• Mejor visualización del árabe y otras escrituras enlazadas
+• El banner publicitario ya no tapa el contenido
+• Corrección de errores
+</es-ES>
+<es-US>
+• Jatm compartido: filtro de contenido, denunciar y bloquear participantes, reglas para compartir
+• Mejores traducciones, incluidos los nombres de suras y yuz
+• Mejor visualización del árabe y otras escrituras enlazadas
+• El banner publicitario ya no tapa el contenido
+• Corrección de errores
+</es-US>
+<et>
+• Ühine khatm: sisufilter, osalejatest teatamine ja blokeerimine, jagamisreeglid
+• Paremad tõlked, sh suurade ja džuzide nimed
+• Araabia ja muu seotud kirja parem kuvamine
+• Reklaamriba ei kata enam sisu
+• Veaparandused
+</et>
+<eu-ES>
+• Khatm partekatua: eduki-iragazkia, parte-hartzaileak salatu eta blokeatu, partekatzeko arauak
+• Itzulpen hobeak, sura eta juz izenak barne
+• Arabiera eta beste idazkera lotuak hobeto erakusten dira
+• Iragarki-bannerrak ez du edukia estaltzen
+• Akatsen zuzenketak
+</eu-ES>
+<fa>
+• ختم گروهی: پالایش محتوا، گزارش و مسدودسازی شرکت‌کنندگان، قوانین اشتراک‌گذاری
+• ترجمه‌های بهتر، از جمله نام سوره‌ها و جزءها
+• نمایش بهتر خط عربی و خط‌های پیوسته
+• بنر تبلیغاتی دیگر روی محتوا را نمی‌پوشاند
+• رفع اشکالات
+</fa>
+<fa-AE>
+• ختم گروهی: پالایش محتوا، گزارش و مسدودسازی شرکت‌کنندگان، قوانین اشتراک‌گذاری
+• ترجمه‌های بهتر، از جمله نام سوره‌ها و جزءها
+• نمایش بهتر خط عربی و خط‌های پیوسته
+• بنر تبلیغاتی دیگر روی محتوا را نمی‌پوشاند
+• رفع اشکالات
+</fa-AE>
+<fa-AF>
+• ختم گروهی: فلتر محتوا، گزارش و مسدود کردن اشتراک‌کنندگان، قواعد شریک‌سازی
+• ترجمه‌های بهتر، به شمول نام سوره‌ها و جزءها
+• نمایش بهتر خط عربی و خط‌های پیوسته
+• بنر اعلان دیگر محتوا را نمی‌پوشاند
+• رفع خطاها
+</fa-AF>
+<fa-IR>
+• ختم گروهی: پالایش محتوا، گزارش و مسدودسازی شرکت‌کنندگان، قوانین اشتراک‌گذاری
+• ترجمه‌های بهتر، از جمله نام سوره‌ها و جزءها
+• نمایش بهتر خط عربی و خط‌های پیوسته
+• بنر تبلیغاتی دیگر روی محتوا را نمی‌پوشاند
+• رفع اشکالات
+</fa-IR>
+<fi-FI>
+• Yhteinen khatm: sisältösuodatin, osallistujien ilmianto ja esto, jakamisen säännöt
+• Paremmat käännökset, myös suurien ja juz-osien nimet
+• Arabian ja muun sidotun kirjoituksen parempi näyttö
+• Mainospalkki ei enää peitä sisältöä
+• Virheiden korjauksia
+</fi-FI>
+<fil>
+• Shared Khatm: content filter, pag-report at pag-block ng kalahok, mga patakaran sa pag-share
+• Mas maayos na salin, kasama ang pangalan ng surah at juz
+• Mas malinaw na pagpapakita ng Arabic at iba pang dugtong-dugtong na sulat
+• Hindi na tinatakpan ng ad banner ang content
+• Mga pag-aayos ng bug
+</fil>
+<fr-CA>
+• Khatm partagé : filtre de contenu, signalement et blocage de participants, règles de partage
+• Traductions améliorées, dont les noms des sourates et des juz
+• Meilleur affichage de l'arabe et des autres écritures liées
+• La bannière publicitaire ne masque plus le contenu
+• Corrections de bogues
+</fr-CA>
+<fr-FR>
+• Khatm partagé : filtre de contenu, signalement et blocage de participants, règles de partage
+• Traductions améliorées, dont les noms des sourates et des juz
+• Meilleur affichage de l'arabe et des autres écritures liées
+• La bannière publicitaire ne masque plus le contenu
+• Corrections de bugs
+</fr-FR>
+<gl-ES>
+• Khatm compartido: filtro de contido, denuncia e bloqueo de participantes, normas para compartir
+• Traducións melloradas, incluídos os nomes das suras e os juz
+• Mellor visualización do árabe e doutras escrituras ligadas
+• O báner publicitario xa non tapa o contido
+• Corrección de erros
+</gl-ES>
+<gu>
+• શેર કરેલ ખત્મ: કન્ટેન્ટ ફિલ્ટર, સહભાગીની જાણ કરો અને બ્લૉક કરો, શેરિંગના નિયમો
+• સૂરહ અને જુઝના નામ સહિત બહેતર અનુવાદ
+• અરબી અને અન્ય જોડાયેલી લિપિઓ વધુ સારી રીતે દેખાય છે
+• જાહેરાત બૅનર હવે કન્ટેન્ટને ઢાંકતું નથી
+• ભૂલોનું સમારકામ
+</gu>
+<hi-IN>
+• साझा ख़त्म: सामग्री फ़िल्टर, प्रतिभागियों की रिपोर्ट और ब्लॉक, साझा करने के नियम
+• सूरह और पारा के नामों सहित बेहतर अनुवाद
+• अरबी और अन्य जुड़ी लिपियों का बेहतर प्रदर्शन
+• विज्ञापन बैनर अब सामग्री को नहीं ढकता
+• बग सुधार
+</hi-IN>
+<hr>
+• Zajednička hatma: filtar sadržaja, prijava i blokiranje sudionika, pravila dijeljenja
+• Bolji prijevodi, uključujući nazive sura i džuzova
+• Bolji prikaz arapskog i drugih spojenih pisama
+• Oglasni natpis više ne prekriva sadržaj
+• Ispravci pogrešaka
+</hr>
+<hu-HU>
+• Közös khatm: tartalomszűrő, résztvevők jelentése és letiltása, megosztási szabályok
+• Jobb fordítások, a szúrák és dzsuzok neveinél is
+• Az arab és más folyóírások jobb megjelenítése
+• A hirdetési sáv már nem takarja el a tartalmat
+• Hibajavítások
+</hu-HU>
+<hy-AM>
+• Համատեղ խաթմ․ բովանդակության զտիչ, մասնակիցների բողոքարկում և արգելափակում, կիսվելու կանոններ
+• Բարելավված թարգմանություններ, ներառյալ սուրաների և ջուզերի անունները
+• Արաբերենի և այլ կապակցված գրերի ավելի լավ ցուցադրում
+• Գովազդային վահանակն այլևս չի ծածկում բովանդակությունը
+• Սխալների ուղղումներ
+</hy-AM>
+<id>
+• Khatam Bersama: filter konten, laporkan dan blokir peserta, aturan berbagi
+• Terjemahan lebih baik, termasuk nama surah dan juz
+• Tampilan huruf Arab dan aksara bersambung lebih baik
+• Banner iklan tidak lagi menutupi konten
+• Perbaikan bug
+</id>
+<is-IS>
+• Sameiginlegt khatm: efnissía, tilkynna og loka á þátttakendur, reglur um deilingu
+• Betri þýðingar, þar á meðal nöfn súra og juz
+• Betri birting arabísku og annars samtengds leturs
+• Auglýsingaborðinn hylur ekki lengur efni
+• Villuleiðréttingar
+</is-IS>
+<it-IT>
+• Khatm condiviso: filtro contenuti, segnalazione e blocco dei partecipanti, regole di condivisione
+• Traduzioni migliorate, compresi i nomi di sure e juz
+• Migliore resa dell'arabo e delle altre scritture legate
+• Il banner pubblicitario non copre più i contenuti
+• Correzione di bug
+</it-IT>
+<iw-IL>
+• חתם משותף: סינון תוכן, דיווח וחסימה של משתתפים, כללי שיתוף
+• תרגומים משופרים, כולל שמות הסורות והג'וז
+• תצוגה טובה יותר של ערבית וכתבים מחוברים
+• באנר הפרסומות כבר לא מכסה את התוכן
+• תיקוני באגים
+</iw-IL>
+<ja-JP>
+• 共有ハトム：コンテンツフィルター、参加者の報告とブロック、共有ルールを追加
+• スーラ名・ジュズ名を含む翻訳を改善
+• アラビア文字などの連結文字の表示を改善
+• 広告バナーがコンテンツに重ならないよう修正
+• 不具合の修正
+</ja-JP>
+<ka-GE>
+• საერთო ხათმი: შიგთავსის ფილტრი, მონაწილეების გასაჩივრება და დაბლოკვა, გაზიარების წესები
+• გაუმჯობესებული თარგმანები, მათ შორის სურებისა და ჯუზების სახელები
+• არაბული და სხვა გადაბმული დამწერლობის უკეთესი ჩვენება
+• სარეკლამო ბანერი აღარ ფარავს შიგთავსს
+• ხარვეზების გასწორება
+</ka-GE>
+<kk>
+• Ортақ хатым: мазмұн сүзгісі, қатысушыларға шағымдану және бұғаттау, бөлісу ережелері
+• Сүре мен пара атауларын қоса, жақсартылған аудармалар
+• Араб және басқа жалғасқан жазулар жақсырақ көрсетіледі
+• Жарнама жолағы енді мазмұнды жаппайды
+• Қателер түзетілді
+</kk>
+<km-KH>
+• ខត្ដាំរួម៖ តម្រងមាតិកា រាយការណ៍ និងទប់ស្កាត់អ្នកចូលរួម ច្បាប់ចែករំលែក
+• ការបកប្រែប្រសើរជាងមុន រួមទាំងឈ្មោះស៊ូរ៉ោះ និងជូស
+• បង្ហាញអក្សរអារ៉ាប់ និងអក្សរតភ្ជាប់បានល្អជាងមុន
+• ផ្ទាំងផ្សាយពាណិជ្ជកម្មលែងបាំងមាតិកាទៀតហើយ
+• ការកែកំហុស
+</km-KH>
+<kn-IN>
+• ಹಂಚಿಕೆಯ ಖತ್ಮ್: ವಿಷಯ ಫಿಲ್ಟರ್, ಭಾಗಿದಾರರ ವರದಿ ಮತ್ತು ನಿರ್ಬಂಧ, ಹಂಚಿಕೆ ನಿಯಮಗಳು
+• ಸೂರಾ ಮತ್ತು ಜುಝ್ ಹೆಸರುಗಳೂ ಸೇರಿ ಉತ್ತಮ ಅನುವಾದಗಳು
+• ಅರೇಬಿಕ್ ಮತ್ತು ಇತರ ಕೂಡು ಲಿಪಿಗಳ ಉತ್ತಮ ಪ್ರದರ್ಶನ
+• ಜಾಹೀರಾತು ಬ್ಯಾನರ್ ಇನ್ನು ವಿಷಯವನ್ನು ಮರೆಮಾಡುವುದಿಲ್ಲ
+• ದೋಷ ಪರಿಹಾರಗಳು
+</kn-IN>
+<ko-KR>
+• 공동 카트므: 콘텐츠 필터, 참가자 신고 및 차단, 공유 규칙 추가
+• 수라·주즈 이름을 포함한 번역 개선
+• 아랍어 등 이어 쓰는 문자의 표시 개선
+• 광고 배너가 콘텐츠를 가리지 않도록 수정
+• 버그 수정
+</ko-KR>
+<ky-KG>
+• Биргелешкен хатм: мазмун чыпкасы, катышуучуларга даттануу жана бөгөттөө, бөлүшүү эрежелери
+• Сүрө жана пара аттарын кошо, жакшыртылган котормолор
+• Араб жана башка уланган жазуулар жакшыраак көрүнөт
+• Жарнама тилкеси эми мазмунду жаппайт
+• Каталар оңдолду
+</ky-KG>
+<lo-LA>
+• ຄັດຕຳຮ່ວມ: ຕົວກອງເນື້ອຫາ, ລາຍງານ ແລະ ບລັອກຜູ້ເຂົ້າຮ່ວມ, ກົດການແບ່ງປັນ
+• ການແປທີ່ດີຂຶ້ນ ລວມທັງຊື່ຊູເຣາະ ແລະ ຈຸສ
+• ສະແດງຕົວອັກສອນອາຣັບ ແລະ ຕົວອັກສອນຕໍ່ກັນໄດ້ດີຂຶ້ນ
+• ແບນເນີໂຄສະນາບໍ່ບັງເນື້ອຫາອີກແລ້ວ
+• ແກ້ໄຂຂໍ້ບົກພ່ອງ
+</lo-LA>
+<lt>
+• Bendras chatmas: turinio filtras, pranešimas apie dalyvius ir jų blokavimas, dalijimosi taisyklės
+• Geresni vertimai, įskaitant surų ir džuzų pavadinimus
+• Geriau rodomas arabų ir kitas jungtinis raštas
+• Reklamos juosta nebeuždengia turinio
+• Klaidų taisymai
+</lt>
+<lv>
+• Kopīgais hatms: satura filtrs, ziņošana par dalībniekiem un bloķēšana, kopīgošanas noteikumi
+• Labāki tulkojumi, arī sūru un džuzu nosaukumiem
+• Labāks arābu un cita savienotā raksta attēlojums
+• Reklāmas josla vairs neaizsedz saturu
+• Kļūdu labojumi
+</lv>
+<mk-MK>
+• Заеднички хатм: филтер за содржини, пријавување и блокирање учесници, правила за споделување
+• Подобрени преводи, вклучително и имињата на сурите и џузовите
+• Подобар приказ на арапско и друго поврзано писмо
+• Рекламниот банер повеќе не ја покрива содржината
+• Поправки на грешки
+</mk-MK>
+<ml-IN>
+• പങ്കിട്ട ഖത്തം: ഉള്ളടക്ക ഫിൽട്ടർ, പങ്കാളികളെ റിപ്പോർട്ട് ചെയ്യലും ബ്ലോക്ക് ചെയ്യലും, പങ്കിടൽ നിയമങ്ങൾ
+• സൂറ, ജുസ്അ് പേരുകൾ ഉൾപ്പെടെ മെച്ചപ്പെട്ട വിവർത്തനങ്ങൾ
+• അറബി ഉൾപ്പെടെ കൂട്ടിയെഴുതുന്ന ലിപികൾ മെച്ചമായി കാണാം
+• പരസ്യ ബാനർ ഇനി ഉള്ളടക്കം മറയ്ക്കില്ല
+• ബഗ് പരിഹാരങ്ങൾ
+</ml-IN>
+<mn-MN>
+• Хамтын хатм: агуулгын шүүлтүүр, оролцогчийг мэдээлэх ба блоклох, хуваалцах дүрэм
+• Сүр болон жүзийн нэрсийг багтаасан сайжруулсан орчуулга
+• Араб болон бусад холбоо бичгийг илүү сайн харуулна
+• Зарын баннер агуулгыг халхлахаа больсон
+• Алдааны засвар
+</mn-MN>
+<mr-IN>
+• सामायिक खत्म: मजकूर फिल्टर, सहभागींची तक्रार व ब्लॉक, शेअरिंगचे नियम
+• सूरह आणि जुझ नावांसह सुधारित भाषांतरे
+• अरबी व इतर जोडलेल्या लिपींचे अधिक चांगले प्रदर्शन
+• जाहिरात बॅनर आता मजकूर झाकत नाही
+• त्रुटी दुरुस्त्या
+</mr-IN>
+<ms>
+• Khatam Bersama: penapis kandungan, lapor dan sekat peserta, peraturan perkongsian
+• Terjemahan lebih baik, termasuk nama surah dan juzuk
+• Paparan tulisan Arab dan tulisan bersambung lebih baik
+• Sepanduk iklan tidak lagi menutup kandungan
+• Pembetulan pepijat
+</ms>
+<ms-MY>
+• Khatam Bersama: penapis kandungan, lapor dan sekat peserta, peraturan perkongsian
+• Terjemahan lebih baik, termasuk nama surah dan juzuk
+• Paparan tulisan Arab dan tulisan bersambung lebih baik
+• Sepanduk iklan tidak lagi menutup kandungan
+• Pembetulan pepijat
+</ms-MY>
+<my-MM>
+• မျှဝေ ခတမ်- အကြောင်းအရာစစ်ထုတ်မှု၊ ပါဝင်သူကို တိုင်ကြားခြင်းနှင့် ပိတ်ဆို့ခြင်း၊ မျှဝေရေးစည်းမျဉ်းများ
+• စူရာနှင့် ဂျုဇ်အမည်များအပါအဝင် ဘာသာပြန်များ ပိုကောင်းလာသည်
+• အာရဗီနှင့် ဆက်ရေးသောစာများ ပိုမိုကောင်းစွာ ပြသသည်
+• ကြော်ငြာဘန်နာက အကြောင်းအရာကို မဖုံးတော့ပါ
+• ချို့ယွင်းချက်များ ပြင်ဆင်ထားသည်
+</my-MM>
+<ne-NP>
+• साझा खत्म: सामग्री फिल्टर, सहभागीलाई रिपोर्ट र ब्लक, साझेदारीका नियम
+• सूरह र जुजका नामसहित सुधारिएका अनुवाद
+• अरबी र अन्य जोडिएका लिपिको राम्रो प्रदर्शन
+• विज्ञापन ब्यानरले अब सामग्री छोप्दैन
+• त्रुटि सुधार
+</ne-NP>
+<nl-NL>
+• Gedeelde Khatm: inhoudsfilter, deelnemers rapporteren en blokkeren, deelregels
+• Betere vertalingen, ook van soera- en juz-namen
+• Betere weergave van Arabisch en andere verbonden schriften
+• Advertentiebanner bedekt geen inhoud meer
+• Bugfixes
+</nl-NL>
+<no-NO>
+• Felles Khatm: innholdsfilter, rapporter og blokker deltakere, regler for deling
+• Bedre oversettelser, også av sura- og juz-navn
+• Bedre visning av arabisk og annen sammenhengende skrift
+• Annonsebanneret dekker ikke lenger innholdet
+• Feilrettinger
+</no-NO>
+<pa>
+• ਸਾਂਝਾ ਖ਼ਤਮ: ਸਮੱਗਰੀ ਫਿਲਟਰ, ਭਾਗੀਦਾਰਾਂ ਦੀ ਰਿਪੋਰਟ ਤੇ ਬਲਾਕ, ਸਾਂਝਾ ਕਰਨ ਦੇ ਨਿਯਮ
+• ਸੂਰਾ ਅਤੇ ਜੁਜ਼ ਦੇ ਨਾਵਾਂ ਸਮੇਤ ਬਿਹਤਰ ਅਨੁਵਾਦ
+• ਅਰਬੀ ਅਤੇ ਹੋਰ ਜੁੜੀਆਂ ਲਿਪੀਆਂ ਦਾ ਬਿਹਤਰ ਪ੍ਰਦਰਸ਼ਨ
+• ਇਸ਼ਤਿਹਾਰ ਬੈਨਰ ਹੁਣ ਸਮੱਗਰੀ ਨੂੰ ਨਹੀਂ ਢੱਕਦਾ
+• ਬੱਗ ਸੁਧਾਰ
+</pa>
+<pl-PL>
+• Wspólny chatm: filtr treści, zgłaszanie i blokowanie uczestników, zasady udostępniania
+• Lepsze tłumaczenia, w tym nazwy sur i dżuzów
+• Lepsze wyświetlanie pisma arabskiego i innych pism łączonych
+• Baner reklamowy nie zasłania już treści
+• Poprawki błędów
+</pl-PL>
+<pt-BR>
+• Khatm compartilhado: filtro de conteúdo, denúncia e bloqueio de participantes, regras de compartilhamento
+• Traduções melhores, incluindo nomes das suratas e juz
+• Melhor exibição do árabe e de outras escritas ligadas
+• O banner de anúncio não cobre mais o conteúdo
+• Correções de erros
+</pt-BR>
+<pt-PT>
+• Khatm partilhado: filtro de conteúdo, denúncia e bloqueio de participantes, regras de partilha
+• Traduções melhoradas, incluindo os nomes das suras e juz
+• Melhor apresentação do árabe e de outras escritas ligadas
+• O banner publicitário já não tapa o conteúdo
+• Correções de erros
+</pt-PT>
+<rm>
+• Khatm cuminaivel: filter da cuntegn, annunziar e bloccar participants, reglas per cundivider
+• Translaziuns meglras, era dals nums da las suras e dals juz
+• Meglra represchentaziun da l'arab e d'autras scrittiras colliadas
+• Il banner da reclama na cuvra betg pli il cuntegn
+• Correcturas da sbagls
+</rm>
+<ro>
+• Khatm partajat: filtru de conținut, raportarea și blocarea participanților, reguli de partajare
+• Traduceri îmbunătățite, inclusiv numele surelor și juz-urilor
+• Afișare mai bună a scrierii arabe și a altor scrieri legate
+• Bannerul publicitar nu mai acoperă conținutul
+• Remedieri de erori
+</ro>
+<ru-RU>
+• Совместный хатм: фильтр контента, жалобы и блокировка участников, правила общения
+• Улучшенные переводы, включая названия сур и джузов
+• Арабское и другое слитное письмо отображается лучше
+• Рекламный баннер больше не перекрывает содержимое
+• Исправления ошибок
+</ru-RU>
+<si-LK>
+• බෙදාගත් ඛත්ම්: අන්තර්ගත පෙරහන, සහභාගිවන්නන් වාර්තා කිරීම හා අවහිර කිරීම, බෙදාගැනීමේ නීති
+• සූරා සහ ජුස් නම් ඇතුළු වැඩිදියුණු කළ පරිවර්තන
+• අරාබි සහ අනෙකුත් සම්බන්ධ අකුරු වඩා හොඳින් පෙන්වයි
+• දැන්වීම් බැනරය තවදුරටත් අන්තර්ගතය ආවරණය නොකරයි
+• දෝෂ නිවැරදි කිරීම්
+</si-LK>
+<sk>
+• Spoločný chatm: filter obsahu, nahlásenie a blokovanie účastníkov, pravidlá zdieľania
+• Lepšie preklady vrátane názvov súr a džuzov
+• Lepšie zobrazenie arabského a iného spojitého písma
+• Reklamný banner už nezakrýva obsah
+• Opravy chýb
+</sk>
+<sl>
+• Skupni hatm: filter vsebine, prijava in blokiranje udeležencev, pravila deljenja
+• Boljši prevodi, tudi imen sur in džuzov
+• Boljši prikaz arabske in drugih vezanih pisav
+• Oglasna pasica ne prekriva več vsebine
+• Popravki napak
+</sl>
+<sq>
+• Hatme e përbashkët: filtër përmbajtjeje, raportim dhe bllokim pjesëmarrësish, rregulla ndarjeje
+• Përkthime më të mira, përfshirë emrat e sureve dhe xhuzeve
+• Shfaqje më e mirë e arabishtes dhe shkrimeve të tjera të lidhura
+• Baneri i reklamave nuk e mbulon më përmbajtjen
+• Rregullime gabimesh
+</sq>
+<sr>
+• Заједничка хатма: филтер садржаја, пријава и блокирање учесника, правила дељења
+• Бољи преводи, укључујући називе сура и џузова
+• Бољи приказ арапског и других спојених писама
+• Рекламни банер више не прекрива садржај
+• Исправке грешака
+</sr>
+<sv-SE>
+• Gemensam Khatm: innehållsfilter, rapportera och blockera deltagare, delningsregler
+• Bättre översättningar, även av sura- och juz-namn
+• Bättre visning av arabiska och andra sammanhängande skrifter
+• Annonsbannern täcker inte längre innehållet
+• Buggfixar
+</sv-SE>
+<sw>
+• Khatma ya Pamoja: kichujio cha maudhui, ripoti na uzuie washiriki, kanuni za kushiriki
+• Tafsiri bora, zikiwemo majina ya sura na juzuu
+• Mwonekano bora wa Kiarabu na hati nyingine zilizounganishwa
+• Bango la tangazo halifuniki tena maudhui
+• Marekebisho ya hitilafu
+</sw>
+<ta-IN>
+• பகிர்ந்த கத்தம்: உள்ளடக்க வடிகட்டி, பங்கேற்பாளர்களைப் புகாரளித்தல் & தடுத்தல், பகிர்வு விதிகள்
+• சூரா, ஜுஸ் பெயர்கள் உட்பட மேம்பட்ட மொழிபெயர்ப்புகள்
+• அரபு மற்றும் பிற தொடர் எழுத்துகள் சிறப்பாகத் தெரியும்
+• விளம்பரப் பட்டை இனி உள்ளடக்கத்தை மறைக்காது
+• பிழைத் திருத்தங்கள்
+</ta-IN>
+<te-IN>
+• షేర్డ్ ఖత్మ్: కంటెంట్ ఫిల్టర్, పాల్గొనేవారిని రిపోర్ట్ చేయడం, బ్లాక్ చేయడం, షేరింగ్ నియమాలు
+• సూరా, జుజ్ పేర్లతో సహా మెరుగైన అనువాదాలు
+• అరబిక్, ఇతర కలిపిరాత లిపుల మెరుగైన ప్రదర్శన
+• ప్రకటన బ్యానర్ ఇకపై కంటెంట్‌ను కప్పదు
+• బగ్ పరిష్కారాలు
+</te-IN>
+<th>
+• คอตัมร่วมกัน: ตัวกรองเนื้อหา รายงานและบล็อกผู้เข้าร่วม และกฎการแบ่งปัน
+• ปรับปรุงคำแปล รวมถึงชื่อซูเราะฮ์และญุซ
+• แสดงอักษรอาหรับและอักษรเขียนต่อเนื่องได้ดีขึ้น
+• แบนเนอร์โฆษณาไม่บังเนื้อหาอีกต่อไป
+• แก้ไขข้อบกพร่อง
+</th>
+<tr-TR>
+• Ortak Hatim: içerik filtresi, katılımcıları bildirme ve engelleme, paylaşım kuralları
+• Sure ve cüz adları dahil çeviriler iyileştirildi
+• Arapça ve diğer bitişik yazılar daha düzgün görünüyor
+• Reklam alanı artık içeriğin üstünü kapatmıyor
+• Hata düzeltmeleri
+</tr-TR>
+<uk>
+• Спільний хатм: фільтр вмісту, скарги та блокування учасників, правила поширення
+• Покращені переклади, зокрема назви сур і джузів
+• Краще відображення арабського та іншого злитого письма
+• Рекламний банер більше не закриває вміст
+• Виправлення помилок
+</uk>
+<ur>
+• مشترکہ ختم: مواد کا فلٹر، شرکاء کی رپورٹ اور بلاک، شیئرنگ کے قواعد
+• سورتوں اور پاروں کے ناموں سمیت بہتر تراجم
+• عربی اور دیگر جڑے ہوئے رسم الخط بہتر دکھائی دیتے ہیں
+• اشتہاری بینر اب مواد کو نہیں ڈھانپتا
+• خرابیوں کی اصلاح
+</ur>
+<vi>
+• Khatm chung: bộ lọc nội dung, báo cáo và chặn người tham gia, quy tắc chia sẻ
+• Cải thiện bản dịch, gồm cả tên surah và juz
+• Hiển thị chữ Ả Rập và các chữ viết nối liền tốt hơn
+• Biểu ngữ quảng cáo không còn che nội dung
+• Sửa lỗi
+</vi>
+<zh-CN>
+• 共享诵经（Khatm）：新增内容过滤、举报和屏蔽参与者、分享规则
+• 改进翻译，包括章节和卷的名称
+• 优化阿拉伯文等连写文字的显示
+• 广告横幅不再遮挡内容
+• 修复问题
+</zh-CN>
+<zh-HK>
+• 共享誦經（Khatm）：新增內容過濾、舉報及封鎖參與者、分享規則
+• 改善翻譯，包括章節及卷的名稱
+• 改善阿拉伯文等連寫文字的顯示
+• 廣告橫額不再遮擋內容
+• 修正問題
+</zh-HK>
+<zh-TW>
+• 共享誦經（Khatm）：新增內容過濾、檢舉及封鎖參與者、分享規則
+• 改善翻譯，包括章節與卷的名稱
+• 改善阿拉伯文等連寫文字的顯示
+• 廣告橫幅不再遮擋內容
+• 修正問題
+</zh-TW>
+<zu>
+• I-Khatm eyabiwe: isihlungi sokuqukethwe, ukubika nokuvimba ababambiqhaza, imithetho yokwabelana
+• Ukuhumusha okungcono, kuhlanganise namagama ama-surah nama-juz
+• Ukuboniswa okungcono kwesi-Arabhu neminye imibhalo exhumene
+• Isikhangiso asisakumbozi okuqukethwe
+• Ukulungiswa kwamaphutha
+</zu>
